@@ -1,0 +1,20 @@
+
+/* 设置面板上下留白加宽，避免首行开关与底部排除路径贴边 */
+.mdl-config[data-v-904961fd] {
+  padding: 24px 8px 32px;
+}
+.mdl-config[data-v-904961fd] > :first-child {
+  margin-top: 4px;
+}
+.cron-wrap[data-v-904961fd] {
+  min-width: 220px;
+}
+.cron-panel[data-v-904961fd] {
+  overflow-x: auto;
+}
+.mdl-config[data-v-904961fd] .v-input--density-comfortable {
+  min-height: 48px;
+}
+.mdl-config[data-v-904961fd] .v-textarea textarea {
+  min-height: 84px;
+}
