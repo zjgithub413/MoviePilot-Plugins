@@ -1,0 +1,41 @@
+
+.bdmv-config[data-v-5d615cfd] {
+  padding: 24px 8px 32px;
+}
+.cron-wrap[data-v-5d615cfd] {
+  min-width: 220px;
+}
+.cron-panel[data-v-5d615cfd] {
+  overflow-x: auto;
+}
+
+/* MKVToolNix 开关：不让标签被压成多行后与开关重叠 */
+.mkv-switch[data-v-5d615cfd] .v-label {
+  white-space: normal;
+  word-break: break-word;
+}
+
+/* 容器配置片段：保留缩进、允许横向滚动 */
+.cap-snippet[data-v-5d615cfd] {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin: 6px 0;
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+/* 安装路径等长文本允许换行，避免手机端挤压输入框 */
+.mkv-path[data-v-5d615cfd] {
+  word-break: break-all;
+  line-height: 1.4;
+}
+
+/* 窄屏（手机）下让开关标签独占空间 */
+@media (max-width: 600px) {
+.mkv-switch[data-v-5d615cfd] .v-label {
+    font-size: 0.875rem;
+}
+}
