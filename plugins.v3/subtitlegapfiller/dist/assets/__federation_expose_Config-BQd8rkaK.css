@@ -1,0 +1,13 @@
+
+.sgf-config[data-v-edf07272] {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 4px;
+}
+.sgf-config__footer[data-v-edf07272] {
+  display: flex;
+  justify-content: flex-end;
+  padding-block-start: 4px;
+  border-block-start: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+}

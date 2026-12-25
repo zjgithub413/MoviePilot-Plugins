@@ -1,0 +1,248 @@
+
+/* 页面骨架 */
+.pane[data-v-44774f60] { display: flex; flex-direction: column; gap: 12px; min-inline-size: 0;
+}
+.pane-head[data-v-44774f60] { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+}
+.pane-head h2[data-v-44774f60] { margin: 0; font-size: 1.05rem; font-weight: 600;
+}
+.pane-head p[data-v-44774f60] { margin: 2px 0 0; font-size: 0.75rem; opacity: 0.7;
+}
+.tab-body[data-v-44774f60] { display: flex; flex-direction: column; gap: 14px; padding-block-start: 14px;
+}
+
+/* 卡片：标题与正文各自独立成块，靠 gap 撑开，不用负边距 */
+.block[data-v-44774f60] {
+  border: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+  border-radius: 10px;
+  /* 不能用 overflow: hidden —— 会裁掉 v-select 的下拉菜单，移动端表现为「点不动」 */
+  overflow: visible;
+}
+.block-title[data-v-44774f60] {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  padding: 12px 16px 10px;
+  border-block-end: 1px solid rgba(var(--v-border-color), calc(var(--v-border-opacity) * 0.6));
+}
+
+/* 单字段块：标签 + 控件 + 说明，三者固定顺序不再靠 Vuetify 排版 */
+.field-cell[data-v-44774f60] { display: flex; flex-direction: column; gap: 6px; min-inline-size: 0;
+}
+.cell-label[data-v-44774f60] { font-size: 12px; line-height: 1.5; color: rgba(var(--v-theme-on-surface), 0.72); font-weight: 500;
+}
+.cell-hint[data-v-44774f60] { font-size: 11px; line-height: 1.5; color: rgba(var(--v-theme-on-surface), 0.58); white-space: normal; overflow-wrap: anywhere;
+}
+
+/* 命名格式单选：单选项 + 说明两行样式 */
+.format-options[data-v-44774f60] { display: flex; flex-direction: column; gap: 2px;
+}
+.format-option[data-v-44774f60] {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 7px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+.format-option[data-v-44774f60]:hover { background: rgba(var(--v-theme-on-surface), 0.05);
+}
+.format-option.picked[data-v-44774f60] { background: rgba(var(--v-theme-primary), 0.1);
+}
+.format-option input[data-v-44774f60] { margin-block-start: 3px; accent-color: rgb(var(--v-theme-primary)); inline-size: 16px; block-size: 16px; flex: 0 0 auto;
+}
+.format-option__body[data-v-44774f60] { display: flex; flex-direction: column; gap: 2px; min-inline-size: 0;
+}
+.format-option__title[data-v-44774f60] { font-size: 13px; line-height: 1.4;
+}
+.format-option__desc[data-v-44774f60] { font-size: 11px; line-height: 1.45; color: rgba(var(--v-theme-on-surface), 0.58); white-space: normal; overflow-wrap: anywhere;
+}
+
+/* 说明块 */
+.hint-block[data-v-44774f60] {
+  font-size: 12px;
+  line-height: 1.6;
+  color: rgba(var(--v-theme-on-surface), 0.72);
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: rgba(var(--v-theme-on-surface), 0.05);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* 表单网格：行距足够容纳 persistent-hint 的提示行 */
+.field-grid[data-v-44774f60] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 22px 18px;
+  align-items: start;
+  max-inline-size: 1180px;
+}
+.field-grid[data-v-44774f60] > * { min-inline-size: 0;
+}
+.switch-grid[data-v-44774f60] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 14px 16px;
+  align-items: start;
+}
+.radio-group[data-v-44774f60] { display: flex; flex-direction: column; gap: 2px; margin-inline-start: 8px;
+}
+.radio-item[data-v-44774f60] {
+  display: flex; align-items: center; gap: 8px; padding: 5px 8px; border-radius: 8px;
+  cursor: pointer; font-size: 13px;
+}
+.radio-item[data-v-44774f60]:hover { background: rgba(var(--v-theme-on-surface), 0.05);
+}
+.radio-item.picked[data-v-44774f60] { background: rgba(var(--v-theme-primary), 0.1);
+}
+.radio-item input[data-v-44774f60] { accent-color: rgb(var(--v-theme-primary)); inline-size: 16px; block-size: 16px;
+}
+.switch-item[data-v-44774f60] { display: flex; flex-direction: column; gap: 2px; min-block-size: 56px;
+}
+.switch-hint[data-v-44774f60] {
+  margin-inline-start: 8px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: rgba(var(--v-theme-on-surface), 0.6);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* 标签组（目标语言 / 语言优先级 / 格式优先级） */
+.priority-field[data-v-44774f60] { display: flex; flex-direction: column; gap: 8px; min-inline-size: 0;
+}
+.priority-label[data-v-44774f60] { font-size: 12px; line-height: 1.5; color: rgba(var(--v-theme-on-surface), 0.7);
+}
+.priority-chips[data-v-44774f60] { display: flex; flex-wrap: wrap; gap: 8px;
+}
+.fmt-chip[data-v-44774f60] {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 14px;
+  border: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  line-height: 1.4;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.fmt-chip.on[data-v-44774f60] {
+  border-color: rgba(var(--v-theme-primary), 0.5);
+  background: rgba(var(--v-theme-primary), 0.12);
+}
+.fmt-chip[data-v-44774f60]:not(.on) { opacity: 0.55;
+}
+.fmt-order[data-v-44774f60] {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 16px;
+  block-size: 16px;
+  border-radius: 50%;
+  font-size: 10px;
+  background: rgb(var(--v-theme-primary));
+  color: rgb(var(--v-theme-on-primary));
+}
+
+/* 预演模式 */
+.dry-run-field[data-v-44774f60] { display: flex; flex-direction: column; gap: 2px;
+}
+.dry-run-hint[data-v-44774f60] {
+  margin-inline-start: 8px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: rgba(var(--v-theme-on-surface), 0.6);
+  max-inline-size: 360px;
+  white-space: normal;
+}
+
+/* 字幕来源 */
+.provider-grid-fields[data-v-44774f60] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px 16px;
+  align-items: start;
+}
+.provider-grid-fields[data-v-44774f60] > * { min-inline-size: 0;
+}
+.provider-head[data-v-44774f60] { display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+}
+.provider-desc[data-v-44774f60] { font-size: 12px; line-height: 1.55; opacity: 0.68; margin-block: 2px 12px;
+}
+.test-result[data-v-44774f60] { font-size: 12px; opacity: 0.78;
+}
+.credential-field[data-v-44774f60] { margin-block-start: 12px; max-inline-size: 480px;
+}
+
+/* 其它 */
+.hint[data-v-44774f60] { font-size: 12px; line-height: 1.5; opacity: 0.65;
+}
+.loading[data-v-44774f60] { padding: 24px; opacity: 0.6;
+}
+.selected-summary[data-v-44774f60] { font-size: 12px; opacity: 0.65;
+}
+.exclude-invalid[data-v-44774f60] { color: rgb(var(--v-theme-warning));
+}
+.install-guide[data-v-44774f60] {
+  border: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.install-guide__title[data-v-44774f60] { font-weight: 600; margin-block-end: 6px;
+}
+/* 在线安装 / 离线安装：与「原盘封装」插件的 MKVToolNix 说明一致，点箭头展开 */
+/* 在线安装 / 离线安装：点标题展开收起，样式与原来的 install-guide__title 完全一致 */
+.install-guide__acc[data-v-44774f60] { margin-block-start: 4px;
+}
+/* 全量转码进度：开关下方的小进度条 */
+.encoding-progress[data-v-44774f60] { margin-block-start: 6px; max-inline-size: 360px;
+}
+.encoding-progress__text[data-v-44774f60] {
+  display: flex; justify-content: space-between; gap: 8px;
+  margin-block-start: 4px; font-size: 11px; opacity: 0.75;
+}
+.install-guide__acc-head[data-v-44774f60] {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  cursor: pointer; user-select: none; width: 100%;
+}
+.install-guide__acc-body[data-v-44774f60] { margin-block-start: 4px;
+}
+.install-guide__list[data-v-44774f60] { margin: 0; padding-inline-start: 18px;
+}
+.install-guide__list li[data-v-44774f60] { margin-block-end: 4px;
+}
+.install-guide__code[data-v-44774f60] {
+  margin: 8px 0 6px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: rgba(var(--v-theme-on-surface), 0.06);
+  font-size: 11px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.path-picker[data-v-44774f60] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+  margin-block-start: 8px;
+}
+.path-picker__cell[data-v-44774f60] { min-width: 0;
+}
+.path-picker__cell .cell-label[data-v-44774f60] { margin-block-end: 6px;
+}
+/* 已选项最多显示两个 chip，余下显示 +N，避免 chip 撑满输入框后无处可点 */
+.path-more[data-v-44774f60] { font-size: 12px; opacity: 0.7; margin-inline: 6px; align-self: center;
+}
+.other-libs[data-v-44774f60] { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 11px; opacity: 0.6;
+}
+.other-libs__item[data-v-44774f60] { padding: 1px 8px; border-radius: 10px; background: rgba(var(--v-theme-on-surface), 0.08);
+}
