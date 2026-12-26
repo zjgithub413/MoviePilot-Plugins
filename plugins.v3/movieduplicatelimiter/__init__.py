@@ -40,7 +40,12 @@ from app.sdk.logging import logger
 from app.sdk.scheduler import add_plugin_once_job, remove_plugin_once_job
 from app.schemas.types import EventType
 
-from .config import normalize_mappings, normalize_mkvtoolnix_dir, set_mkvtoolnix_enabled
+from .config import (
+    DEFAULT_MKVTOOLNIX_DIR,
+    normalize_mappings,
+    normalize_mkvtoolnix_dir,
+    set_mkvtoolnix_enabled,
+)
 from .options import library_directory_options, resolve_scan_root, rule_group_options
 from . import external as external_records
 from .probe import ProbeCache
@@ -121,7 +126,7 @@ class MovieDuplicateLimiter(_PluginBase):
     # 插件图标
     plugin_icon = "moviepilot.png"
     # 插件版本
-    plugin_version = "1.11.6"
+    plugin_version = "1.11.7"
     # 插件作者
     plugin_author = "Pianoboy"
     # 作者主页
@@ -143,6 +148,12 @@ class MovieDuplicateLimiter(_PluginBase):
     _clean_mode: str = CLEAN_MODE_AUTO
     _show_sidebar_nav: bool = False
     _use_tmdb_poster: bool = True
+    # 以下几项只有 init_plugin 里赋值；新装插件 config 为空时 init_plugin 会提前
+    # return，__current_config() 取 get_form 就会 AttributeError。类级给默认值兜底。
+    _read_remux_records: bool = True
+    _clean_orphan_nfo: bool = False
+    _enable_mkvtoolnix: bool = True
+    _mkvtoolnix_dir: str = DEFAULT_MKVTOOLNIX_DIR
     _cron: Optional[str] = None
     _mappings: List[Dict[str, Any]] = []
     _exclude_paths: List[str] = []
