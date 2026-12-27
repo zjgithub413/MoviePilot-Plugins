@@ -439,7 +439,7 @@ def normalize_config(config: Any) -> Dict[str, Any]:
     data["providers"] = normalize_providers(None)
     if isinstance(config, dict):
         data.update(config)
-    if isinstance(config.get("paths"), str) and not config.get("path_list"):
+    if isinstance(config, dict) and isinstance(config.get("paths"), str) and not config.get("path_list"):
         data["paths"] = config.get("paths")
     result: Dict[str, Any] = {
         "enabled": bool(data.get("enabled")),
