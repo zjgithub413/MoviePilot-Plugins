@@ -593,7 +593,21 @@ const open = computed$4({
   set: value => emit('update:modelValue', value),
 });
 
-computed$4(() => (data.value && data.value.playlists) || []);
+const playlists = computed$4(() => (data.value && data.value.playlists) || []);
+// 单盘的候选播放列表下拉选项：{title, value}，value 用 mpls 文件名。
+// 带「已选中」= 自动判定结果；括号里「内容相同」= 指向同一段视频（不同菜单入口）。
+const playlistItems = computed$4(() => playlists.value.map(pl => {
+  const same = (pl.same_as && pl.same_as.length) ? `（内容相同：${pl.same_as.join(' / ')}）` : '';
+  const marks = [
+    pl.selected ? '已选中' : '',
+    pl.mark_count ? `${pl.mark_count} 章` : '',
+  ].filter(Boolean).join(' · ');
+  const head = [pl.name, pl.duration].filter(Boolean).join(' · ');
+  return {
+    title: `${head}${marks ? ' · ' + marks : ''}${same}`,
+    value: pl.name,
+  }
+}));
 // 多盘合并：每张盘各自一份预览（播放列表/音轨/字幕），页面逐盘展示
 const multiDisc = computed$4(() => !!(data.value && data.value.multi_disc && Array.isArray(data.value.discs)));
 const discs = computed$4(() => (multiDisc.value ? (data.value.discs || []) : []));
@@ -1048,7 +1062,7 @@ return (_ctx, _cache) => {
                     _cache[13] || (_cache[13] = _createElementVNode$4("div", { class: "text-subtitle-2 mb-1" }, "候选播放列表", -1)),
                     _createVNode$4(_component_VSelect, {
                       "model-value": chosenPlaylist.value,
-                      items: _ctx.playlistItems,
+                      items: playlistItems.value,
                       label: "整理时使用的播放列表",
                       density: "compact",
                       "hide-details": "",
@@ -1251,7 +1265,7 @@ return (_ctx, _cache) => {
 }
 
 };
-const PreviewDialog = /*#__PURE__*/_export_sfc(_sfc_main$4, [['__scopeId',"data-v-2c305e07"]]);
+const PreviewDialog = /*#__PURE__*/_export_sfc(_sfc_main$4, [['__scopeId',"data-v-f8761a16"]]);
 
 const {createElementVNode:_createElementVNode$3,toDisplayString:_toDisplayString$3,resolveComponent:_resolveComponent$3,createVNode:_createVNode$3,createTextVNode:_createTextVNode$3,withCtx:_withCtx$3,openBlock:_openBlock$3,createElementBlock:_createElementBlock$3,createCommentVNode:_createCommentVNode$3,createBlock:_createBlock$3,renderList:_renderList$2,Fragment:_Fragment$2,normalizeClass:_normalizeClass$2,withModifiers:_withModifiers,withKeys:_withKeys$1} = await importShared('vue');
 

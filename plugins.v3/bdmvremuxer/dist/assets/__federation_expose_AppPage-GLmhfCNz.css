@@ -53,15 +53,15 @@
 .stat-card--plain[data-v-458cc4dc] { cursor: default;
 }
 
-.disc-block[data-v-2c305e07] { padding: 8px 10px; border-radius: 8px; background: rgba(var(--v-theme-on-surface), 0.05);
+.disc-block[data-v-f8761a16] { padding: 8px 10px; border-radius: 8px; background: rgba(var(--v-theme-on-surface), 0.05);
 }
-.disc-block-head[data-v-2c305e07] { display: flex; align-items: center; flex-wrap: wrap; margin-bottom: 6px;
+.disc-block-head[data-v-f8761a16] { display: flex; align-items: center; flex-wrap: wrap; margin-bottom: 6px;
 }
-.disc-playlists[data-v-2c305e07] { display: flex; flex-direction: column; gap: 2px;
+.disc-playlists[data-v-f8761a16] { display: flex; flex-direction: column; gap: 2px;
 }
-.disc-playlist-item[data-v-2c305e07] { font-size: 0.78rem;
+.disc-playlist-item[data-v-f8761a16] { font-size: 0.78rem;
 }
-.disc-tracks[data-v-2c305e07] { display: flex; flex-direction: column; gap: 2px;
+.disc-tracks[data-v-f8761a16] { display: flex; flex-direction: column; gap: 2px;
 }
 
 .pane[data-v-7da1cec5] { display: flex; flex-direction: column; gap: 12px; min-inline-size: 0;
