@@ -498,24 +498,47 @@ def _deb_glibc_requirement(payload: bytes) -> Optional[tuple]:
         deb.write_bytes(payload)
         if not _extract(deb, work / "x"):
             return None
-        # 1) 读自身 .so 的 GLIBC 符号版本（最直接）
+
+        def _scan(path: Path) -> Optional[tuple]:
+            """读一个文件里最大的 GLIBC_x.y 符号版本。"""
+            try:
+                out = subprocess.run(["sh", "-c",
+                                      f"strings {path} 2>/dev/null | grep -oE 'GLIBC_[0-9]+\\.[0-9]+' | sort -V | tail -1"],
+                                     capture_output=True, text=True, timeout=40)
+            except Exception:
+                return None
+            match = re.search(r"GLIBC_(\d+)\.(\d+)", out.stdout or "")
+            if not match:
+                return None
+            return int(match.group(1)), int(match.group(2))
+
+        # 1) 读包内动态库的 GLIBC 符号版本（最直接）
         for so in list((work / "x").rglob("lib*.so*"))[:6]:
             if not so.is_file():
                 continue
-            try:
-                out = subprocess.run(["sh", "-c",
-                                      f"strings {so} 2>/dev/null | grep -oE 'GLIBC_[0-9]+\\.[0-9]+' | sort -V | tail -1"],
-                                     capture_output=True, text=True, timeout=40)
-            except Exception:
-                continue
-            match = re.search(r"GLIBC_(\d+)\.(\d+)", out.stdout or "")
-            if match:
-                version = (int(match.group(1)), int(match.group(2)))
-                if highest is None or version > highest:
+            version = _scan(so)
+            if version and (highest is None or version > highest):
+                highest = version
+        # 2) 包内没有 .so（例如 tesseract-ocr 只有可执行文件）时，扫可执行文件：
+        #    它们同样带着 GLIBC_x.y 符号版本，能反映真实要求。
+        if not highest:
+            for exe in list((work / "x").rglob("usr/bin/*"))[:6]:
+                if not exe.is_file():
+                    continue
+                version = _scan(exe)
+                if version and (highest is None or version > highest):
                     highest = version
         if highest:
             return highest
-        # 2) 退而读控制信息里的 libc6 依赖
+        # 3) 退而读控制信息里的 libc6 依赖（dpkg-deb -f 读 data 之外的 control）
+        try:
+            out = subprocess.run(["dpkg-deb", "-f", str(deb), "Depends"],
+                                 capture_output=True, text=True, timeout=30)
+            match = re.search(r"libc6\s*\(>=\s*(\d+)\.(\d+)", out.stdout or "")
+            if match:
+                return int(match.group(1)), int(match.group(2))
+        except Exception:
+            pass
         for control in (work / "x").rglob("control"):
             text = control.read_text(encoding="utf-8", errors="ignore")
             match = re.search(r"libc6\s*\(>=\s*(\d+)\.(\d+)", text)
@@ -526,6 +549,78 @@ def _deb_glibc_requirement(payload: bytes) -> Optional[tuple]:
     finally:
         shutil.rmtree(work, ignore_errors=True)
     return None
+
+
+def _deb_libtesseract_requirement(payload: bytes) -> Optional[str]:
+    """
+    读 .deb 的 control，取出对 libtesseract5 的精确版本要求。
+
+    tesseract-ocr 的 Depends 里写着 `libtesseract5 (= 5.5.4-1)`——可执行文件
+    与库必须严格同版本，否则会报 undefined symbol（实测 5.5.4 的二进制配
+    5.5.0 的库报 SIMDDetect）。这里解析它，用来锁定要下载的库版本。
+
+    :param payload: .deb 字节
+    :return: 版本号（如 "5.5.4"）；读不到时 None
+    """
+    import re
+    import tempfile
+
+    work = Path(tempfile.mkdtemp(prefix="debctl_"))
+    try:
+        deb = work / "pkg.deb"
+        deb.write_bytes(payload)
+        out = subprocess.run(["dpkg-deb", "-f", str(deb), "Depends"],
+                             capture_output=True, text=True, timeout=30)
+        text = out.stdout or ""
+        match = re.search(r"libtesseract5\s*\(\s*(?:=|>=)\s*([0-9][^)\s]*)", text)
+        if not match:
+            return None
+        # 版本可能带 -1 修订号，取主版本段
+        return match.group(1).split("-")[0]
+    except Exception:
+        return None
+    finally:
+        shutil.rmtree(work, ignore_errors=True)
+
+
+def _libtesseract_usable(version: str, mirror: str, glibc: Optional[tuple],
+                         arch: str = "") -> bool:
+    """
+    指定版本的 libtesseract5 是否能装（受 glibc 限制）。
+
+    tesseract-ocr 的 Depends 里写着 `libtesseract5 (= 5.5.4-1)`，但那个版本的库
+    可能要求比本机更高的 glibc（实测 5.5.4 要 GLIBC_2.43，本机 Debian 13 只有
+    2.41），装不上。这时 tesseract-ocr 5.5.4 即使能装上也是跑不起来的，
+    得换旧版——所以装 tesseract-ocr 前先探一下它要求的库能不能用。
+
+    :param version: 库版本号（如 "5.5.4"）
+    :param mirror: 包镜像
+    :param glibc: 本机 glibc 版本 (major, minor)；None 表示未知（不拦）
+    :param arch: 架构（省略则用当前架构）
+    :return: True 表示可用（或无法判定，按可用处理）
+    """
+    import re
+
+    if not glibc or not version:
+        return True
+    arch = arch or current_arch()
+    try:
+        names = _list_pool(mirror, PACKAGE_POOLS["libtesseract5"])
+        # 精确匹配版本号：libtesseract5_5.5.4-1_amd64.deb → 版本段以 "5.5.4-" 开头
+        candidates = [
+            n for n in _deb_candidates(names, "libtesseract5", arch)
+            if re.search(rf"_{re.escape(version)}[-+_]", n)
+        ]
+        if not candidates:
+            return True        # 找不到对应包，交给后面的下载失败来处理
+        payload = _fetch(f"{mirror.rstrip('/')}/{PACKAGE_POOLS['libtesseract5']}/{candidates[0]}",
+                         timeout=180)
+        if not payload:
+            return True        # 下载失败不在这里下结论
+        required = _deb_glibc_requirement(payload)
+        return not (required and required > glibc)
+    except Exception:
+        return True
 
 
 def _deb_candidates(names: List[str], package: str, arch: str) -> List[str]:
@@ -574,6 +669,7 @@ def install(root: Optional[Path] = None, mirror: str = DEFAULT_MIRROR,
     root = Path(root) if root else DEFAULT_ROOT
     arch = current_arch()
     notes: List[str] = []
+    import re
 
     def emit(message: str) -> None:
         """输出进度。"""
@@ -590,13 +686,16 @@ def install(root: Optional[Path] = None, mirror: str = DEFAULT_MIRROR,
 
     # 语言包排在前面：chi_sim 是硬字幕检测的核心，先把它拿到手，
     # 即使后面某个库下载失败，语言包也该先落地
-    # 顺序有讲究：
+    # 顺序有讲究（二进制与库必须严格同版本，实测 5.5.4 的二进制配 5.5.0 的库
+    # 会报 undefined symbol SIMDDetect）：
     # 1) 语言包最先（硬字幕检测的核心，与架构/glibc 都无关，必定能装上）
-    # 2) libtesseract5 次之——由它确定可用的版本号（受 glibc 限制）
-    # 3) tesseract-ocr 最后，跟随上面定下的版本，避免二进制与库版本不一致
+    # 2) tesseract-ocr 次之：它是"主角"，先定下它的版本；
+    #    读它 Depends 里的 `libtesseract5 (= X)` 拿到精确库版本要求
+    # 3) libtesseract5 按 2) 定下的版本装（否则可能装成更高版本的库）
+    # 4) 其余依赖库跟着装
     packages = ["tesseract-ocr-chi-sim", "tesseract-ocr-eng",
                 "libarchive13", "libgif7",
-                "libtesseract5", "libleptonica6", "tesseract-ocr"]
+                "tesseract-ocr", "libtesseract5", "libleptonica6"]
     work = Path(tempfile.mkdtemp(prefix="tess_install_"))
     downloaded = 0
     lang_ok = False
@@ -627,8 +726,14 @@ def install(root: Optional[Path] = None, mirror: str = DEFAULT_MIRROR,
             # （实测 5.5.4 的二进制配 5.5.0 的库报 undefined symbol SIMDDetect）。
             needs_glibc_check = package in ("tesseract-ocr", "libtesseract5", "libleptonica6",
                                             "libarchive13", "libgif7")
-            if needs_glibc_check and locked_major and package in ("tesseract-ocr", "libtesseract5"):
-                candidates = [name for name in candidates if locked_major in name] or candidates
+            # libtesseract5 必须用 tesseract-ocr 的 Depends 里写的那个精确版本
+            # （`libtesseract5 (= 5.5.4-1)`），否则二进制与库版本不一致会报
+            # undefined symbol。只在已经拿到要求时才过滤。
+            if package == "libtesseract5" and locked_major:
+                candidates = [
+                    name for name in candidates
+                    if re.search(rf"_{re.escape(locked_major)}[-+_]", name)
+                ] or candidates
             installed = False
             for chosen in candidates[:4]:
                 url = f"{mirror.rstrip('/')}/{pool}/{chosen}"
@@ -645,6 +750,15 @@ def install(root: Optional[Path] = None, mirror: str = DEFAULT_MIRROR,
                         emit(f"{chosen} 需要 GLIBC_{required[0]}.{required[1]}，"
                              f"本机 {glibc[0]}.{glibc[1]}，换旧版")
                         continue
+                    # 连带检查：tesseract-ocr 的 Depends 要求某个 libtesseract5 版本。
+                    # 该库可能要求更高的 glibc（实测 tesseract 5.5.4 的库要 2.43，
+                    # 而本机 2.41）。库装不上，二进制单独装上也是跑不起来的，
+                    # 提前拦下、换旧一点的 tesseract-ocr。
+                    if package == "tesseract-ocr":
+                        req_lib = _deb_libtesseract_requirement(payload)
+                        if req_lib and not _libtesseract_usable(req_lib, mirror, glibc):
+                            emit(f"{chosen} 需要 libtesseract5 {req_lib}（本机 glibc 装不上），换旧版")
+                            continue
                 try:
                     deb.write_bytes(payload)
                 except OSError as err:
@@ -653,13 +767,20 @@ def install(root: Optional[Path] = None, mirror: str = DEFAULT_MIRROR,
                 if not _extract(deb, root):
                     emit(f"解包失败 {package}")
                     continue
-                if needs_glibc_check and not locked_major:
-                    # 记住选定版本，后续的库必须与二进制同版本
-                    import re as _re
-                    match = _re.search(r"_(\d+\.\d+\.\d+)-", chosen)
-                    if match:
-                        locked_major = match.group(1)
-                        emit(f"锁定 tesseract 版本 {locked_major}")
+                if package == "tesseract-ocr" and not locked_major:
+                    # 从 tesseract-ocr 的 Depends 里读出它要求的 libtesseract5
+                    # 精确版本，后续装 libtesseract5 时按这个版本挑，
+                    # 避免出现「5.5.4 的二进制配 5.5.0 的库」→ undefined symbol
+                    required_lib = _deb_libtesseract_requirement(payload)
+                    if required_lib:
+                        locked_major = required_lib
+                        emit(f"tesseract-ocr 要求 libtesseract5 = {required_lib}，锁定之")
+                    else:
+                        import re as _re
+                        match = _re.search(r"_(\d+\.\d+\.\d+)-", chosen)
+                        if match:
+                            locked_major = match.group(1)
+                            emit(f"锁定 tesseract 版本 {locked_major}")
                 installed = True
                 break
             if not installed:
