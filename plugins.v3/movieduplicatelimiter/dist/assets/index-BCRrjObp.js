@@ -1,6 +1,6 @@
 import { importShared } from './__federation_fn_import-JrT3xvdd.js';
-import AppPage from './__federation_expose_AppPage-Ck0DXRPb.js';
-import './__federation_expose_Config-BOqCHDdL.js';
+import AppPage from './__federation_expose_AppPage-Cd5NIMdQ.js';
+import './__federation_expose_Config-Bv04hqO6.js';
 
 true&&(function polyfill() {
   const relList = document.createElement("link").relList;

@@ -1,10 +1,10 @@
 
-.mdl-config[data-v-230f52ba] {
+.mdl-config[data-v-03e72bbd] {
   display: flex;
   flex-direction: column;
   min-inline-size: 0;
 }
-.mdl-config__header[data-v-230f52ba] {
+.mdl-config__header[data-v-03e72bbd] {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -13,22 +13,22 @@
   padding: 10px 16px;
   border-block-end: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
 }
-.mdl-config__identity h1[data-v-230f52ba] {
+.mdl-config__identity h1[data-v-03e72bbd] {
   margin: 0;
   font-size: 1.05rem;
   font-weight: 600;
 }
-.mdl-config__identity p[data-v-230f52ba] {
+.mdl-config__identity p[data-v-03e72bbd] {
   margin: 2px 0 0;
   font-size: 0.75rem;
   opacity: 0.7;
 }
-.mdl-config__actions[data-v-230f52ba] {
+.mdl-config__actions[data-v-03e72bbd] {
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
 }
-.mdl-config__body[data-v-230f52ba] {
+.mdl-config__body[data-v-03e72bbd] {
   display: flex;
   flex-direction: column;
   gap: 8px;

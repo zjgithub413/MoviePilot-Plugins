@@ -1,5 +1,5 @@
 import { importShared } from './__federation_fn_import-JrT3xvdd.js';
-import { _ as _export_sfc, l as loadPageData, r as rescan, c as clean, a as reviewConvert, b as reviewSkip, d as reviewChoose, s as setApi, S as SettingsPane } from './SettingsPane-Dz7mFCrA.js';
+import { _ as _export_sfc, l as loadPageData, r as rescan, c as clean, a as reviewConvert, b as reviewSkip, d as reviewChoose, s as setApi, S as SettingsPane } from './SettingsPane-DsRo5PvU.js';
 
 /**
  * 错误边界：插件内部渲染出错时只在自己区域内提示，绝不冒泡到宿主前端。

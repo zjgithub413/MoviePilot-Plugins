@@ -11,6 +11,8 @@ const props = defineProps({
     type: Object,
     default: null,
   },
+  // 弹窗场景（「我的插件-设置」）由外层顶部栏提供保存/关闭按钮，这里隐藏自带的动作按钮
+  hideActions: { type: Boolean, default: false },
 })
 
 
@@ -209,6 +211,9 @@ onMounted(async () => {
   loadOptions()
   refreshMkvToolnix()
 })
+
+// 「我的插件-设置」弹窗的顶部栏通过 ref 调用保存，与页头保存按钮走同一段逻辑
+defineExpose({ save: saveAllSettings, saving })
 </script>
 
 
@@ -219,8 +224,7 @@ onMounted(async () => {
         <h2>设置</h2>
         <p>基本开关、媒体目录映射、媒体扫描与清理规则；所有字段与「我的插件-设置」共用同一份配置</p>
       </div>
-      <div class="pane-actions">
-        <v-btn variant="text" prepend-icon="mdi-refresh" :loading="loading" @click="loadOwnConfig">重新读取</v-btn>
+      <div v-if="!hideActions" class="pane-actions">
         <v-btn color="success" variant="flat" prepend-icon="mdi-content-save" :loading="saving" @click="saveAllSettings">保存设置</v-btn>
       </div>
     </div>

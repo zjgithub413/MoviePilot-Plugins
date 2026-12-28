@@ -5,6 +5,7 @@
  * 渲染与侧边栏页面共用的 SettingsPane（分「基本 / 媒体目录 / 媒体扫描」等页签），
  * 不再维护一套独立的旧表单。SettingsPane 自带读取与保存逻辑（含成功/失败提示）。
  */
+import { ref } from 'vue'
 import SettingsPane from './panes/SettingsPane.vue'
 
 defineProps({
@@ -13,6 +14,12 @@ defineProps({
   pluginId: { type: String, default: 'MovieDuplicateLimiter' },
 })
 const emit = defineEmits(['save', 'close', 'switch'])
+
+const paneRef = ref(null)
+
+function onSave() {
+  if (paneRef.value && typeof paneRef.value.save === 'function') paneRef.value.save()
+}
 </script>
 
 <template>
@@ -23,12 +30,14 @@ const emit = defineEmits(['save', 'close', 'switch'])
         <p>按优先级规则组比对同目录的原盘与单文件，清理低优先级版本</p>
       </div>
       <div class="mdl-config__actions">
+        <VBtn color="success" variant="flat" prepend-icon="mdi-content-save"
+              :loading="paneRef?.saving" @click="onSave">保存设置</VBtn>
         <VBtn variant="outlined" prepend-icon="mdi-close" @click="emit('close')">关闭</VBtn>
       </div>
     </header>
 
     <div class="mdl-config__body">
-      <SettingsPane :initial-config="initialConfig" :api="api" />
+      <SettingsPane ref="paneRef" hide-actions :initial-config="initialConfig" :api="api" />
     </div>
   </div>
 </template>
