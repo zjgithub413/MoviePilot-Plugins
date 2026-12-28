@@ -177,7 +177,7 @@ class SubtitleGapFiller(_PluginBase):
     plugin_name = "字幕补齐"
     plugin_desc = "按目录扫描媒体库，判定缺中文字幕的视频，从MP站点与第三方字幕源补齐（学习海拉鲁字幕大师及ChineseSubFinder，一行代码不会写，用AI搓的屎山代码，纯自用，不能保证所有的环境都能正常使用）"
     plugin_icon = "moviepilot.png"
-    plugin_version = "2.59.117"
+    plugin_version = "2.59.118"
     plugin_label = "字幕,媒体库"
     plugin_author = "Pianoboy"
     plugin_config_prefix = "subtitlegapfiller_"
@@ -2776,7 +2776,11 @@ class SubtitleGapFiller(_PluginBase):
     @staticmethod
     def _dir_size_mb(directory: Path) -> float:
         """
-        目录占用（MB），只看两层，避免大目录扫太久。
+        目录占用（MB），递归统计。
+
+        只扫两层不够：tesseract 解包后的文件在 usr/bin、usr/lib/x86_64-linux-gnu
+        这类第三层，两层扫描会算出 0 MB（界面上明明可用、却显示 0 MB）。
+        这里递归统计，但设深度上限避免大目录扫太久。
 
         :param directory: 目录
         :return: MB
@@ -2784,16 +2788,20 @@ class SubtitleGapFiller(_PluginBase):
         total = 0
         if not directory.is_dir():
             return 0.0
+        stack = [(directory, 0)]
         try:
-            for entry in directory.iterdir():
-                if entry.is_file():
-                    total += entry.stat().st_size
-                elif entry.is_dir():
-                    for child in entry.iterdir():
-                        if child.is_file():
-                            total += child.stat().st_size
+            while stack:
+                current, depth = stack.pop()
+                for entry in current.iterdir():
+                    try:
+                        if entry.is_file():
+                            total += entry.stat().st_size
+                        elif entry.is_dir() and depth < 6:
+                            stack.append((entry, depth + 1))
+                    except OSError:
+                        continue
         except OSError:
-            return round(total / 1048576, 1)
+            pass
         return round(total / 1048576, 1)
 
     async def api_tesseract_ensure(self, request: Request) -> Dict[str, Any]:
