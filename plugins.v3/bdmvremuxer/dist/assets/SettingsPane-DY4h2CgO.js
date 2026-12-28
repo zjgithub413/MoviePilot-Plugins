@@ -286,10 +286,6 @@ const _hoisted_9 = {
 const _hoisted_10 = { class: "text-caption text-medium-emphasis" };
 const _hoisted_11 = { class: "font-weight-medium mb-1" };
 const _hoisted_12 = { class: "cap-snippet" };
-const _hoisted_13 = {
-  class: "mt-3 d-flex flex-wrap",
-  style: {"gap":"8px"}
-};
 
 const {computed,onMounted,ref,watch} = await importShared('vue');
 
@@ -514,13 +510,6 @@ async function saveAll() {
   } finally {
     saving.value = false;
   }
-}
-
-/**
- * 仅应用扫描目录（同样保存整份配置，因为宿主配置接口按整份提交）。
- */
-async function applyScanDirs() {
-  await saveAll();
 }
 
 /**
@@ -1660,38 +1649,12 @@ return (_ctx, _cache) => {
             })
           ]),
           _: 1
-        }, 8, ["modelValue"])),
-    _createElementVNode("div", _hoisted_13, [
-      _createVNode(_component_VBtn, {
-        color: "success",
-        variant: "flat",
-        "prepend-icon": "mdi-content-save",
-        loading: saving.value,
-        onClick: saveAll
-      }, {
-        default: _withCtx(() => [...(_cache[78] || (_cache[78] = [
-          _createTextVNode(" 保存设置 ", -1)
-        ]))]),
-        _: 1
-      }, 8, ["loading"]),
-      _createVNode(_component_VBtn, {
-        color: "secondary",
-        variant: "outlined",
-        "prepend-icon": "mdi-folder-check",
-        loading: saving.value,
-        onClick: applyScanDirs
-      }, {
-        default: _withCtx(() => [...(_cache[79] || (_cache[79] = [
-          _createTextVNode(" 应用扫描目录 ", -1)
-        ]))]),
-        _: 1
-      }, 8, ["loading"])
-    ])
+        }, 8, ["modelValue"]))
   ]))
 }
 }
 
 };
-const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-fcc5b0c8"]]);
+const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-518f3753"]]);
 
 export { SettingsPane as S, _export_sfc as _, resetFailed as a, recheckOutput as b, restoreDone as c, lockCheck as d, lockApply as e, loadPageData as f, stopAllTasks as g, stopCurrentTask as h, scan as i, loadPreview as l, processItems as p, recheckVideo as r, setApi as s };

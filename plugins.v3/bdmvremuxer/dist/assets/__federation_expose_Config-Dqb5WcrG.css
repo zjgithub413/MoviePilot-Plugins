@@ -1,0 +1,36 @@
+
+.bdmv-config[data-v-92b8b57f] {
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+}
+.bdmv-config__header[data-v-92b8b57f] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-block-size: 72px;
+  padding: 10px 16px;
+  border-block-end: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+}
+.bdmv-config__identity h1[data-v-92b8b57f] {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.bdmv-config__identity p[data-v-92b8b57f] {
+  margin: 2px 0 0;
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+.bdmv-config__actions[data-v-92b8b57f] {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.bdmv-config__body[data-v-92b8b57f] {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+}

@@ -219,13 +219,6 @@ async function saveAll() {
 }
 
 /**
- * 仅应用扫描目录（同样保存整份配置，因为宿主配置接口按整份提交）。
- */
-async function applyScanDirs() {
-  await saveAll()
-}
-
-/**
  * 用宿主已保存配置重建表单。
  * @param {object} source 配置
  */
@@ -730,15 +723,6 @@ onMounted(() => {
         </VCard>
       </VWindowItem>
     </VWindow>
-
-    <div class="mt-3 d-flex flex-wrap" style="gap: 8px">
-      <VBtn color="success" variant="flat" prepend-icon="mdi-content-save" :loading="saving" @click="saveAll">
-        保存设置
-      </VBtn>
-      <VBtn color="secondary" variant="outlined" prepend-icon="mdi-folder-check" :loading="saving" @click="applyScanDirs">
-        应用扫描目录
-      </VBtn>
-    </div>
   </section>
 </template>
 
