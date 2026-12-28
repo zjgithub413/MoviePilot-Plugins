@@ -126,7 +126,7 @@ class MovieDuplicateLimiter(_PluginBase):
     # 插件图标
     plugin_icon = "moviepilot.png"
     # 插件版本
-    plugin_version = "1.11.11"
+    plugin_version = "1.11.12"
     # 插件作者
     plugin_author = "Pianoboy"
     # 作者主页
@@ -275,6 +275,8 @@ class MovieDuplicateLimiter(_PluginBase):
              "summary": "MKVToolNix 安装与可用状态"},
             {"path": "/mkvtoolnix_install", "endpoint": self.api_mkvtoolnix_install, "methods": ["POST"], "auth": "bear",
              "summary": "安装 MKVToolNix（联网或离线包）"},
+            {"path": "/mkvtoolnix_uninstall", "endpoint": self.api_mkvtoolnix_uninstall, "methods": ["POST"], "auth": "bear",
+             "summary": "卸载 MKVToolNix（删除安装目录里的可执行文件与库）"},
             {"path": "/config", "endpoint": self.api_config, "methods": ["GET"], "auth": "bear",
              "summary": "读取当前插件配置"},
             {"path": "/config", "endpoint": self.api_save_config, "methods": ["POST"], "auth": "bear",
@@ -701,6 +703,26 @@ class MovieDuplicateLimiter(_PluginBase):
             if result.get("success") or mode == "online":
                 return result
         return mkvtoolnix.install_offline()
+
+    def api_mkvtoolnix_uninstall(self, payload: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+        """
+        卸载 MKVToolNix：删除安装目录里装好的可执行文件与 lib/。
+
+        用户放进安装目录的离线安装包（.appimage / .tar.*）保留 —— 那是重装用的材料。
+
+        :param payload: 可选请求体
+        :return: 卸载结果与最新状态
+        """
+        from . import mkvtoolnix
+
+        try:
+            mkvtoolnix.set_install_dir(self._mkvtoolnix_dir)
+            result = mkvtoolnix.uninstall()
+        except Exception as err:  # noqa: BLE001
+            return {"success": False, "message": f"卸载失败：{err}"}
+        if result.get("removed"):
+            logger.info(f"重复清理：MKVToolNix 已卸载：{'、'.join(result['removed'])}")
+        return result
 
     def api_config(self) -> Dict[str, Any]:
         """

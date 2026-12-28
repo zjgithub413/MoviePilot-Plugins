@@ -334,6 +334,43 @@ def install_offline(bundle: Optional[Path] = None) -> Dict[str, Any]:
             "message": f"安装成功：{state['version']}", "status": state}
 
 
+def uninstall() -> Dict[str, Any]:
+    """
+    卸载安装目录里装好的 MKVToolNix。
+
+    只删本插件安装时放进去的东西：可执行文件（mkvmerge / mkvextract /
+    mkvinfo / mkvpropedit）与依赖库目录 lib/。用户自己放进来准备离线安装的
+    安装包（.appimage / .tar.*）不动 —— 那是用来「再装一次」的材料。
+
+    :return: 卸载结果与最新状态
+    """
+    target = install_dir()
+    removed: list = []
+    for name in ("mkvmerge", "mkvextract", "mkvinfo", "mkvpropedit"):
+        path = target / name
+        if path.is_file():
+            try:
+                path.unlink()
+                removed.append(name)
+            except OSError as err:
+                logger.warning(f"MKVToolNix：删除 {path} 失败 {err}")
+    lib = target / "lib"
+    if lib.is_dir():
+        try:
+            shutil.rmtree(lib, ignore_errors=True)
+            if not lib.exists():
+                removed.append("lib/")
+        except OSError as err:
+            logger.warning(f"MKVToolNix：删除 {lib} 失败 {err}")
+    state = status()
+    return {
+        "success": True,
+        "removed": removed,
+        "message": ("已卸载 MKVToolNix：" + "、".join(removed)) if removed else "安装目录里没有可卸载的 MKVToolNix 文件",
+        "status": state,
+    }
+
+
 def _find_bundle() -> Optional[Path]:
     """
     在安装目录中查找可用的离线包。

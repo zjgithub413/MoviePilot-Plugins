@@ -1,6 +1,6 @@
 <script setup>
 import { computed, onMounted, ref } from 'vue'
-import { loadOptions as fetchOptions, loadConfig, loadMkvToolnix, installMkvToolnix, saveConfig, setApi } from '../../api.js'
+import { loadOptions as fetchOptions, loadConfig, loadMkvToolnix, installMkvToolnix, uninstallMkvToolnix, saveConfig, setApi } from '../../api.js'
 
 const props = defineProps({
   initialConfig: {
@@ -52,6 +52,22 @@ async function doInstallMkvToolnix(mode) {
     if (data && data.success) await refreshMkvToolnix()
   } catch (err) {
     mkvtoolnixMessage.value = '安装失败：' + (err && err.message ? err.message : err)
+  } finally {
+    mkvtoolnixLoading.value = false
+  }
+}
+
+// 卸载 MKVToolNix：只删安装目录里装的可执行文件与 lib/，不动离线安装包
+async function doUninstallMkvToolnix() {
+  mkvtoolnixLoading.value = true
+  mkvtoolnixMessage.value = '正在卸载 MKVToolNix…'
+  try {
+    const data = await uninstallMkvToolnix()
+    if (data && data.status) mkvtoolnix.value = { ...mkvtoolnix.value, ...data.status }
+    mkvtoolnixMessage.value = (data && (data.message || data.error)) || '已卸载'
+    await refreshMkvToolnix()
+  } catch (err) {
+    mkvtoolnixMessage.value = '卸载失败：' + (err && err.message ? err.message : err)
   } finally {
     mkvtoolnixLoading.value = false
   }
@@ -352,6 +368,9 @@ defineExpose({ save: saveAllSettings, saving })
                       :loading="mkvtoolnixLoading"
                       @click="doInstallMkvToolnix('offline')">从安装目录解包安装</VBtn>
                 <VBtn size="small" variant="text" prepend-icon="mdi-refresh" @click="refreshMkvToolnix">刷新状态</VBtn>
+                <VBtn size="x-small" variant="text" color="error" :disabled="mkvtoolnixLoading || !mkvtoolnix.installed"
+                      @click="doUninstallMkvToolnix">卸载</VBtn>
+                <span class="text-caption text-medium-emphasis">架构：{{ mkvtoolnix.arch || '未知' }}</span>
               </div>
               <VAlert v-if="mkvtoolnixMessage" type="info" variant="tonal" density="compact" class="mb-2">
                 {{ mkvtoolnixMessage }}
