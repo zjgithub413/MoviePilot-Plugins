@@ -14,9 +14,18 @@ const emit = defineEmits(['save', 'close', 'switch'])
 
 <template>
   <div class="sgf-config">
-    <SettingsPane :api="api" :plugin-id="pluginId" />
-    <div class="sgf-config__footer">
-      <v-btn variant="text" @click="emit('close')">关闭</v-btn>
+    <header class="sgf-config__header">
+      <div class="sgf-config__identity">
+        <h1>字幕补齐</h1>
+        <p>扫描媒体库字幕缺口并自动补齐</p>
+      </div>
+      <div class="sgf-config__actions">
+        <VBtn variant="outlined" prepend-icon="mdi-close" @click="emit('close')">关闭</VBtn>
+      </div>
+    </header>
+
+    <div class="sgf-config__body">
+      <SettingsPane :api="api" :plugin-id="pluginId" />
     </div>
   </div>
 </template>
@@ -25,13 +34,36 @@ const emit = defineEmits(['save', 'close', 'switch'])
 .sgf-config {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  padding: 4px;
+  min-inline-size: 0;
 }
-.sgf-config__footer {
+.sgf-config__header {
   display: flex;
-  justify-content: flex-end;
-  padding-block-start: 4px;
-  border-block-start: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-block-size: 72px;
+  padding: 10px 16px;
+  border-block-end: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+}
+.sgf-config__identity h1 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.sgf-config__identity p {
+  margin: 2px 0 0;
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+.sgf-config__actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.sgf-config__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
 }
 </style>
