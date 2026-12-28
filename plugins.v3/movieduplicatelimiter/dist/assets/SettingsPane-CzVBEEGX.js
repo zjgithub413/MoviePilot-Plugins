@@ -693,11 +693,11 @@ return (_ctx, _cache) => {
                           ? (_openBlock(), _createBlock(_component_VChip, {
                               key: 0,
                               size: "small",
-                              color: mkvtoolnix.value.available ? 'success' : 'warning',
+                              color: mkvtoolnix.value.installed ? 'success' : 'warning',
                               variant: "tonal"
                             }, {
                               default: _withCtx(() => [
-                                _createTextVNode(_toDisplayString(mkvtoolnix.value.available ? '已就绪' : '未安装'), 1)
+                                _createTextVNode(_toDisplayString(mkvtoolnix.value.installed ? '已就绪' : '未安装'), 1)
                               ]),
                               _: 1
                             }, 8, ["color"]))
@@ -1389,6 +1389,6 @@ return (_ctx, _cache) => {
 }
 
 };
-const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-071acc85"]]);
+const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-25801299"]]);
 
 export { SettingsPane as S, _export_sfc as _, reviewConvert as a, reviewSkip as b, clean as c, reviewChoose as d, loadPageData as l, rescan as r, setApi as s };

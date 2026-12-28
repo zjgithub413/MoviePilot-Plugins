@@ -297,8 +297,8 @@ defineExpose({ save: saveAllSettings, saving })
             <VCardTitle class="text-subtitle-1 d-flex flex-wrap align-center" style="gap: 4px 8px;">
               <span class="me-auto">MKVToolNix（可选）</span>
               <VChip v-if="form.enable_mkvtoolnix" size="small"
-                     :color="mkvtoolnix.available ? 'success' : 'warning'" variant="tonal">
-                {{ mkvtoolnix.available ? '已就绪' : '未安装' }}
+                     :color="mkvtoolnix.installed ? 'success' : 'warning'" variant="tonal">
+                {{ mkvtoolnix.installed ? '已就绪' : '未安装' }}
               </VChip>
               <VChip v-else size="small" variant="tonal">仅用 ffprobe</VChip>
             </VCardTitle>
