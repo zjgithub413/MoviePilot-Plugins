@@ -150,342 +150,351 @@ const _hoisted_20 = { class: "dep-row" };
 const _hoisted_21 = { class: "dep-hint" };
 const _hoisted_22 = { class: "cell-hint mt-1" };
 const _hoisted_23 = { class: "tool-block" };
-const _hoisted_24 = { class: "field-cell" };
-const _hoisted_25 = { class: "cell-hint" };
-const _hoisted_26 = { class: "install-actions" };
-const _hoisted_27 = { class: "install-guide mt-2" };
-const _hoisted_28 = { class: "install-guide__acc" };
-const _hoisted_29 = { class: "install-guide__acc-body" };
-const _hoisted_30 = { class: "install-guide__acc" };
-const _hoisted_31 = { class: "install-guide__acc-body" };
-const _hoisted_32 = { class: "install-guide__list" };
-const _hoisted_33 = { class: "tool-block mt-3" };
-const _hoisted_34 = { class: "field-cell" };
-const _hoisted_35 = { class: "cell-hint" };
-const _hoisted_36 = { class: "install-actions" };
-const _hoisted_37 = { class: "install-guide mt-2" };
-const _hoisted_38 = { class: "install-guide__acc" };
-const _hoisted_39 = { class: "install-guide__acc-body" };
+const _hoisted_24 = { class: "tool-block__title" };
+const _hoisted_25 = { class: "field-cell" };
+const _hoisted_26 = { class: "cell-hint" };
+const _hoisted_27 = { class: "install-actions" };
+const _hoisted_28 = { class: "install-guide mt-2" };
+const _hoisted_29 = { class: "install-guide__acc" };
+const _hoisted_30 = { class: "install-guide__acc-body" };
+const _hoisted_31 = { class: "install-guide__acc" };
+const _hoisted_32 = { class: "install-guide__acc-body" };
+const _hoisted_33 = { class: "install-guide__list" };
+const _hoisted_34 = { class: "tool-block mt-3" };
+const _hoisted_35 = { class: "tool-block__title" };
+const _hoisted_36 = { class: "field-cell" };
+const _hoisted_37 = { class: "cell-hint" };
+const _hoisted_38 = { class: "install-actions" };
+const _hoisted_39 = { class: "install-guide mt-2" };
 const _hoisted_40 = { class: "install-guide__acc" };
 const _hoisted_41 = { class: "install-guide__acc-body" };
-const _hoisted_42 = { class: "switch-item" };
-const _hoisted_43 = {
+const _hoisted_42 = { class: "install-guide__acc" };
+const _hoisted_43 = { class: "install-guide__acc-body" };
+const _hoisted_44 = { class: "switch-item" };
+const _hoisted_45 = {
   key: 0,
   class: "switch-item mt-1"
 };
-const _hoisted_44 = {
+const _hoisted_46 = {
   key: 1,
   class: "field-grid two-col mt-2"
 };
-const _hoisted_45 = { class: "field-cell" };
-const _hoisted_46 = { class: "field-cell" };
-const _hoisted_47 = { class: "dep-list mt-3" };
-const _hoisted_48 = { class: "dep-row dep-row--head" };
-const _hoisted_49 = { class: "dep-actions" };
-const _hoisted_50 = { class: "dep-row" };
-const _hoisted_51 = { class: "dep-hint" };
-const _hoisted_52 = { class: "cell-hint mt-1" };
-const _hoisted_53 = {
+const _hoisted_47 = { class: "field-cell" };
+const _hoisted_48 = { class: "field-cell" };
+const _hoisted_49 = { class: "dep-list mt-3" };
+const _hoisted_50 = { class: "dep-row dep-row--head" };
+const _hoisted_51 = { class: "dep-actions" };
+const _hoisted_52 = { class: "dep-row" };
+const _hoisted_53 = { class: "dep-hint" };
+const _hoisted_54 = { class: "cell-hint mt-1" };
+const _hoisted_55 = {
   key: 2,
   class: "field-cell"
 };
-const _hoisted_54 = { class: "cell-hint" };
-const _hoisted_55 = {
+const _hoisted_56 = { class: "cell-label" };
+const _hoisted_57 = { class: "cell-hint" };
+const _hoisted_58 = {
   key: 3,
   class: "install-actions"
 };
-const _hoisted_56 = {
+const _hoisted_59 = {
   key: 5,
   class: "switch-hint"
 };
-const _hoisted_57 = {
+const _hoisted_60 = {
   key: 6,
   class: "install-guide"
 };
-const _hoisted_58 = { class: "install-guide__acc" };
-const _hoisted_59 = { class: "install-guide__acc-body" };
-const _hoisted_60 = { class: "install-guide__list" };
 const _hoisted_61 = { class: "install-guide__acc" };
 const _hoisted_62 = { class: "install-guide__acc-body" };
 const _hoisted_63 = { class: "install-guide__list" };
-const _hoisted_64 = { class: "switch-item" };
-const _hoisted_65 = { class: "field-grid three-col mt-2" };
-const _hoisted_66 = { class: "field-cell" };
-const _hoisted_67 = { class: "field-cell" };
-const _hoisted_68 = { class: "field-cell" };
+const _hoisted_64 = { class: "install-guide__acc" };
+const _hoisted_65 = { class: "install-guide__acc-body" };
+const _hoisted_66 = { class: "install-guide__list" };
+const _hoisted_67 = { class: "switch-item" };
+const _hoisted_68 = { class: "field-grid three-col mt-2" };
 const _hoisted_69 = { class: "field-cell" };
-const _hoisted_70 = { class: "dep-list mt-3" };
-const _hoisted_71 = { class: "dep-row dep-row--head" };
-const _hoisted_72 = { class: "dep-actions" };
-const _hoisted_73 = { class: "dep-name" };
-const _hoisted_74 = { class: "dep-hint" };
-const _hoisted_75 = { class: "cell-hint mt-1" };
-const _hoisted_76 = { class: "tool-block mt-3" };
-const _hoisted_77 = { class: "field-cell" };
-const _hoisted_78 = { class: "cell-hint" };
-const _hoisted_79 = { class: "install-actions" };
-const _hoisted_80 = { class: "install-guide mt-2" };
-const _hoisted_81 = { class: "install-guide__acc" };
-const _hoisted_82 = { class: "install-guide__acc-body" };
-const _hoisted_83 = { class: "install-guide__acc" };
-const _hoisted_84 = { class: "install-guide__acc-body" };
-const _hoisted_85 = { class: "tool-block mt-3" };
-const _hoisted_86 = { class: "field-cell" };
-const _hoisted_87 = { class: "cell-hint" };
-const _hoisted_88 = { class: "install-actions" };
-const _hoisted_89 = { class: "install-guide mt-2" };
-const _hoisted_90 = { class: "install-guide__acc" };
-const _hoisted_91 = { class: "install-guide__acc-body" };
-const _hoisted_92 = { class: "install-guide__acc" };
-const _hoisted_93 = { class: "install-guide__acc-body" };
-const _hoisted_94 = { class: "tool-block mt-3" };
-const _hoisted_95 = { class: "field-cell" };
-const _hoisted_96 = { class: "cell-hint" };
-const _hoisted_97 = { class: "install-actions" };
-const _hoisted_98 = { class: "install-guide mt-2" };
-const _hoisted_99 = { class: "install-guide__acc" };
-const _hoisted_100 = { class: "install-guide__acc-body" };
-const _hoisted_101 = { class: "install-guide__acc" };
-const _hoisted_102 = { class: "install-guide__acc-body" };
-const _hoisted_103 = { class: "switch-item" };
-const _hoisted_104 = { class: "dep-list mt-3" };
-const _hoisted_105 = { class: "dep-row dep-row--head" };
-const _hoisted_106 = { class: "dep-actions" };
-const _hoisted_107 = { class: "dep-row" };
-const _hoisted_108 = { class: "dep-hint" };
-const _hoisted_109 = { class: "cell-hint mt-1" };
-const _hoisted_110 = {
+const _hoisted_70 = { class: "field-cell" };
+const _hoisted_71 = { class: "field-cell" };
+const _hoisted_72 = { class: "field-cell" };
+const _hoisted_73 = { class: "dep-list mt-3" };
+const _hoisted_74 = { class: "dep-row dep-row--head" };
+const _hoisted_75 = { class: "dep-actions" };
+const _hoisted_76 = { class: "dep-name" };
+const _hoisted_77 = { class: "dep-hint" };
+const _hoisted_78 = { class: "cell-hint mt-1" };
+const _hoisted_79 = { class: "tool-block mt-3" };
+const _hoisted_80 = { class: "tool-block__title" };
+const _hoisted_81 = { class: "field-cell" };
+const _hoisted_82 = { class: "cell-hint" };
+const _hoisted_83 = { class: "install-actions" };
+const _hoisted_84 = { class: "install-guide mt-2" };
+const _hoisted_85 = { class: "install-guide__acc" };
+const _hoisted_86 = { class: "install-guide__acc-body" };
+const _hoisted_87 = { class: "install-guide__acc" };
+const _hoisted_88 = { class: "install-guide__acc-body" };
+const _hoisted_89 = { class: "tool-block mt-3" };
+const _hoisted_90 = { class: "tool-block__title" };
+const _hoisted_91 = { class: "field-cell" };
+const _hoisted_92 = { class: "cell-hint" };
+const _hoisted_93 = { class: "install-actions" };
+const _hoisted_94 = { class: "install-guide mt-2" };
+const _hoisted_95 = { class: "install-guide__acc" };
+const _hoisted_96 = { class: "install-guide__acc-body" };
+const _hoisted_97 = { class: "install-guide__acc" };
+const _hoisted_98 = { class: "install-guide__acc-body" };
+const _hoisted_99 = { class: "tool-block mt-3" };
+const _hoisted_100 = { class: "tool-block__title" };
+const _hoisted_101 = { class: "field-cell" };
+const _hoisted_102 = { class: "cell-hint" };
+const _hoisted_103 = { class: "install-actions" };
+const _hoisted_104 = { class: "install-guide mt-2" };
+const _hoisted_105 = { class: "install-guide__acc" };
+const _hoisted_106 = { class: "install-guide__acc-body" };
+const _hoisted_107 = { class: "install-guide__acc" };
+const _hoisted_108 = { class: "install-guide__acc-body" };
+const _hoisted_109 = { class: "switch-item" };
+const _hoisted_110 = { class: "dep-list mt-3" };
+const _hoisted_111 = { class: "dep-row dep-row--head" };
+const _hoisted_112 = { class: "dep-actions" };
+const _hoisted_113 = { class: "dep-row" };
+const _hoisted_114 = { class: "dep-hint" };
+const _hoisted_115 = { class: "cell-hint mt-1" };
+const _hoisted_116 = {
   key: 0,
   class: "field-cell"
 };
-const _hoisted_111 = { class: "cell-hint" };
-const _hoisted_112 = {
+const _hoisted_117 = { class: "cell-label" };
+const _hoisted_118 = { class: "cell-hint" };
+const _hoisted_119 = {
   key: 1,
   class: "install-actions"
 };
-const _hoisted_113 = {
+const _hoisted_120 = {
   key: 0,
   class: "install-actions__hint"
 };
-const _hoisted_114 = {
+const _hoisted_121 = {
   key: 3,
   class: "install-guide"
 };
-const _hoisted_115 = { class: "install-guide__acc" };
-const _hoisted_116 = { class: "install-guide__acc-body" };
-const _hoisted_117 = { class: "install-guide__acc" };
-const _hoisted_118 = { class: "install-guide__acc-body" };
-const _hoisted_119 = { class: "tab-body" };
-const _hoisted_120 = {
+const _hoisted_122 = { class: "install-guide__acc" };
+const _hoisted_123 = { class: "install-guide__acc-body" };
+const _hoisted_124 = { class: "install-guide__acc" };
+const _hoisted_125 = { class: "install-guide__acc-body" };
+const _hoisted_126 = { class: "tab-body" };
+const _hoisted_127 = {
   key: 0,
   class: "hint"
 };
-const _hoisted_121 = { class: "path-picker" };
-const _hoisted_122 = { class: "path-picker__cell" };
-const _hoisted_123 = {
+const _hoisted_128 = { class: "path-picker" };
+const _hoisted_129 = { class: "path-picker__cell" };
+const _hoisted_130 = {
   key: 1,
   class: "path-more"
 };
-const _hoisted_124 = { class: "path-picker__cell" };
-const _hoisted_125 = {
+const _hoisted_131 = { class: "path-picker__cell" };
+const _hoisted_132 = {
   key: 1,
   class: "path-more"
 };
-const _hoisted_126 = {
+const _hoisted_133 = {
   key: 0,
   class: "other-libs"
 };
-const _hoisted_127 = { class: "selected-summary" };
-const _hoisted_128 = { class: "selected-summary" };
-const _hoisted_129 = {
+const _hoisted_134 = { class: "selected-summary" };
+const _hoisted_135 = { class: "selected-summary" };
+const _hoisted_136 = {
   key: 0,
   class: "exclude-invalid"
 };
-const _hoisted_130 = { class: "tab-body" };
-const _hoisted_131 = { class: "field-grid" };
-const _hoisted_132 = { class: "field-cell" };
-const _hoisted_133 = { class: "field-cell" };
-const _hoisted_134 = { class: "cell-label" };
-const _hoisted_135 = { class: "field-cell" };
-const _hoisted_136 = { class: "field-cell" };
-const _hoisted_137 = { class: "field-cell" };
-const _hoisted_138 = { class: "field-cell" };
-const _hoisted_139 = { class: "switch-grid mt-2" };
-const _hoisted_140 = { class: "switch-item" };
-const _hoisted_141 = { class: "switch-item" };
-const _hoisted_142 = { class: "switch-item" };
-const _hoisted_143 = { class: "switch-item" };
-const _hoisted_144 = { class: "switch-item" };
-const _hoisted_145 = { class: "switch-item" };
-const _hoisted_146 = { class: "switch-item" };
+const _hoisted_137 = { class: "tab-body" };
+const _hoisted_138 = { class: "field-grid" };
+const _hoisted_139 = { class: "field-cell" };
+const _hoisted_140 = { class: "field-cell" };
+const _hoisted_141 = { class: "cell-label" };
+const _hoisted_142 = { class: "field-cell" };
+const _hoisted_143 = { class: "field-cell" };
+const _hoisted_144 = { class: "field-cell" };
+const _hoisted_145 = { class: "field-cell" };
+const _hoisted_146 = { class: "switch-grid mt-2" };
 const _hoisted_147 = { class: "switch-item" };
-const _hoisted_148 = { class: "field-grid mt-2" };
-const _hoisted_149 = { class: "field-cell" };
-const _hoisted_150 = { class: "cell-hint" };
-const _hoisted_151 = { class: "field-cell" };
-const _hoisted_152 = { class: "field-cell" };
-const _hoisted_153 = { class: "field-cell" };
-const _hoisted_154 = { class: "field-cell" };
-const _hoisted_155 = { class: "field-cell" };
+const _hoisted_148 = { class: "switch-item" };
+const _hoisted_149 = { class: "switch-item" };
+const _hoisted_150 = { class: "switch-item" };
+const _hoisted_151 = { class: "switch-item" };
+const _hoisted_152 = { class: "switch-item" };
+const _hoisted_153 = { class: "switch-item" };
+const _hoisted_154 = { class: "switch-item" };
+const _hoisted_155 = { class: "field-grid mt-2" };
 const _hoisted_156 = { class: "field-cell" };
-const _hoisted_157 = { class: "field-cell" };
-const _hoisted_158 = { class: "switch-item mt-3" };
-const _hoisted_159 = { class: "tab-body" };
-const _hoisted_160 = { class: "provider-head" };
-const _hoisted_161 = {
+const _hoisted_157 = { class: "cell-hint" };
+const _hoisted_158 = { class: "field-cell" };
+const _hoisted_159 = { class: "field-cell" };
+const _hoisted_160 = { class: "field-cell" };
+const _hoisted_161 = { class: "field-cell" };
+const _hoisted_162 = { class: "field-cell" };
+const _hoisted_163 = { class: "field-cell" };
+const _hoisted_164 = { class: "field-cell" };
+const _hoisted_165 = { class: "switch-item mt-3" };
+const _hoisted_166 = { class: "tab-body" };
+const _hoisted_167 = { class: "provider-head" };
+const _hoisted_168 = {
   key: 1,
   class: "test-result"
 };
-const _hoisted_162 = { class: "provider-desc" };
-const _hoisted_163 = {
+const _hoisted_169 = { class: "provider-desc" };
+const _hoisted_170 = {
   key: 0,
   class: "provider-auth-note"
 };
-const _hoisted_164 = {
+const _hoisted_171 = {
   key: 1,
   class: "provider-proxy"
 };
-const _hoisted_165 = { class: "provider-proxy__hint" };
-const _hoisted_166 = { class: "provider-grid-fields" };
-const _hoisted_167 = { class: "field-cell" };
-const _hoisted_168 = { class: "field-cell" };
-const _hoisted_169 = { class: "field-cell" };
-const _hoisted_170 = { class: "field-cell" };
-const _hoisted_171 = { class: "field-cell" };
-const _hoisted_172 = {
+const _hoisted_172 = { class: "provider-proxy__hint" };
+const _hoisted_173 = { class: "provider-grid-fields" };
+const _hoisted_174 = { class: "field-cell" };
+const _hoisted_175 = { class: "field-cell" };
+const _hoisted_176 = { class: "field-cell" };
+const _hoisted_177 = { class: "field-cell" };
+const _hoisted_178 = { class: "field-cell" };
+const _hoisted_179 = {
   key: 2,
   class: "credential-field"
 };
-const _hoisted_173 = { class: "field-cell" };
-const _hoisted_174 = { class: "cell-label" };
-const _hoisted_175 = { class: "cell-hint" };
-const _hoisted_176 = {
+const _hoisted_180 = { class: "field-cell" };
+const _hoisted_181 = { class: "cell-label" };
+const _hoisted_182 = { class: "cell-hint" };
+const _hoisted_183 = {
   key: 3,
   class: "provider-grid-fields"
 };
-const _hoisted_177 = { class: "field-cell" };
-const _hoisted_178 = { class: "field-cell" };
-const _hoisted_179 = { class: "tab-body" };
-const _hoisted_180 = { class: "field-grid" };
-const _hoisted_181 = { class: "priority-field" };
-const _hoisted_182 = { class: "priority-chips" };
-const _hoisted_183 = ["onClick"];
 const _hoisted_184 = { class: "field-cell" };
-const _hoisted_185 = { class: "cell-hint" };
-const _hoisted_186 = { class: "priority-field mt-3" };
-const _hoisted_187 = { class: "priority-chips" };
-const _hoisted_188 = ["onClick"];
-const _hoisted_189 = { class: "fmt-order" };
+const _hoisted_185 = { class: "field-cell" };
+const _hoisted_186 = { class: "tab-body" };
+const _hoisted_187 = { class: "field-grid" };
+const _hoisted_188 = { class: "priority-field" };
+const _hoisted_189 = { class: "priority-chips" };
 const _hoisted_190 = ["onClick"];
-const _hoisted_191 = { class: "field-grid" };
-const _hoisted_192 = { class: "field-cell" };
-const _hoisted_193 = { class: "field-cell name-format-cell" };
-const _hoisted_194 = { class: "format-options" };
-const _hoisted_195 = ["value", "checked", "onChange"];
-const _hoisted_196 = { class: "format-option__body" };
-const _hoisted_197 = { class: "format-option__title" };
-const _hoisted_198 = { class: "format-option__desc" };
-const _hoisted_199 = { class: "priority-field" };
-const _hoisted_200 = { class: "priority-chips" };
-const _hoisted_201 = ["onClick"];
-const _hoisted_202 = { class: "fmt-order" };
-const _hoisted_203 = ["onClick"];
-const _hoisted_204 = { class: "switch-grid" };
-const _hoisted_205 = { class: "switch-item" };
-const _hoisted_206 = { class: "switch-item" };
-const _hoisted_207 = { class: "switch-item" };
-const _hoisted_208 = { class: "switch-item" };
-const _hoisted_209 = {
+const _hoisted_191 = { class: "field-cell" };
+const _hoisted_192 = { class: "cell-hint" };
+const _hoisted_193 = { class: "priority-field mt-3" };
+const _hoisted_194 = { class: "priority-chips" };
+const _hoisted_195 = ["onClick"];
+const _hoisted_196 = { class: "fmt-order" };
+const _hoisted_197 = ["onClick"];
+const _hoisted_198 = { class: "field-grid" };
+const _hoisted_199 = { class: "field-cell" };
+const _hoisted_200 = { class: "field-cell name-format-cell" };
+const _hoisted_201 = { class: "format-options" };
+const _hoisted_202 = ["value", "checked", "onChange"];
+const _hoisted_203 = { class: "format-option__body" };
+const _hoisted_204 = { class: "format-option__title" };
+const _hoisted_205 = { class: "format-option__desc" };
+const _hoisted_206 = { class: "priority-field" };
+const _hoisted_207 = { class: "priority-chips" };
+const _hoisted_208 = ["onClick"];
+const _hoisted_209 = { class: "fmt-order" };
+const _hoisted_210 = ["onClick"];
+const _hoisted_211 = { class: "switch-grid" };
+const _hoisted_212 = { class: "switch-item" };
+const _hoisted_213 = { class: "switch-item" };
+const _hoisted_214 = { class: "switch-item" };
+const _hoisted_215 = { class: "switch-item" };
+const _hoisted_216 = {
   key: 0,
   class: "switch-item"
 };
-const _hoisted_210 = {
+const _hoisted_217 = {
   key: 0,
   class: "encoding-progress"
 };
-const _hoisted_211 = { class: "encoding-progress__text" };
-const _hoisted_212 = { key: 0 };
-const _hoisted_213 = {
+const _hoisted_218 = { class: "encoding-progress__text" };
+const _hoisted_219 = { key: 0 };
+const _hoisted_220 = {
   key: 1,
   class: "radio-group"
 };
-const _hoisted_214 = ["value", "checked", "onChange"];
-const _hoisted_215 = { class: "dep-list mt-3" };
-const _hoisted_216 = { class: "dep-row dep-row--head" };
-const _hoisted_217 = { class: "dep-actions" };
-const _hoisted_218 = { class: "dep-row" };
-const _hoisted_219 = { class: "dep-hint" };
-const _hoisted_220 = { class: "cell-hint mt-1" };
-const _hoisted_221 = { class: "tool-block mt-3" };
-const _hoisted_222 = { class: "field-cell" };
-const _hoisted_223 = { class: "cell-hint" };
-const _hoisted_224 = { class: "install-actions" };
-const _hoisted_225 = { class: "install-guide mt-2" };
-const _hoisted_226 = { class: "install-guide__acc" };
-const _hoisted_227 = { class: "install-guide__acc-body" };
-const _hoisted_228 = { class: "install-guide__acc" };
-const _hoisted_229 = { class: "install-guide__acc-body" };
-const _hoisted_230 = { class: "switch-item" };
-const _hoisted_231 = {
+const _hoisted_221 = ["value", "checked", "onChange"];
+const _hoisted_222 = { class: "dep-list mt-3" };
+const _hoisted_223 = { class: "dep-row dep-row--head" };
+const _hoisted_224 = { class: "dep-actions" };
+const _hoisted_225 = { class: "dep-row" };
+const _hoisted_226 = { class: "dep-hint" };
+const _hoisted_227 = { class: "cell-hint mt-1" };
+const _hoisted_228 = { class: "tool-block mt-3" };
+const _hoisted_229 = { class: "tool-block__title" };
+const _hoisted_230 = { class: "field-cell" };
+const _hoisted_231 = { class: "cell-hint" };
+const _hoisted_232 = { class: "install-actions" };
+const _hoisted_233 = { class: "install-guide mt-2" };
+const _hoisted_234 = { class: "install-guide__acc" };
+const _hoisted_235 = { class: "install-guide__acc-body" };
+const _hoisted_236 = { class: "install-guide__acc" };
+const _hoisted_237 = { class: "install-guide__acc-body" };
+const _hoisted_238 = { class: "switch-item" };
+const _hoisted_239 = {
   key: 0,
   class: "switch-item mt-2"
 };
-const _hoisted_232 = {
+const _hoisted_240 = {
   key: 0,
   class: "encoding-progress"
 };
-const _hoisted_233 = { class: "encoding-progress__text" };
-const _hoisted_234 = { key: 0 };
-const _hoisted_235 = {
+const _hoisted_241 = { class: "encoding-progress__text" };
+const _hoisted_242 = { key: 0 };
+const _hoisted_243 = {
   key: 1,
   class: "radio-group"
 };
-const _hoisted_236 = ["value", "checked", "onChange"];
-const _hoisted_237 = { class: "dep-list mt-3" };
-const _hoisted_238 = { class: "dep-row dep-row--head" };
-const _hoisted_239 = { class: "dep-actions" };
-const _hoisted_240 = { class: "dep-row" };
-const _hoisted_241 = { class: "dep-hint" };
-const _hoisted_242 = { class: "cell-hint mt-1" };
-const _hoisted_243 = { class: "tool-block mt-3" };
-const _hoisted_244 = { class: "field-cell" };
-const _hoisted_245 = { class: "cell-hint" };
-const _hoisted_246 = { class: "install-actions" };
-const _hoisted_247 = { class: "install-guide mt-2" };
-const _hoisted_248 = { class: "install-guide__acc" };
-const _hoisted_249 = { class: "install-guide__acc-body" };
-const _hoisted_250 = { class: "install-guide__acc" };
-const _hoisted_251 = { class: "install-guide__acc-body" };
-const _hoisted_252 = { class: "install-guide__list" };
-const _hoisted_253 = { class: "switch-item" };
-const _hoisted_254 = { class: "field-grid" };
-const _hoisted_255 = { class: "field-cell" };
-const _hoisted_256 = { class: "field-cell" };
-const _hoisted_257 = { class: "field-cell" };
-const _hoisted_258 = { class: "field-cell" };
-const _hoisted_259 = { class: "switch-item mt-2" };
-const _hoisted_260 = { class: "ai-window-head mt-3" };
-const _hoisted_261 = {
+const _hoisted_244 = ["value", "checked", "onChange"];
+const _hoisted_245 = { class: "dep-list mt-3" };
+const _hoisted_246 = { class: "dep-row dep-row--head" };
+const _hoisted_247 = { class: "dep-actions" };
+const _hoisted_248 = { class: "dep-row" };
+const _hoisted_249 = { class: "dep-hint" };
+const _hoisted_250 = { class: "cell-hint mt-1" };
+const _hoisted_251 = { class: "tool-block mt-3" };
+const _hoisted_252 = { class: "tool-block__title" };
+const _hoisted_253 = { class: "field-cell" };
+const _hoisted_254 = { class: "cell-hint" };
+const _hoisted_255 = { class: "install-actions" };
+const _hoisted_256 = { class: "install-guide mt-2" };
+const _hoisted_257 = { class: "install-guide__acc" };
+const _hoisted_258 = { class: "install-guide__acc-body" };
+const _hoisted_259 = { class: "install-guide__acc" };
+const _hoisted_260 = { class: "install-guide__acc-body" };
+const _hoisted_261 = { class: "install-guide__list" };
+const _hoisted_262 = { class: "switch-item" };
+const _hoisted_263 = { class: "field-grid" };
+const _hoisted_264 = { class: "field-cell" };
+const _hoisted_265 = { class: "field-cell" };
+const _hoisted_266 = { class: "field-cell" };
+const _hoisted_267 = { class: "field-cell" };
+const _hoisted_268 = { class: "switch-item mt-2" };
+const _hoisted_269 = { class: "ai-window-head mt-3" };
+const _hoisted_270 = {
   key: 0,
   class: "ai-window-empty"
 };
-const _hoisted_262 = { class: "ai-window-days" };
-const _hoisted_263 = ["onClick"];
-const _hoisted_264 = { class: "ai-window-time" };
-const _hoisted_265 = { class: "ai-window-summary" };
-const _hoisted_266 = { class: "install-actions mt-3" };
-const _hoisted_267 = { class: "cell-hint mt-1" };
-const _hoisted_268 = { class: "tab-body" };
-const _hoisted_269 = { class: "switch-item" };
-const _hoisted_270 = { class: "field-cell" };
-const _hoisted_271 = { class: "cell-hint" };
-const _hoisted_272 = {
+const _hoisted_271 = { class: "ai-window-days" };
+const _hoisted_272 = ["onClick"];
+const _hoisted_273 = { class: "ai-window-time" };
+const _hoisted_274 = { class: "ai-window-summary" };
+const _hoisted_275 = { class: "install-actions mt-3" };
+const _hoisted_276 = { class: "cell-hint mt-1" };
+const _hoisted_277 = { class: "tab-body" };
+const _hoisted_278 = { class: "switch-item" };
+const _hoisted_279 = { class: "field-cell" };
+const _hoisted_280 = { class: "cell-hint" };
+const _hoisted_281 = {
   key: 0,
   class: "field-grid mt-2"
 };
-const _hoisted_273 = { class: "field-cell" };
-const _hoisted_274 = { class: "field-cell" };
-const _hoisted_275 = { class: "switch-cell" };
+const _hoisted_282 = { class: "field-cell" };
+const _hoisted_283 = { class: "field-cell" };
+const _hoisted_284 = { class: "switch-cell" };
 
 const {computed,onBeforeUnmount,onMounted,reactive,ref} = await importShared('vue');
 
@@ -1823,10 +1832,10 @@ return (_ctx, _cache) => {
   const _component_v_card_text = _resolveComponent("v-card-text");
   const _component_v_card = _resolveComponent("v-card");
   const _component_v_card_title = _resolveComponent("v-card-title");
+  const _component_v_chip = _resolveComponent("v-chip");
   const _component_v_text_field = _resolveComponent("v-text-field");
   const _component_v_icon = _resolveComponent("v-icon");
   const _component_v_select = _resolveComponent("v-select");
-  const _component_v_chip = _resolveComponent("v-chip");
   const _component_v_textarea = _resolveComponent("v-textarea");
   const _component_v_progress_linear = _resolveComponent("v-progress-linear");
 
@@ -2116,9 +2125,24 @@ return (_ctx, _cache) => {
                     (model.pgs_ocr && model.probe_embedded)
                       ? (_openBlock(), _createElementBlock(_Fragment, { key: 0 }, [
                           _createElementVNode("div", _hoisted_23, [
-                            _cache[151] || (_cache[151] = _createElementVNode("div", { class: "tool-block__title" }, "tesseract + chi_sim", -1)),
                             _createElementVNode("div", _hoisted_24, [
-                              _cache[134] || (_cache[134] = _createElementVNode("div", { class: "cell-label" }, "tesseract + chi_sim 安装目录（图形字幕 OCR 专用）", -1)),
+                              _cache[135] || (_cache[135] = _createTextVNode("tesseract + chi_sim ", -1)),
+                              (pgsTesseractReady.value)
+                                ? (_openBlock(), _createBlock(_component_v_chip, {
+                                    key: 0,
+                                    color: "success",
+                                    size: "small",
+                                    variant: "tonal"
+                                  }, {
+                                    default: _withCtx(() => [...(_cache[134] || (_cache[134] = [
+                                      _createTextVNode("已就绪", -1)
+                                    ]))]),
+                                    _: 1
+                                  }))
+                                : _createCommentVNode("", true)
+                            ]),
+                            _createElementVNode("div", _hoisted_25, [
+                              _cache[136] || (_cache[136] = _createElementVNode("div", { class: "cell-label" }, "tesseract + chi_sim 安装目录（图形字幕 OCR 专用）", -1)),
                               _createVNode(_component_v_text_field, {
                                 modelValue: model.pgs_tess_dir,
                                 "onUpdate:modelValue": _cache[11] || (_cache[11] = $event => ((model.pgs_tess_dir) = $event)),
@@ -2128,10 +2152,10 @@ return (_ctx, _cache) => {
                                 placeholder: "/config/tools/tesseract-pgs（留空与「硬字幕检测」共用一份）",
                                 onBlur: loadPgsStatus
                               }, null, 8, ["modelValue"]),
-                              _createElementVNode("div", _hoisted_25, _toDisplayString(pgsStatus.value.tesseractText || '检测中…'), 1),
-                              _cache[135] || (_cache[135] = _createElementVNode("div", { class: "cell-hint" }, " 这里指的是这块功能自己用的那套 tesseract；留空就跟「硬字幕检测」共用同一份。 想两边各装一份、互不影响，就单独填一个目录再用下面的按钮安装。 ", -1))
+                              _createElementVNode("div", _hoisted_26, _toDisplayString(pgsStatus.value.tesseractText || '检测中…'), 1),
+                              _cache[137] || (_cache[137] = _createElementVNode("div", { class: "cell-hint" }, " 这里指的是这块功能自己用的那套 tesseract；留空就跟「硬字幕检测」共用同一份。 想两边各装一份、互不影响，就单独填一个目录再用下面的按钮安装。 ", -1))
                             ]),
-                            _createElementVNode("div", _hoisted_26, [
+                            _createElementVNode("div", _hoisted_27, [
                               _createVNode(_component_v_btn, {
                                 color: "primary",
                                 variant: "flat",
@@ -2141,7 +2165,7 @@ return (_ctx, _cache) => {
                                 disabled: Boolean(pgsToolBusy.value && pgsToolBusy.value !== 'tesseract'),
                                 onClick: _cache[12] || (_cache[12] = $event => (ensureTesseractForPgs('online', model.pgs_tess_dir)))
                               }, {
-                                default: _withCtx(() => [...(_cache[136] || (_cache[136] = [
+                                default: _withCtx(() => [...(_cache[138] || (_cache[138] = [
                                   _createTextVNode("安装 / 修复", -1)
                                 ]))]),
                                 _: 1
@@ -2152,7 +2176,7 @@ return (_ctx, _cache) => {
                                 size: "small",
                                 onClick: loadPgsStatus
                               }, {
-                                default: _withCtx(() => [...(_cache[137] || (_cache[137] = [
+                                default: _withCtx(() => [...(_cache[139] || (_cache[139] = [
                                   _createTextVNode("刷新状态", -1)
                                 ]))]),
                                 _: 1
@@ -2164,19 +2188,19 @@ return (_ctx, _cache) => {
                                 disabled: Boolean(pgsToolBusy.value) || !pgsStatus.value.tesseract,
                                 onClick: _cache[13] || (_cache[13] = $event => (uninstallTesseract(model.pgs_tess_dir)))
                               }, {
-                                default: _withCtx(() => [...(_cache[138] || (_cache[138] = [
+                                default: _withCtx(() => [...(_cache[140] || (_cache[140] = [
                                   _createTextVNode("卸载", -1)
                                 ]))]),
                                 _: 1
                               }, 8, ["disabled"])
                             ]),
-                            _createElementVNode("div", _hoisted_27, [
-                              _createElementVNode("div", _hoisted_28, [
+                            _createElementVNode("div", _hoisted_28, [
+                              _createElementVNode("div", _hoisted_29, [
                                 _createElementVNode("div", {
                                   class: "install-guide__acc-head",
                                   onClick: _cache[14] || (_cache[14] = $event => (toggleGuide('G1-on')))
                                 }, [
-                                  _cache[139] || (_cache[139] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
+                                  _cache[141] || (_cache[141] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
                                   _createVNode(_component_v_icon, { size: "18" }, {
                                     default: _withCtx(() => [
                                       _createTextVNode(_toDisplayString(guideOpen['G1-on'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -2184,7 +2208,7 @@ return (_ctx, _cache) => {
                                     _: 1
                                   })
                                 ]),
-                                _withDirectives(_createElementVNode("div", _hoisted_29, [...(_cache[140] || (_cache[140] = [
+                                _withDirectives(_createElementVNode("div", _hoisted_30, [...(_cache[142] || (_cache[142] = [
                                   _createElementVNode("ol", { class: "install-guide__list" }, [
                                     _createElementVNode("li", null, [
                                       _createTextVNode("确认容器能访问 "),
@@ -2198,12 +2222,12 @@ return (_ctx, _cache) => {
                                   [_vShow, guideOpen['G1-on']]
                                 ])
                               ]),
-                              _createElementVNode("div", _hoisted_30, [
+                              _createElementVNode("div", _hoisted_31, [
                                 _createElementVNode("div", {
                                   class: "install-guide__acc-head",
                                   onClick: _cache[15] || (_cache[15] = $event => (toggleGuide('G1-off')))
                                 }, [
-                                  _cache[141] || (_cache[141] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
+                                  _cache[143] || (_cache[143] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
                                   _createVNode(_component_v_icon, { size: "18" }, {
                                     default: _withCtx(() => [
                                       _createTextVNode(_toDisplayString(guideOpen['G1-off'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -2211,32 +2235,32 @@ return (_ctx, _cache) => {
                                     _: 1
                                   })
                                 ]),
-                                _withDirectives(_createElementVNode("div", _hoisted_31, [
-                                  _createElementVNode("ol", _hoisted_32, [
+                                _withDirectives(_createElementVNode("div", _hoisted_32, [
+                                  _createElementVNode("ol", _hoisted_33, [
                                     _createElementVNode("li", null, [
-                                      _cache[142] || (_cache[142] = _createTextVNode(" 在能上网的机器上下载 ", -1)),
-                                      _cache[143] || (_cache[143] = _createElementVNode("code", null, "chi_sim.traineddata", -1)),
-                                      _cache[144] || (_cache[144] = _createTextVNode(" （", -1)),
-                                      _cache[145] || (_cache[145] = _createElementVNode("a", {
+                                      _cache[144] || (_cache[144] = _createTextVNode(" 在能上网的机器上下载 ", -1)),
+                                      _cache[145] || (_cache[145] = _createElementVNode("code", null, "chi_sim.traineddata", -1)),
+                                      _cache[146] || (_cache[146] = _createTextVNode(" （", -1)),
+                                      _cache[147] || (_cache[147] = _createElementVNode("a", {
                                         href: "https://github.com/tesseract-ocr/tessdata_fast/raw/main/chi_sim.traineddata",
                                         target: "_blank",
                                         rel: "noopener"
                                       }, "tessdata_fast", -1)),
-                                      _cache[146] || (_cache[146] = _createTextVNode(" / ", -1)),
-                                      _cache[147] || (_cache[147] = _createElementVNode("a", {
+                                      _cache[148] || (_cache[148] = _createTextVNode(" / ", -1)),
+                                      _cache[149] || (_cache[149] = _createElementVNode("a", {
                                         href: "https://github.com/tesseract-ocr/tessdata/raw/main/chi_sim.traineddata",
                                         target: "_blank",
                                         rel: "noopener"
                                       }, "tessdata", -1)),
-                                      _cache[148] || (_cache[148] = _createTextVNode("）， 放进 ", -1)),
+                                      _cache[150] || (_cache[150] = _createTextVNode("）， 放进 ", -1)),
                                       _createElementVNode("code", null, _toDisplayString((pgsStatus.value && pgsStatus.value.tessdata) || ((model.hardsub_dir || '/config/tools/tesseract') + '/tessdata')), 1)
                                     ]),
-                                    _cache[149] || (_cache[149] = _createElementVNode("li", null, [
+                                    _cache[151] || (_cache[151] = _createElementVNode("li", null, [
                                       _createTextVNode("可执行文件与库仍需自备：从 Debian "),
                                       _createElementVNode("code", null, ".deb"),
                                       _createTextVNode(" 解包到上面的目录，或先在能联网的环境装一次再把整个目录拷过来")
                                     ], -1)),
-                                    _cache[150] || (_cache[150] = _createElementVNode("li", null, "点「刷新状态」确认显示「可用」；语言包是纯数据，跨架构可直接复用", -1))
+                                    _cache[152] || (_cache[152] = _createElementVNode("li", null, "点「刷新状态」确认显示「可用」；语言包是纯数据，跨架构可直接复用", -1))
                                   ])
                                 ], 512), [
                                   [_vShow, guideOpen['G1-off']]
@@ -2244,10 +2268,25 @@ return (_ctx, _cache) => {
                               ])
                             ])
                           ]),
-                          _createElementVNode("div", _hoisted_33, [
-                            _cache[160] || (_cache[160] = _createElementVNode("div", { class: "tool-block__title" }, "pyav", -1)),
-                            _createElementVNode("div", _hoisted_34, [
-                              _cache[152] || (_cache[152] = _createElementVNode("div", { class: "cell-label" }, "pyav 安装目录", -1)),
+                          _createElementVNode("div", _hoisted_34, [
+                            _createElementVNode("div", _hoisted_35, [
+                              _cache[154] || (_cache[154] = _createTextVNode("pyav ", -1)),
+                              (pgsStatus.value.pyav)
+                                ? (_openBlock(), _createBlock(_component_v_chip, {
+                                    key: 0,
+                                    color: "success",
+                                    size: "small",
+                                    variant: "tonal"
+                                  }, {
+                                    default: _withCtx(() => [...(_cache[153] || (_cache[153] = [
+                                      _createTextVNode("已就绪", -1)
+                                    ]))]),
+                                    _: 1
+                                  }))
+                                : _createCommentVNode("", true)
+                            ]),
+                            _createElementVNode("div", _hoisted_36, [
+                              _cache[155] || (_cache[155] = _createElementVNode("div", { class: "cell-label" }, "pyav 安装目录", -1)),
                               _createVNode(_component_v_text_field, {
                                 modelValue: model.pyav_dir,
                                 "onUpdate:modelValue": _cache[16] || (_cache[16] = $event => ((model.pyav_dir) = $event)),
@@ -2257,9 +2296,9 @@ return (_ctx, _cache) => {
                                 placeholder: "/config/tools/subtitlepgs",
                                 onBlur: loadPgsStatus
                               }, null, 8, ["modelValue"]),
-                              _createElementVNode("div", _hoisted_35, _toDisplayString(pgsStatus.value.pyavText || '检测中…'), 1)
+                              _createElementVNode("div", _hoisted_37, _toDisplayString(pgsStatus.value.pyavText || '检测中…'), 1)
                             ]),
-                            _createElementVNode("div", _hoisted_36, [
+                            _createElementVNode("div", _hoisted_38, [
                               _createVNode(_component_v_btn, {
                                 color: "primary",
                                 variant: "flat",
@@ -2269,7 +2308,7 @@ return (_ctx, _cache) => {
                                 disabled: Boolean(pgsToolBusy.value && pgsToolBusy.value !== 'pyav'),
                                 onClick: _cache[17] || (_cache[17] = $event => (installPyav('online')))
                               }, {
-                                default: _withCtx(() => [...(_cache[153] || (_cache[153] = [
+                                default: _withCtx(() => [...(_cache[156] || (_cache[156] = [
                                   _createTextVNode("安装 / 修复", -1)
                                 ]))]),
                                 _: 1
@@ -2280,7 +2319,7 @@ return (_ctx, _cache) => {
                                 size: "small",
                                 onClick: loadPgsStatus
                               }, {
-                                default: _withCtx(() => [...(_cache[154] || (_cache[154] = [
+                                default: _withCtx(() => [...(_cache[157] || (_cache[157] = [
                                   _createTextVNode("刷新状态", -1)
                                 ]))]),
                                 _: 1
@@ -2292,19 +2331,19 @@ return (_ctx, _cache) => {
                                 disabled: Boolean(pgsToolBusy.value) || !pgsStatus.value.pyav,
                                 onClick: uninstallPyav
                               }, {
-                                default: _withCtx(() => [...(_cache[155] || (_cache[155] = [
+                                default: _withCtx(() => [...(_cache[158] || (_cache[158] = [
                                   _createTextVNode("卸载", -1)
                                 ]))]),
                                 _: 1
                               }, 8, ["disabled"])
                             ]),
-                            _createElementVNode("div", _hoisted_37, [
-                              _createElementVNode("div", _hoisted_38, [
+                            _createElementVNode("div", _hoisted_39, [
+                              _createElementVNode("div", _hoisted_40, [
                                 _createElementVNode("div", {
                                   class: "install-guide__acc-head",
                                   onClick: _cache[18] || (_cache[18] = $event => (toggleGuide('G2-on')))
                                 }, [
-                                  _cache[156] || (_cache[156] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
+                                  _cache[159] || (_cache[159] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
                                   _createVNode(_component_v_icon, { size: "18" }, {
                                     default: _withCtx(() => [
                                       _createTextVNode(_toDisplayString(guideOpen['G2-on'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -2312,7 +2351,7 @@ return (_ctx, _cache) => {
                                     _: 1
                                   })
                                 ]),
-                                _withDirectives(_createElementVNode("div", _hoisted_39, [...(_cache[157] || (_cache[157] = [
+                                _withDirectives(_createElementVNode("div", _hoisted_41, [...(_cache[160] || (_cache[160] = [
                                   _createElementVNode("ol", { class: "install-guide__list" }, [
                                     _createElementVNode("li", null, [
                                       _createTextVNode("容器能访问 pypi.org 时直接点「安装 / 修复」，插件用 "),
@@ -2331,12 +2370,12 @@ return (_ctx, _cache) => {
                                   [_vShow, guideOpen['G2-on']]
                                 ])
                               ]),
-                              _createElementVNode("div", _hoisted_40, [
+                              _createElementVNode("div", _hoisted_42, [
                                 _createElementVNode("div", {
                                   class: "install-guide__acc-head",
                                   onClick: _cache[19] || (_cache[19] = $event => (toggleGuide('G2-off')))
                                 }, [
-                                  _cache[158] || (_cache[158] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
+                                  _cache[161] || (_cache[161] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
                                   _createVNode(_component_v_icon, { size: "18" }, {
                                     default: _withCtx(() => [
                                       _createTextVNode(_toDisplayString(guideOpen['G2-off'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -2344,7 +2383,7 @@ return (_ctx, _cache) => {
                                     _: 1
                                   })
                                 ]),
-                                _withDirectives(_createElementVNode("div", _hoisted_41, [...(_cache[159] || (_cache[159] = [
+                                _withDirectives(_createElementVNode("div", _hoisted_43, [...(_cache[162] || (_cache[162] = [
                                   _createElementVNode("ol", { class: "install-guide__list" }, [
                                     _createElementVNode("li", null, [
                                       _createTextVNode("在能上网的机器上执行 "),
@@ -2393,14 +2432,14 @@ return (_ctx, _cache) => {
             }, {
               default: _withCtx(() => [
                 _createVNode(_component_v_card_title, { class: "block-title" }, {
-                  default: _withCtx(() => [...(_cache[161] || (_cache[161] = [
+                  default: _withCtx(() => [...(_cache[163] || (_cache[163] = [
                     _createTextVNode("硬字幕检测", -1)
                   ]))]),
                   _: 1
                 }),
                 _createVNode(_component_v_card_text, null, {
                   default: _withCtx(() => [
-                    _createElementVNode("div", _hoisted_42, [
+                    _createElementVNode("div", _hoisted_44, [
                       _createVNode(_component_v_switch, {
                         modelValue: model.hardsub_detect,
                         "onUpdate:modelValue": [
@@ -2412,7 +2451,7 @@ return (_ctx, _cache) => {
                         inset: "",
                         density: "compact"
                       }, null, 8, ["modelValue"]),
-                      _cache[162] || (_cache[162] = _createElementVNode("div", { class: "switch-hint" }, [
+                      _cache[164] || (_cache[164] = _createElementVNode("div", { class: "switch-hint" }, [
                         _createTextVNode(" 外挂与内封都没有中字时，抽样画面用 OCR 判断是否已带中文字幕；命中则不再算作缺口， 避免硬字幕片被反复判缺、反复去下载。"),
                         _createElementVNode("strong", null, "不产出字幕文件"),
                         _createTextVNode("，只做「有没有中字」的判定。 与上方的「内封中文字幕」互相独立：两个开关各管各的，tesseract 只是两边共用的一件工具。 "),
@@ -2421,7 +2460,7 @@ return (_ctx, _cache) => {
                       ], -1))
                     ]),
                     (model.hardsub_detect)
-                      ? (_openBlock(), _createElementBlock("div", _hoisted_43, [
+                      ? (_openBlock(), _createElementBlock("div", _hoisted_45, [
                           _createVNode(_component_v_switch, {
                             modelValue: model.hardsub_new_only,
                             "onUpdate:modelValue": _cache[21] || (_cache[21] = $event => ((model.hardsub_new_only) = $event)),
@@ -2430,13 +2469,13 @@ return (_ctx, _cache) => {
                             inset: "",
                             density: "compact"
                           }, null, 8, ["modelValue"]),
-                          _cache[163] || (_cache[163] = _createElementVNode("div", { class: "switch-hint" }, " 开启（默认）：已有硬字幕结论的老影片不再重复抽帧，只处理新入库的文件； 关闭：每次扫描都对仍缺中字的影片重新抽帧，结果更及时但整盘扫描会慢很多。 ", -1))
+                          _cache[165] || (_cache[165] = _createElementVNode("div", { class: "switch-hint" }, " 开启（默认）：已有硬字幕结论的老影片不再重复抽帧，只处理新入库的文件； 关闭：每次扫描都对仍缺中字的影片重新抽帧，结果更及时但整盘扫描会慢很多。 ", -1))
                         ]))
                       : _createCommentVNode("", true),
                     (model.hardsub_detect)
-                      ? (_openBlock(), _createElementBlock("div", _hoisted_44, [
-                          _createElementVNode("div", _hoisted_45, [
-                            _cache[164] || (_cache[164] = _createElementVNode("div", { class: "cell-label" }, "抽样帧数", -1)),
+                      ? (_openBlock(), _createElementBlock("div", _hoisted_46, [
+                          _createElementVNode("div", _hoisted_47, [
+                            _cache[166] || (_cache[166] = _createElementVNode("div", { class: "cell-label" }, "抽样帧数", -1)),
                             _createVNode(_component_v_text_field, {
                               modelValue: model.hardsub_samples,
                               "onUpdate:modelValue": _cache[22] || (_cache[22] = $event => ((model.hardsub_samples) = $event)),
@@ -2448,10 +2487,10 @@ return (_ctx, _cache) => {
                               variant: "outlined",
                               "hide-details": ""
                             }, null, 8, ["modelValue"]),
-                            _cache[165] || (_cache[165] = _createElementVNode("div", { class: "cell-hint" }, " 沿整部片均匀抽取多少帧做 OCR；抽得越多越准也越慢，每部约 15~40 秒 ", -1))
+                            _cache[167] || (_cache[167] = _createElementVNode("div", { class: "cell-hint" }, " 沿整部片均匀抽取多少帧做 OCR；抽得越多越准也越慢，每部约 15~40 秒 ", -1))
                           ]),
-                          _createElementVNode("div", _hoisted_46, [
-                            _cache[166] || (_cache[166] = _createElementVNode("div", { class: "cell-label" }, "命中帧数阈值", -1)),
+                          _createElementVNode("div", _hoisted_48, [
+                            _cache[168] || (_cache[168] = _createElementVNode("div", { class: "cell-label" }, "命中帧数阈值", -1)),
                             _createVNode(_component_v_text_field, {
                               modelValue: model.hardsub_min_hits,
                               "onUpdate:modelValue": _cache[23] || (_cache[23] = $event => ((model.hardsub_min_hits) = $event)),
@@ -2463,48 +2502,63 @@ return (_ctx, _cache) => {
                               variant: "outlined",
                               "hide-details": ""
                             }, null, 8, ["modelValue"]),
-                            _cache[167] || (_cache[167] = _createElementVNode("div", { class: "cell-hint" }, " 识别到多少帧是中文台词才判为「已有中文字幕」；达到阈值即提前结束检测 ", -1))
+                            _cache[169] || (_cache[169] = _createElementVNode("div", { class: "cell-hint" }, " 识别到多少帧是中文台词才判为「已有中文字幕」；达到阈值即提前结束检测 ", -1))
                           ])
                         ]))
                       : _createCommentVNode("", true),
-                    _createElementVNode("div", _hoisted_47, [
-                      _createElementVNode("div", _hoisted_48, [
-                        _cache[169] || (_cache[169] = _createElementVNode("span", { class: "dep-name" }, "依赖总览", -1)),
-                        _cache[170] || (_cache[170] = _createElementVNode("span", { class: "dep-hint" }, "各项是否可用，点右侧「刷新」重新检测", -1)),
-                        _createElementVNode("span", _hoisted_49, [
+                    _createElementVNode("div", _hoisted_49, [
+                      _createElementVNode("div", _hoisted_50, [
+                        _cache[171] || (_cache[171] = _createElementVNode("span", { class: "dep-name" }, "依赖总览", -1)),
+                        _cache[172] || (_cache[172] = _createElementVNode("span", { class: "dep-hint" }, "各项是否可用，点右侧「刷新」重新检测", -1)),
+                        _createElementVNode("span", _hoisted_51, [
                           _createVNode(_component_v_btn, {
                             size: "x-small",
                             variant: "text",
                             "prepend-icon": "mdi-refresh",
                             onClick: loadTesseractStatus
                           }, {
-                            default: _withCtx(() => [...(_cache[168] || (_cache[168] = [
+                            default: _withCtx(() => [...(_cache[170] || (_cache[170] = [
                               _createTextVNode("刷新", -1)
                             ]))]),
                             _: 1
                           })
                         ])
                       ]),
-                      _createElementVNode("div", _hoisted_50, [
-                        _cache[171] || (_cache[171] = _createElementVNode("span", { class: "dep-name" }, "tesseract + chi_sim", -1)),
+                      _createElementVNode("div", _hoisted_52, [
+                        _cache[173] || (_cache[173] = _createElementVNode("span", { class: "dep-name" }, "tesseract + chi_sim", -1)),
                         _createElementVNode("span", {
                           class: _normalizeClass(["dep-state", tesseractStatus.value && tesseractStatus.value.available ? 'ok' : 'bad'])
                         }, _toDisplayString(tesseractStatus.value && tesseractStatus.value.available ? '✓' : '✗'), 3),
-                        _createElementVNode("span", _hoisted_51, _toDisplayString(tesseractStatusText.value), 1)
+                        _createElementVNode("span", _hoisted_53, _toDisplayString(tesseractStatusText.value), 1)
                       ])
                     ]),
-                    _createElementVNode("div", _hoisted_52, [
-                      _cache[172] || (_cache[172] = _createTextVNode(" 当前容器：架构 ", -1)),
+                    _createElementVNode("div", _hoisted_54, [
+                      _cache[174] || (_cache[174] = _createTextVNode(" 当前容器：架构 ", -1)),
                       _createElementVNode("code", null, _toDisplayString((tesseractStatus.value && tesseractStatus.value.wheel_arch) || '未知'), 1),
-                      _cache[173] || (_cache[173] = _createTextVNode(" · Python ", -1)),
+                      _cache[175] || (_cache[175] = _createTextVNode(" · Python ", -1)),
                       _createElementVNode("code", null, _toDisplayString((tesseractStatus.value && tesseractStatus.value.python_version) || '未知'), 1),
-                      _cache[174] || (_cache[174] = _createTextVNode(" （离线安装的 wheel 文件名须包含 ", -1)),
+                      _cache[176] || (_cache[176] = _createTextVNode(" （离线安装的 wheel 文件名须包含 ", -1)),
                       _createElementVNode("code", null, _toDisplayString((tesseractStatus.value && tesseractStatus.value.python_tag) || 'cpXXX'), 1),
-                      _cache[175] || (_cache[175] = _createTextVNode(" 与本机架构） ", -1))
+                      _cache[177] || (_cache[177] = _createTextVNode(" 与本机架构） ", -1))
                     ]),
                     (model.hardsub_detect)
-                      ? (_openBlock(), _createElementBlock("div", _hoisted_53, [
-                          _cache[176] || (_cache[176] = _createElementVNode("div", { class: "cell-label" }, "tesseract 安装目录", -1)),
+                      ? (_openBlock(), _createElementBlock("div", _hoisted_55, [
+                          _createElementVNode("div", _hoisted_56, [
+                            _cache[179] || (_cache[179] = _createTextVNode("tesseract 安装目录 ", -1)),
+                            (tesseractStatus.value && tesseractStatus.value.available)
+                              ? (_openBlock(), _createBlock(_component_v_chip, {
+                                  key: 0,
+                                  color: "success",
+                                  size: "small",
+                                  variant: "tonal"
+                                }, {
+                                  default: _withCtx(() => [...(_cache[178] || (_cache[178] = [
+                                    _createTextVNode("已就绪", -1)
+                                  ]))]),
+                                  _: 1
+                                }))
+                              : _createCommentVNode("", true)
+                          ]),
                           _createVNode(_component_v_text_field, {
                             modelValue: model.hardsub_dir,
                             "onUpdate:modelValue": _cache[24] || (_cache[24] = $event => ((model.hardsub_dir) = $event)),
@@ -2514,11 +2568,11 @@ return (_ctx, _cache) => {
                             placeholder: "/config/tools/tesseract",
                             onBlur: loadTesseractStatus
                           }, null, 8, ["modelValue"]),
-                          _createElementVNode("div", _hoisted_54, _toDisplayString(tesseractStatusText.value), 1)
+                          _createElementVNode("div", _hoisted_57, _toDisplayString(tesseractStatusText.value), 1)
                         ]))
                       : _createCommentVNode("", true),
                     (model.hardsub_detect)
-                      ? (_openBlock(), _createElementBlock("div", _hoisted_55, [
+                      ? (_openBlock(), _createElementBlock("div", _hoisted_58, [
                           _createVNode(_component_v_btn, {
                             color: "primary",
                             variant: "flat",
@@ -2526,7 +2580,7 @@ return (_ctx, _cache) => {
                             loading: tesseractInstalling.value,
                             onClick: installTesseract
                           }, {
-                            default: _withCtx(() => [...(_cache[177] || (_cache[177] = [
+                            default: _withCtx(() => [...(_cache[180] || (_cache[180] = [
                               _createTextVNode("安装 / 修复", -1)
                             ]))]),
                             _: 1
@@ -2536,7 +2590,7 @@ return (_ctx, _cache) => {
                             "prepend-icon": "mdi-refresh",
                             onClick: loadTesseractStatus
                           }, {
-                            default: _withCtx(() => [...(_cache[178] || (_cache[178] = [
+                            default: _withCtx(() => [...(_cache[181] || (_cache[181] = [
                               _createTextVNode("刷新状态", -1)
                             ]))]),
                             _: 1
@@ -2548,7 +2602,7 @@ return (_ctx, _cache) => {
                             disabled: tesseractInstalling.value || !tesseractStatus.value || !tesseractStatus.value.available,
                             onClick: _cache[25] || (_cache[25] = $event => (uninstallTesseract(model.hardsub_dir)))
                           }, {
-                            default: _withCtx(() => [...(_cache[179] || (_cache[179] = [
+                            default: _withCtx(() => [...(_cache[182] || (_cache[182] = [
                               _createTextVNode("卸载", -1)
                             ]))]),
                             _: 1
@@ -2571,16 +2625,16 @@ return (_ctx, _cache) => {
                         }, 8, ["type"]))
                       : _createCommentVNode("", true),
                     (model.hardsub_detect && tesseractStatus.value && tesseractStatus.value.system_available)
-                      ? (_openBlock(), _createElementBlock("div", _hoisted_56, " 检测到系统内已有 tesseract（" + _toDisplayString(tesseractStatus.value.system_version) + "），但它装在系统目录， 容器重启后会丢失；建议点「安装 / 修复」换到上面的持久化目录。 ", 1))
+                      ? (_openBlock(), _createElementBlock("div", _hoisted_59, " 检测到系统内已有 tesseract（" + _toDisplayString(tesseractStatus.value.system_version) + "），但它装在系统目录， 容器重启后会丢失；建议点「安装 / 修复」换到上面的持久化目录。 ", 1))
                       : _createCommentVNode("", true),
                     (model.hardsub_detect)
-                      ? (_openBlock(), _createElementBlock("div", _hoisted_57, [
-                          _createElementVNode("div", _hoisted_58, [
+                      ? (_openBlock(), _createElementBlock("div", _hoisted_60, [
+                          _createElementVNode("div", _hoisted_61, [
                             _createElementVNode("div", {
                               class: "install-guide__acc-head",
                               onClick: _cache[26] || (_cache[26] = $event => (toggleGuide('G3-on')))
                             }, [
-                              _cache[180] || (_cache[180] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
+                              _cache[183] || (_cache[183] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
                               _createVNode(_component_v_icon, { size: "18" }, {
                                 default: _withCtx(() => [
                                   _createTextVNode(_toDisplayString(guideOpen['G3-on'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -2588,30 +2642,30 @@ return (_ctx, _cache) => {
                                 _: 1
                               })
                             ]),
-                            _withDirectives(_createElementVNode("div", _hoisted_59, [
-                              _createElementVNode("ol", _hoisted_60, [
-                                _cache[183] || (_cache[183] = _createElementVNode("li", null, [
+                            _withDirectives(_createElementVNode("div", _hoisted_62, [
+                              _createElementVNode("ol", _hoisted_63, [
+                                _cache[186] || (_cache[186] = _createElementVNode("li", null, [
                                   _createTextVNode("确认容器能访问 "),
                                   _createElementVNode("code", null, "deb.debian.org"),
                                   _createTextVNode("（走系统代理；实测直连只有 ~11KB/s）")
                                 ], -1)),
                                 _createElementVNode("li", null, [
-                                  _cache[181] || (_cache[181] = _createTextVNode(" 点「安装 / 修复」：插件从 Debian 官方仓库下载 .deb 解包到上面的目录， 按当前架构 ", -1)),
+                                  _cache[184] || (_cache[184] = _createTextVNode(" 点「安装 / 修复」：插件从 Debian 官方仓库下载 .deb 解包到上面的目录， 按当前架构 ", -1)),
                                   _createElementVNode("code", null, _toDisplayString((tesseractStatus.value && tesseractStatus.value.arch) || '—'), 1),
-                                  _cache[182] || (_cache[182] = _createTextVNode(" （x86_64→amd64、ARM64→arm64、ARM32→armhf）选包，并按 glibc 校验版本 （新版本可能要求更高 glibc，如 5.5.4 需 GLIBC_2.43，装前会退回兼容版本且保证二进制与库同版本） ", -1))
+                                  _cache[185] || (_cache[185] = _createTextVNode(" （x86_64→amd64、ARM64→arm64、ARM32→armhf）选包，并按 glibc 校验版本 （新版本可能要求更高 glibc，如 5.5.4 需 GLIBC_2.43，装前会退回兼容版本且保证二进制与库同版本） ", -1))
                                 ]),
-                                _cache[184] || (_cache[184] = _createElementVNode("li", null, "chi_sim 语言包优先安装；装完自动自检，状态显示「可用」即完成，容器重建不用重装", -1))
+                                _cache[187] || (_cache[187] = _createElementVNode("li", null, "chi_sim 语言包优先安装；装完自动自检，状态显示「可用」即完成，容器重建不用重装", -1))
                               ])
                             ], 512), [
                               [_vShow, guideOpen['G3-on']]
                             ])
                           ]),
-                          _createElementVNode("div", _hoisted_61, [
+                          _createElementVNode("div", _hoisted_64, [
                             _createElementVNode("div", {
                               class: "install-guide__acc-head",
                               onClick: _cache[27] || (_cache[27] = $event => (toggleGuide('G3-off')))
                             }, [
-                              _cache[185] || (_cache[185] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
+                              _cache[188] || (_cache[188] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
                               _createVNode(_component_v_icon, { size: "18" }, {
                                 default: _withCtx(() => [
                                   _createTextVNode(_toDisplayString(guideOpen['G3-off'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -2619,32 +2673,32 @@ return (_ctx, _cache) => {
                                 _: 1
                               })
                             ]),
-                            _withDirectives(_createElementVNode("div", _hoisted_62, [
-                              _createElementVNode("ol", _hoisted_63, [
+                            _withDirectives(_createElementVNode("div", _hoisted_65, [
+                              _createElementVNode("ol", _hoisted_66, [
                                 _createElementVNode("li", null, [
-                                  _cache[186] || (_cache[186] = _createTextVNode(" 手动下载 ", -1)),
-                                  _cache[187] || (_cache[187] = _createElementVNode("code", null, "chi_sim.traineddata", -1)),
-                                  _cache[188] || (_cache[188] = _createTextVNode(" （", -1)),
-                                  _cache[189] || (_cache[189] = _createElementVNode("a", {
+                                  _cache[189] || (_cache[189] = _createTextVNode(" 手动下载 ", -1)),
+                                  _cache[190] || (_cache[190] = _createElementVNode("code", null, "chi_sim.traineddata", -1)),
+                                  _cache[191] || (_cache[191] = _createTextVNode(" （", -1)),
+                                  _cache[192] || (_cache[192] = _createElementVNode("a", {
                                     href: "https://github.com/tesseract-ocr/tessdata_fast/raw/main/chi_sim.traineddata",
                                     target: "_blank",
                                     rel: "noopener"
                                   }, "tessdata_fast", -1)),
-                                  _cache[190] || (_cache[190] = _createTextVNode(" / ", -1)),
-                                  _cache[191] || (_cache[191] = _createElementVNode("a", {
+                                  _cache[193] || (_cache[193] = _createTextVNode(" / ", -1)),
+                                  _cache[194] || (_cache[194] = _createElementVNode("a", {
                                     href: "https://github.com/tesseract-ocr/tessdata/raw/main/chi_sim.traineddata",
                                     target: "_blank",
                                     rel: "noopener"
                                   }, "tessdata", -1)),
-                                  _cache[192] || (_cache[192] = _createTextVNode("）， 放到 ", -1)),
+                                  _cache[195] || (_cache[195] = _createTextVNode("）， 放到 ", -1)),
                                   _createElementVNode("code", null, _toDisplayString((tesseractStatus.value && tesseractStatus.value.tessdata) || '/config/tools/tesseract/tessdata'), 1)
                                 ]),
-                                _cache[193] || (_cache[193] = _createElementVNode("li", null, [
+                                _cache[196] || (_cache[196] = _createElementVNode("li", null, [
                                   _createTextVNode("可执行文件与库仍需自备：从 Debian "),
                                   _createElementVNode("code", null, ".deb"),
                                   _createTextVNode(" 解包到上面的目录，或先在能联网的环境装一次再把整个目录拷过来")
                                 ], -1)),
-                                _cache[194] || (_cache[194] = _createElementVNode("li", null, "点「刷新状态」确认显示「可用」；语言包是纯数据，跨架构可直接复用", -1))
+                                _cache[197] || (_cache[197] = _createElementVNode("li", null, "点「刷新状态」确认显示「可用」；语言包是纯数据，跨架构可直接复用", -1))
                               ])
                             ], 512), [
                               [_vShow, guideOpen['G3-off']]
@@ -2664,15 +2718,15 @@ return (_ctx, _cache) => {
             }, {
               default: _withCtx(() => [
                 _createVNode(_component_v_card_title, { class: "block-title" }, {
-                  default: _withCtx(() => [...(_cache[195] || (_cache[195] = [
+                  default: _withCtx(() => [...(_cache[198] || (_cache[198] = [
                     _createTextVNode("时间轴校正", -1)
                   ]))]),
                   _: 1
                 }),
                 _createVNode(_component_v_card_text, null, {
                   default: _withCtx(() => [
-                    _cache[239] || (_cache[239] = _createElementVNode("div", { class: "hint-block" }, "把「哪里有声音」比对音轨或内封字幕，算出字幕整体偏移与帧率偏差并自动修正；只应用高置信度结果，其余仅记录。", -1)),
-                    _createElementVNode("div", _hoisted_64, [
+                    _cache[245] || (_cache[245] = _createElementVNode("div", { class: "hint-block" }, "把「哪里有声音」比对音轨或内封字幕，算出字幕整体偏移与帧率偏差并自动修正；只应用高置信度结果，其余仅记录。", -1)),
+                    _createElementVNode("div", _hoisted_67, [
                       _createVNode(_component_v_switch, {
                         modelValue: model.fix_time_line,
                         "onUpdate:modelValue": _cache[28] || (_cache[28] = $event => ((model.fix_time_line) = $event)),
@@ -2681,13 +2735,13 @@ return (_ctx, _cache) => {
                         inset: "",
                         density: "compact"
                       }, null, 8, ["modelValue"]),
-                      _cache[196] || (_cache[196] = _createElementVNode("div", { class: "switch-hint" }, "补齐字幕后自动校准时间轴，也可在媒体库详情里手动调轴；关闭后下方参数与依赖都收起来", -1))
+                      _cache[199] || (_cache[199] = _createElementVNode("div", { class: "switch-hint" }, "补齐字幕后自动校准时间轴，也可在媒体库详情里手动调轴；关闭后下方参数与依赖都收起来", -1))
                     ]),
                     (model.fix_time_line)
                       ? (_openBlock(), _createElementBlock(_Fragment, { key: 0 }, [
-                          _createElementVNode("div", _hoisted_65, [
-                            _createElementVNode("div", _hoisted_66, [
-                              _cache[197] || (_cache[197] = _createElementVNode("div", { class: "cell-label" }, "最大偏移（秒）", -1)),
+                          _createElementVNode("div", _hoisted_68, [
+                            _createElementVNode("div", _hoisted_69, [
+                              _cache[200] || (_cache[200] = _createElementVNode("div", { class: "cell-label" }, "最大偏移（秒）", -1)),
                               _createVNode(_component_v_text_field, {
                                 modelValue: model.timeline_max_offset,
                                 "onUpdate:modelValue": _cache[29] || (_cache[29] = $event => ((model.timeline_max_offset) = $event)),
@@ -2697,10 +2751,10 @@ return (_ctx, _cache) => {
                                 variant: "outlined",
                                 "hide-details": ""
                               }, null, 8, ["modelValue"]),
-                              _cache[198] || (_cache[198] = _createElementVNode("div", { class: "cell-hint" }, "超出此范围视为对错了片，直接放弃", -1))
+                              _cache[201] || (_cache[201] = _createElementVNode("div", { class: "cell-hint" }, "超出此范围视为对错了片，直接放弃", -1))
                             ]),
-                            _createElementVNode("div", _hoisted_67, [
-                              _cache[199] || (_cache[199] = _createElementVNode("div", { class: "cell-label" }, "最小偏移（秒）", -1)),
+                            _createElementVNode("div", _hoisted_70, [
+                              _cache[202] || (_cache[202] = _createElementVNode("div", { class: "cell-label" }, "最小偏移（秒）", -1)),
                               _createVNode(_component_v_text_field, {
                                 modelValue: model.timeline_min_offset,
                                 "onUpdate:modelValue": _cache[30] || (_cache[30] = $event => ((model.timeline_min_offset) = $event)),
@@ -2711,10 +2765,10 @@ return (_ctx, _cache) => {
                                 variant: "outlined",
                                 "hide-details": ""
                               }, null, 8, ["modelValue"]),
-                              _cache[200] || (_cache[200] = _createElementVNode("div", { class: "cell-hint" }, "小于此值视为本来就对得上，不做微调", -1))
+                              _cache[203] || (_cache[203] = _createElementVNode("div", { class: "cell-hint" }, "小于此值视为本来就对得上，不做微调", -1))
                             ]),
-                            _createElementVNode("div", _hoisted_68, [
-                              _cache[201] || (_cache[201] = _createElementVNode("div", { class: "cell-label" }, "分析缓存有效期（小时）", -1)),
+                            _createElementVNode("div", _hoisted_71, [
+                              _cache[204] || (_cache[204] = _createElementVNode("div", { class: "cell-label" }, "分析缓存有效期（小时）", -1)),
                               _createVNode(_component_v_text_field, {
                                 modelValue: model.cache_ttl,
                                 "onUpdate:modelValue": _cache[31] || (_cache[31] = $event => ((model.cache_ttl) = $event)),
@@ -2724,10 +2778,10 @@ return (_ctx, _cache) => {
                                 variant: "outlined",
                                 "hide-details": ""
                               }, null, 8, ["modelValue"]),
-                              _cache[202] || (_cache[202] = _createElementVNode("div", { class: "cell-hint" }, "音轨特征缓存多久清理；0 表示不自动清理", -1))
+                              _cache[205] || (_cache[205] = _createElementVNode("div", { class: "cell-hint" }, "音轨特征缓存多久清理；0 表示不自动清理", -1))
                             ]),
-                            _createElementVNode("div", _hoisted_69, [
-                              _cache[203] || (_cache[203] = _createElementVNode("div", { class: "cell-label" }, "调轴线程数", -1)),
+                            _createElementVNode("div", _hoisted_72, [
+                              _cache[206] || (_cache[206] = _createElementVNode("div", { class: "cell-label" }, "调轴线程数", -1)),
                               _createVNode(_component_v_text_field, {
                                 modelValue: model.timeline_threads,
                                 "onUpdate:modelValue": _cache[32] || (_cache[32] = $event => ((model.timeline_threads) = $event)),
@@ -2737,21 +2791,21 @@ return (_ctx, _cache) => {
                                 variant: "outlined",
                                 "hide-details": ""
                               }, null, 8, ["modelValue"]),
-                              _cache[204] || (_cache[204] = _createElementVNode("div", { class: "cell-hint" }, "同时处理几个视频；每个都要解码音轨", -1))
+                              _cache[207] || (_cache[207] = _createElementVNode("div", { class: "cell-hint" }, "同时处理几个视频；每个都要解码音轨", -1))
                             ])
                           ]),
-                          _createElementVNode("div", _hoisted_70, [
-                            _createElementVNode("div", _hoisted_71, [
-                              _cache[206] || (_cache[206] = _createElementVNode("span", { class: "dep-name" }, "依赖总览", -1)),
-                              _cache[207] || (_cache[207] = _createElementVNode("span", { class: "dep-hint" }, "各项是否可用，点右侧「刷新」重新检测", -1)),
-                              _createElementVNode("span", _hoisted_72, [
+                          _createElementVNode("div", _hoisted_73, [
+                            _createElementVNode("div", _hoisted_74, [
+                              _cache[209] || (_cache[209] = _createElementVNode("span", { class: "dep-name" }, "依赖总览", -1)),
+                              _cache[210] || (_cache[210] = _createElementVNode("span", { class: "dep-hint" }, "各项是否可用，点右侧「刷新」重新检测", -1)),
+                              _createElementVNode("span", _hoisted_75, [
                                 _createVNode(_component_v_btn, {
                                   size: "x-small",
                                   variant: "text",
                                   "prepend-icon": "mdi-refresh",
                                   onClick: loadTimelibStatus
                                 }, {
-                                  default: _withCtx(() => [...(_cache[205] || (_cache[205] = [
+                                  default: _withCtx(() => [...(_cache[208] || (_cache[208] = [
                                     _createTextVNode("刷新", -1)
                                   ]))]),
                                   _: 1
@@ -2763,22 +2817,22 @@ return (_ctx, _cache) => {
                                 key: item.name,
                                 class: "dep-row"
                               }, [
-                                _createElementVNode("span", _hoisted_73, _toDisplayString(item.name), 1),
+                                _createElementVNode("span", _hoisted_76, _toDisplayString(item.name), 1),
                                 _createElementVNode("span", {
                                   class: _normalizeClass(["dep-state", item.available ? 'ok' : 'bad'])
                                 }, _toDisplayString(item.available ? '✓' : '✗'), 3),
-                                _createElementVNode("span", _hoisted_74, _toDisplayString(timelineItemText(item.name)), 1)
+                                _createElementVNode("span", _hoisted_77, _toDisplayString(timelineItemText(item.name)), 1)
                               ]))
                             }), 128))
                           ]),
-                          _createElementVNode("div", _hoisted_75, [
-                            _cache[208] || (_cache[208] = _createTextVNode(" 当前容器：架构 ", -1)),
+                          _createElementVNode("div", _hoisted_78, [
+                            _cache[211] || (_cache[211] = _createTextVNode(" 当前容器：架构 ", -1)),
                             _createElementVNode("code", null, _toDisplayString((timelibStatus.value && timelibStatus.value.arch) || '未知'), 1),
-                            _cache[209] || (_cache[209] = _createTextVNode(" · Python ", -1)),
+                            _cache[212] || (_cache[212] = _createTextVNode(" · Python ", -1)),
                             _createElementVNode("code", null, _toDisplayString((timelibStatus.value && timelibStatus.value.python_version) || '未知'), 1),
-                            _cache[210] || (_cache[210] = _createTextVNode(" （离线安装的 wheel 文件名须包含 ", -1)),
+                            _cache[213] || (_cache[213] = _createTextVNode(" （离线安装的 wheel 文件名须包含 ", -1)),
                             _createElementVNode("code", null, _toDisplayString((timelibStatus.value && timelibStatus.value.python_tag) || 'cpXXX'), 1),
-                            _cache[211] || (_cache[211] = _createTextVNode(" 与本机架构） ", -1))
+                            _cache[214] || (_cache[214] = _createTextVNode(" 与本机架构） ", -1))
                           ]),
                           (timelibMessage.value)
                             ? (_openBlock(), _createBlock(_component_v_alert, {
@@ -2799,10 +2853,25 @@ return (_ctx, _cache) => {
                       : _createCommentVNode("", true),
                     (model.fix_time_line)
                       ? (_openBlock(), _createElementBlock(_Fragment, { key: 1 }, [
-                          _createElementVNode("div", _hoisted_76, [
-                            _cache[220] || (_cache[220] = _createElementVNode("div", { class: "tool-block__title" }, "pysubs2", -1)),
-                            _createElementVNode("div", _hoisted_77, [
-                              _cache[212] || (_cache[212] = _createElementVNode("div", { class: "cell-label" }, "pysubs2 安装目录", -1)),
+                          _createElementVNode("div", _hoisted_79, [
+                            _createElementVNode("div", _hoisted_80, [
+                              _cache[216] || (_cache[216] = _createTextVNode("pysubs2 ", -1)),
+                              (timelineItemReady('pysubs2'))
+                                ? (_openBlock(), _createBlock(_component_v_chip, {
+                                    key: 0,
+                                    color: "success",
+                                    size: "small",
+                                    variant: "tonal"
+                                  }, {
+                                    default: _withCtx(() => [...(_cache[215] || (_cache[215] = [
+                                      _createTextVNode("已就绪", -1)
+                                    ]))]),
+                                    _: 1
+                                  }))
+                                : _createCommentVNode("", true)
+                            ]),
+                            _createElementVNode("div", _hoisted_81, [
+                              _cache[217] || (_cache[217] = _createElementVNode("div", { class: "cell-label" }, "pysubs2 安装目录", -1)),
                               _createVNode(_component_v_text_field, {
                                 modelValue: model.pysubs2_dir,
                                 "onUpdate:modelValue": _cache[33] || (_cache[33] = $event => ((model.pysubs2_dir) = $event)),
@@ -2812,9 +2881,9 @@ return (_ctx, _cache) => {
                                 placeholder: "/config/tools/pysubs2",
                                 onBlur: loadTimelibStatus
                               }, null, 8, ["modelValue"]),
-                              _createElementVNode("div", _hoisted_78, _toDisplayString(timelineItemText('pysubs2')), 1)
+                              _createElementVNode("div", _hoisted_82, _toDisplayString(timelineItemText('pysubs2')), 1)
                             ]),
-                            _createElementVNode("div", _hoisted_79, [
+                            _createElementVNode("div", _hoisted_83, [
                               _createVNode(_component_v_btn, {
                                 color: "primary",
                                 variant: "flat",
@@ -2824,7 +2893,7 @@ return (_ctx, _cache) => {
                                 disabled: Boolean(timelibBusy.value && timelibBusy.value !== 'pysubs2'),
                                 onClick: _cache[34] || (_cache[34] = $event => (installTimelineLib('pysubs2', 'online')))
                               }, {
-                                default: _withCtx(() => [...(_cache[213] || (_cache[213] = [
+                                default: _withCtx(() => [...(_cache[218] || (_cache[218] = [
                                   _createTextVNode("安装 / 修复", -1)
                                 ]))]),
                                 _: 1
@@ -2835,7 +2904,7 @@ return (_ctx, _cache) => {
                                 size: "small",
                                 onClick: loadTimelibStatus
                               }, {
-                                default: _withCtx(() => [...(_cache[214] || (_cache[214] = [
+                                default: _withCtx(() => [...(_cache[219] || (_cache[219] = [
                                   _createTextVNode("刷新状态", -1)
                                 ]))]),
                                 _: 1
@@ -2847,19 +2916,19 @@ return (_ctx, _cache) => {
                                 disabled: Boolean(timelibBusy.value) || !timelineItemReady('pysubs2'),
                                 onClick: _cache[35] || (_cache[35] = $event => (uninstallTimelineLib('pysubs2')))
                               }, {
-                                default: _withCtx(() => [...(_cache[215] || (_cache[215] = [
+                                default: _withCtx(() => [...(_cache[220] || (_cache[220] = [
                                   _createTextVNode("卸载", -1)
                                 ]))]),
                                 _: 1
                               }, 8, ["disabled"])
                             ]),
-                            _createElementVNode("div", _hoisted_80, [
-                              _createElementVNode("div", _hoisted_81, [
+                            _createElementVNode("div", _hoisted_84, [
+                              _createElementVNode("div", _hoisted_85, [
                                 _createElementVNode("div", {
                                   class: "install-guide__acc-head",
                                   onClick: _cache[36] || (_cache[36] = $event => (toggleGuide('G4-on')))
                                 }, [
-                                  _cache[216] || (_cache[216] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
+                                  _cache[221] || (_cache[221] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
                                   _createVNode(_component_v_icon, { size: "18" }, {
                                     default: _withCtx(() => [
                                       _createTextVNode(_toDisplayString(guideOpen['G4-on'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -2867,7 +2936,7 @@ return (_ctx, _cache) => {
                                     _: 1
                                   })
                                 ]),
-                                _withDirectives(_createElementVNode("div", _hoisted_82, [...(_cache[217] || (_cache[217] = [
+                                _withDirectives(_createElementVNode("div", _hoisted_86, [...(_cache[222] || (_cache[222] = [
                                   _createElementVNode("ol", { class: "install-guide__list" }, [
                                     _createElementVNode("li", null, [
                                       _createTextVNode("容器能访问 pypi.org 时点「安装 / 修复」，插件用 "),
@@ -2882,12 +2951,12 @@ return (_ctx, _cache) => {
                                   [_vShow, guideOpen['G4-on']]
                                 ])
                               ]),
-                              _createElementVNode("div", _hoisted_83, [
+                              _createElementVNode("div", _hoisted_87, [
                                 _createElementVNode("div", {
                                   class: "install-guide__acc-head",
                                   onClick: _cache[37] || (_cache[37] = $event => (toggleGuide('G4-off')))
                                 }, [
-                                  _cache[218] || (_cache[218] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
+                                  _cache[223] || (_cache[223] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
                                   _createVNode(_component_v_icon, { size: "18" }, {
                                     default: _withCtx(() => [
                                       _createTextVNode(_toDisplayString(guideOpen['G4-off'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -2895,7 +2964,7 @@ return (_ctx, _cache) => {
                                     _: 1
                                   })
                                 ]),
-                                _withDirectives(_createElementVNode("div", _hoisted_84, [...(_cache[219] || (_cache[219] = [
+                                _withDirectives(_createElementVNode("div", _hoisted_88, [...(_cache[224] || (_cache[224] = [
                                   _createElementVNode("ol", { class: "install-guide__list" }, [
                                     _createElementVNode("li", null, [
                                       _createTextVNode("在能上网的机器上执行 "),
@@ -2915,10 +2984,25 @@ return (_ctx, _cache) => {
                               ])
                             ])
                           ]),
-                          _createElementVNode("div", _hoisted_85, [
-                            _cache[229] || (_cache[229] = _createElementVNode("div", { class: "tool-block__title" }, "webrtcvad-wheels", -1)),
-                            _createElementVNode("div", _hoisted_86, [
-                              _cache[221] || (_cache[221] = _createElementVNode("div", { class: "cell-label" }, "webrtcvad-wheels 安装目录", -1)),
+                          _createElementVNode("div", _hoisted_89, [
+                            _createElementVNode("div", _hoisted_90, [
+                              _cache[226] || (_cache[226] = _createTextVNode("webrtcvad-wheels ", -1)),
+                              (timelineItemReady('webrtcvad-wheels'))
+                                ? (_openBlock(), _createBlock(_component_v_chip, {
+                                    key: 0,
+                                    color: "success",
+                                    size: "small",
+                                    variant: "tonal"
+                                  }, {
+                                    default: _withCtx(() => [...(_cache[225] || (_cache[225] = [
+                                      _createTextVNode("已就绪", -1)
+                                    ]))]),
+                                    _: 1
+                                  }))
+                                : _createCommentVNode("", true)
+                            ]),
+                            _createElementVNode("div", _hoisted_91, [
+                              _cache[227] || (_cache[227] = _createElementVNode("div", { class: "cell-label" }, "webrtcvad-wheels 安装目录", -1)),
                               _createVNode(_component_v_text_field, {
                                 modelValue: model.webrtcvad_dir,
                                 "onUpdate:modelValue": _cache[38] || (_cache[38] = $event => ((model.webrtcvad_dir) = $event)),
@@ -2928,9 +3012,9 @@ return (_ctx, _cache) => {
                                 placeholder: "/config/tools/webrtcvad-wheels",
                                 onBlur: loadTimelibStatus
                               }, null, 8, ["modelValue"]),
-                              _createElementVNode("div", _hoisted_87, _toDisplayString(timelineItemText('webrtcvad-wheels')), 1)
+                              _createElementVNode("div", _hoisted_92, _toDisplayString(timelineItemText('webrtcvad-wheels')), 1)
                             ]),
-                            _createElementVNode("div", _hoisted_88, [
+                            _createElementVNode("div", _hoisted_93, [
                               _createVNode(_component_v_btn, {
                                 color: "primary",
                                 variant: "flat",
@@ -2940,7 +3024,7 @@ return (_ctx, _cache) => {
                                 disabled: Boolean(timelibBusy.value && timelibBusy.value !== 'webrtcvad-wheels'),
                                 onClick: _cache[39] || (_cache[39] = $event => (installTimelineLib('webrtcvad-wheels', 'online')))
                               }, {
-                                default: _withCtx(() => [...(_cache[222] || (_cache[222] = [
+                                default: _withCtx(() => [...(_cache[228] || (_cache[228] = [
                                   _createTextVNode("安装 / 修复", -1)
                                 ]))]),
                                 _: 1
@@ -2951,7 +3035,7 @@ return (_ctx, _cache) => {
                                 size: "small",
                                 onClick: loadTimelibStatus
                               }, {
-                                default: _withCtx(() => [...(_cache[223] || (_cache[223] = [
+                                default: _withCtx(() => [...(_cache[229] || (_cache[229] = [
                                   _createTextVNode("刷新状态", -1)
                                 ]))]),
                                 _: 1
@@ -2963,19 +3047,19 @@ return (_ctx, _cache) => {
                                 disabled: Boolean(timelibBusy.value) || !timelineItemReady('webrtcvad-wheels'),
                                 onClick: _cache[40] || (_cache[40] = $event => (uninstallTimelineLib('webrtcvad-wheels')))
                               }, {
-                                default: _withCtx(() => [...(_cache[224] || (_cache[224] = [
+                                default: _withCtx(() => [...(_cache[230] || (_cache[230] = [
                                   _createTextVNode("卸载", -1)
                                 ]))]),
                                 _: 1
                               }, 8, ["disabled"])
                             ]),
-                            _createElementVNode("div", _hoisted_89, [
-                              _createElementVNode("div", _hoisted_90, [
+                            _createElementVNode("div", _hoisted_94, [
+                              _createElementVNode("div", _hoisted_95, [
                                 _createElementVNode("div", {
                                   class: "install-guide__acc-head",
                                   onClick: _cache[41] || (_cache[41] = $event => (toggleGuide('G5-on')))
                                 }, [
-                                  _cache[225] || (_cache[225] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
+                                  _cache[231] || (_cache[231] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
                                   _createVNode(_component_v_icon, { size: "18" }, {
                                     default: _withCtx(() => [
                                       _createTextVNode(_toDisplayString(guideOpen['G5-on'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -2983,7 +3067,7 @@ return (_ctx, _cache) => {
                                     _: 1
                                   })
                                 ]),
-                                _withDirectives(_createElementVNode("div", _hoisted_91, [...(_cache[226] || (_cache[226] = [
+                                _withDirectives(_createElementVNode("div", _hoisted_96, [...(_cache[232] || (_cache[232] = [
                                   _createElementVNode("ol", { class: "install-guide__list" }, [
                                     _createElementVNode("li", null, [
                                       _createTextVNode("容器能访问 pypi.org 时点「安装 / 修复」，插件用 "),
@@ -2998,12 +3082,12 @@ return (_ctx, _cache) => {
                                   [_vShow, guideOpen['G5-on']]
                                 ])
                               ]),
-                              _createElementVNode("div", _hoisted_92, [
+                              _createElementVNode("div", _hoisted_97, [
                                 _createElementVNode("div", {
                                   class: "install-guide__acc-head",
                                   onClick: _cache[42] || (_cache[42] = $event => (toggleGuide('G5-off')))
                                 }, [
-                                  _cache[227] || (_cache[227] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
+                                  _cache[233] || (_cache[233] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
                                   _createVNode(_component_v_icon, { size: "18" }, {
                                     default: _withCtx(() => [
                                       _createTextVNode(_toDisplayString(guideOpen['G5-off'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -3011,7 +3095,7 @@ return (_ctx, _cache) => {
                                     _: 1
                                   })
                                 ]),
-                                _withDirectives(_createElementVNode("div", _hoisted_93, [...(_cache[228] || (_cache[228] = [
+                                _withDirectives(_createElementVNode("div", _hoisted_98, [...(_cache[234] || (_cache[234] = [
                                   _createElementVNode("ol", { class: "install-guide__list" }, [
                                     _createElementVNode("li", null, [
                                       _createTextVNode("在能上网的机器上执行 "),
@@ -3031,10 +3115,25 @@ return (_ctx, _cache) => {
                               ])
                             ])
                           ]),
-                          _createElementVNode("div", _hoisted_94, [
-                            _cache[238] || (_cache[238] = _createElementVNode("div", { class: "tool-block__title" }, "numpy", -1)),
-                            _createElementVNode("div", _hoisted_95, [
-                              _cache[230] || (_cache[230] = _createElementVNode("div", { class: "cell-label" }, "numpy 安装目录", -1)),
+                          _createElementVNode("div", _hoisted_99, [
+                            _createElementVNode("div", _hoisted_100, [
+                              _cache[236] || (_cache[236] = _createTextVNode("numpy ", -1)),
+                              (timelineItemReady('numpy'))
+                                ? (_openBlock(), _createBlock(_component_v_chip, {
+                                    key: 0,
+                                    color: "success",
+                                    size: "small",
+                                    variant: "tonal"
+                                  }, {
+                                    default: _withCtx(() => [...(_cache[235] || (_cache[235] = [
+                                      _createTextVNode("已就绪", -1)
+                                    ]))]),
+                                    _: 1
+                                  }))
+                                : _createCommentVNode("", true)
+                            ]),
+                            _createElementVNode("div", _hoisted_101, [
+                              _cache[237] || (_cache[237] = _createElementVNode("div", { class: "cell-label" }, "numpy 安装目录", -1)),
                               _createVNode(_component_v_text_field, {
                                 modelValue: model.numpy_dir,
                                 "onUpdate:modelValue": _cache[43] || (_cache[43] = $event => ((model.numpy_dir) = $event)),
@@ -3044,9 +3143,9 @@ return (_ctx, _cache) => {
                                 placeholder: "/config/tools/numpy",
                                 onBlur: loadTimelibStatus
                               }, null, 8, ["modelValue"]),
-                              _createElementVNode("div", _hoisted_96, _toDisplayString(timelineItemText('numpy')), 1)
+                              _createElementVNode("div", _hoisted_102, _toDisplayString(timelineItemText('numpy')), 1)
                             ]),
-                            _createElementVNode("div", _hoisted_97, [
+                            _createElementVNode("div", _hoisted_103, [
                               _createVNode(_component_v_btn, {
                                 color: "primary",
                                 variant: "flat",
@@ -3056,7 +3155,7 @@ return (_ctx, _cache) => {
                                 disabled: Boolean(timelibBusy.value && timelibBusy.value !== 'numpy'),
                                 onClick: _cache[44] || (_cache[44] = $event => (installTimelineLib('numpy', 'online')))
                               }, {
-                                default: _withCtx(() => [...(_cache[231] || (_cache[231] = [
+                                default: _withCtx(() => [...(_cache[238] || (_cache[238] = [
                                   _createTextVNode("安装 / 修复", -1)
                                 ]))]),
                                 _: 1
@@ -3067,7 +3166,7 @@ return (_ctx, _cache) => {
                                 size: "small",
                                 onClick: loadTimelibStatus
                               }, {
-                                default: _withCtx(() => [...(_cache[232] || (_cache[232] = [
+                                default: _withCtx(() => [...(_cache[239] || (_cache[239] = [
                                   _createTextVNode("刷新状态", -1)
                                 ]))]),
                                 _: 1
@@ -3079,19 +3178,19 @@ return (_ctx, _cache) => {
                                 disabled: Boolean(timelibBusy.value) || !timelineItemReady('numpy'),
                                 onClick: _cache[45] || (_cache[45] = $event => (uninstallTimelineLib('numpy')))
                               }, {
-                                default: _withCtx(() => [...(_cache[233] || (_cache[233] = [
+                                default: _withCtx(() => [...(_cache[240] || (_cache[240] = [
                                   _createTextVNode("卸载", -1)
                                 ]))]),
                                 _: 1
                               }, 8, ["disabled"])
                             ]),
-                            _createElementVNode("div", _hoisted_98, [
-                              _createElementVNode("div", _hoisted_99, [
+                            _createElementVNode("div", _hoisted_104, [
+                              _createElementVNode("div", _hoisted_105, [
                                 _createElementVNode("div", {
                                   class: "install-guide__acc-head",
                                   onClick: _cache[46] || (_cache[46] = $event => (toggleGuide('G6-on')))
                                 }, [
-                                  _cache[234] || (_cache[234] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
+                                  _cache[241] || (_cache[241] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
                                   _createVNode(_component_v_icon, { size: "18" }, {
                                     default: _withCtx(() => [
                                       _createTextVNode(_toDisplayString(guideOpen['G6-on'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -3099,7 +3198,7 @@ return (_ctx, _cache) => {
                                     _: 1
                                   })
                                 ]),
-                                _withDirectives(_createElementVNode("div", _hoisted_100, [...(_cache[235] || (_cache[235] = [
+                                _withDirectives(_createElementVNode("div", _hoisted_106, [...(_cache[242] || (_cache[242] = [
                                   _createElementVNode("ol", { class: "install-guide__list" }, [
                                     _createElementVNode("li", null, [
                                       _createTextVNode("容器能访问 pypi.org 时点「安装 / 修复」，插件用 "),
@@ -3114,12 +3213,12 @@ return (_ctx, _cache) => {
                                   [_vShow, guideOpen['G6-on']]
                                 ])
                               ]),
-                              _createElementVNode("div", _hoisted_101, [
+                              _createElementVNode("div", _hoisted_107, [
                                 _createElementVNode("div", {
                                   class: "install-guide__acc-head",
                                   onClick: _cache[47] || (_cache[47] = $event => (toggleGuide('G6-off')))
                                 }, [
-                                  _cache[236] || (_cache[236] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
+                                  _cache[243] || (_cache[243] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
                                   _createVNode(_component_v_icon, { size: "18" }, {
                                     default: _withCtx(() => [
                                       _createTextVNode(_toDisplayString(guideOpen['G6-off'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -3127,7 +3226,7 @@ return (_ctx, _cache) => {
                                     _: 1
                                   })
                                 ]),
-                                _withDirectives(_createElementVNode("div", _hoisted_102, [...(_cache[237] || (_cache[237] = [
+                                _withDirectives(_createElementVNode("div", _hoisted_108, [...(_cache[244] || (_cache[244] = [
                                   _createElementVNode("ol", { class: "install-guide__list" }, [
                                     _createElementVNode("li", null, [
                                       _createTextVNode("在能上网的机器上执行 "),
@@ -3161,14 +3260,14 @@ return (_ctx, _cache) => {
             }, {
               default: _withCtx(() => [
                 _createVNode(_component_v_card_title, { class: "block-title" }, {
-                  default: _withCtx(() => [...(_cache[240] || (_cache[240] = [
+                  default: _withCtx(() => [...(_cache[246] || (_cache[246] = [
                     _createTextVNode("压缩包解码", -1)
                   ]))]),
                   _: 1
                 }),
                 _createVNode(_component_v_card_text, null, {
                   default: _withCtx(() => [
-                    _createElementVNode("div", _hoisted_103, [
+                    _createElementVNode("div", _hoisted_109, [
                       _createVNode(_component_v_switch, {
                         modelValue: model.enable_7z,
                         "onUpdate:modelValue": [
@@ -3180,46 +3279,61 @@ return (_ctx, _cache) => {
                         inset: "",
                         density: "compact"
                       }, null, 8, ["modelValue"]),
-                      _cache[241] || (_cache[241] = _createElementVNode("div", { class: "switch-hint" }, " zip / rar / 7z 默认都能解，无需任何设置（7z 走系统自带的 unar）。 只有 unar 解不开某些特殊 7z 时，才需要打开此开关并安装 py7zr 作为备用解码器。 ", -1))
+                      _cache[247] || (_cache[247] = _createElementVNode("div", { class: "switch-hint" }, " zip / rar / 7z 默认都能解，无需任何设置（7z 走系统自带的 unar）。 只有 unar 解不开某些特殊 7z 时，才需要打开此开关并安装 py7zr 作为备用解码器。 ", -1))
                     ]),
-                    _createElementVNode("div", _hoisted_104, [
-                      _createElementVNode("div", _hoisted_105, [
-                        _cache[243] || (_cache[243] = _createElementVNode("span", { class: "dep-name" }, "依赖总览", -1)),
-                        _cache[244] || (_cache[244] = _createElementVNode("span", { class: "dep-hint" }, "各项是否可用，点右侧「刷新」重新检测", -1)),
-                        _createElementVNode("span", _hoisted_106, [
+                    _createElementVNode("div", _hoisted_110, [
+                      _createElementVNode("div", _hoisted_111, [
+                        _cache[249] || (_cache[249] = _createElementVNode("span", { class: "dep-name" }, "依赖总览", -1)),
+                        _cache[250] || (_cache[250] = _createElementVNode("span", { class: "dep-hint" }, "各项是否可用，点右侧「刷新」重新检测", -1)),
+                        _createElementVNode("span", _hoisted_112, [
                           _createVNode(_component_v_btn, {
                             size: "x-small",
                             variant: "text",
                             "prepend-icon": "mdi-refresh",
                             onClick: loadSevenZipStatus
                           }, {
-                            default: _withCtx(() => [...(_cache[242] || (_cache[242] = [
+                            default: _withCtx(() => [...(_cache[248] || (_cache[248] = [
                               _createTextVNode("刷新", -1)
                             ]))]),
                             _: 1
                           })
                         ])
                       ]),
-                      _createElementVNode("div", _hoisted_107, [
-                        _cache[245] || (_cache[245] = _createElementVNode("span", { class: "dep-name" }, "py7zr", -1)),
+                      _createElementVNode("div", _hoisted_113, [
+                        _cache[251] || (_cache[251] = _createElementVNode("span", { class: "dep-name" }, "py7zr", -1)),
                         _createElementVNode("span", {
                           class: _normalizeClass(["dep-state", sevenZipStatus.value && sevenZipStatus.value.available ? 'ok' : 'bad'])
                         }, _toDisplayString(sevenZipStatus.value && sevenZipStatus.value.available ? '✓' : '✗'), 3),
-                        _createElementVNode("span", _hoisted_108, _toDisplayString(sevenZipStatusText.value), 1)
+                        _createElementVNode("span", _hoisted_114, _toDisplayString(sevenZipStatusText.value), 1)
                       ])
                     ]),
-                    _createElementVNode("div", _hoisted_109, [
-                      _cache[246] || (_cache[246] = _createTextVNode(" 当前容器：架构 ", -1)),
+                    _createElementVNode("div", _hoisted_115, [
+                      _cache[252] || (_cache[252] = _createTextVNode(" 当前容器：架构 ", -1)),
                       _createElementVNode("code", null, _toDisplayString((sevenZipStatus.value && sevenZipStatus.value.arch) || '未知'), 1),
-                      _cache[247] || (_cache[247] = _createTextVNode(" · Python ", -1)),
+                      _cache[253] || (_cache[253] = _createTextVNode(" · Python ", -1)),
                       _createElementVNode("code", null, _toDisplayString((sevenZipStatus.value && sevenZipStatus.value.python_version) || '未知'), 1),
-                      _cache[248] || (_cache[248] = _createTextVNode(" （离线安装的 wheel 文件名须包含 ", -1)),
+                      _cache[254] || (_cache[254] = _createTextVNode(" （离线安装的 wheel 文件名须包含 ", -1)),
                       _createElementVNode("code", null, _toDisplayString((sevenZipStatus.value && sevenZipStatus.value.python_tag) || 'cpXXX'), 1),
-                      _cache[249] || (_cache[249] = _createTextVNode(" 与本机架构） ", -1))
+                      _cache[255] || (_cache[255] = _createTextVNode(" 与本机架构） ", -1))
                     ]),
                     (model.enable_7z)
-                      ? (_openBlock(), _createElementBlock("div", _hoisted_110, [
-                          _cache[250] || (_cache[250] = _createElementVNode("div", { class: "cell-label" }, "py7zr 安装目录", -1)),
+                      ? (_openBlock(), _createElementBlock("div", _hoisted_116, [
+                          _createElementVNode("div", _hoisted_117, [
+                            _cache[257] || (_cache[257] = _createTextVNode("py7zr 安装目录 ", -1)),
+                            (sevenZipStatus.value && sevenZipStatus.value.available)
+                              ? (_openBlock(), _createBlock(_component_v_chip, {
+                                  key: 0,
+                                  color: "success",
+                                  size: "small",
+                                  variant: "tonal"
+                                }, {
+                                  default: _withCtx(() => [...(_cache[256] || (_cache[256] = [
+                                    _createTextVNode("已就绪", -1)
+                                  ]))]),
+                                  _: 1
+                                }))
+                              : _createCommentVNode("", true)
+                          ]),
                           _createVNode(_component_v_text_field, {
                             modelValue: model.py7zr_dir,
                             "onUpdate:modelValue": _cache[49] || (_cache[49] = $event => ((model.py7zr_dir) = $event)),
@@ -3229,11 +3343,11 @@ return (_ctx, _cache) => {
                             placeholder: "/config/tools/py7zr",
                             onBlur: loadSevenZipStatus
                           }, null, 8, ["modelValue"]),
-                          _createElementVNode("div", _hoisted_111, _toDisplayString(sevenZipStatusText.value), 1)
+                          _createElementVNode("div", _hoisted_118, _toDisplayString(sevenZipStatusText.value), 1)
                         ]))
                       : _createCommentVNode("", true),
                     (model.enable_7z)
-                      ? (_openBlock(), _createElementBlock("div", _hoisted_112, [
+                      ? (_openBlock(), _createElementBlock("div", _hoisted_119, [
                           _createVNode(_component_v_btn, {
                             color: "primary",
                             variant: "flat",
@@ -3241,7 +3355,7 @@ return (_ctx, _cache) => {
                             loading: installing.value,
                             onClick: installPy7zr
                           }, {
-                            default: _withCtx(() => [...(_cache[251] || (_cache[251] = [
+                            default: _withCtx(() => [...(_cache[258] || (_cache[258] = [
                               _createTextVNode("安装 / 修复", -1)
                             ]))]),
                             _: 1
@@ -3251,7 +3365,7 @@ return (_ctx, _cache) => {
                             "prepend-icon": "mdi-refresh",
                             onClick: loadSevenZipStatus
                           }, {
-                            default: _withCtx(() => [...(_cache[252] || (_cache[252] = [
+                            default: _withCtx(() => [...(_cache[259] || (_cache[259] = [
                               _createTextVNode("刷新状态", -1)
                             ]))]),
                             _: 1
@@ -3263,13 +3377,13 @@ return (_ctx, _cache) => {
                             disabled: installing.value || !sevenZipStatus.value || !sevenZipStatus.value.available,
                             onClick: uninstallPy7zr
                           }, {
-                            default: _withCtx(() => [...(_cache[253] || (_cache[253] = [
+                            default: _withCtx(() => [...(_cache[260] || (_cache[260] = [
                               _createTextVNode("卸载", -1)
                             ]))]),
                             _: 1
                           }, 8, ["disabled"]),
                           (sevenZipStatus.value && sevenZipStatus.value.wheel_count)
-                            ? (_openBlock(), _createElementBlock("span", _hoisted_113, " 目录内有 " + _toDisplayString(sevenZipStatus.value.wheel_count) + " 个 whl 待安装 ", 1))
+                            ? (_openBlock(), _createElementBlock("span", _hoisted_120, " 目录内有 " + _toDisplayString(sevenZipStatus.value.wheel_count) + " 个 whl 待安装 ", 1))
                             : _createCommentVNode("", true)
                         ]))
                       : _createCommentVNode("", true),
@@ -3287,13 +3401,13 @@ return (_ctx, _cache) => {
                         }, 8, ["type"]))
                       : _createCommentVNode("", true),
                     (model.enable_7z)
-                      ? (_openBlock(), _createElementBlock("div", _hoisted_114, [
-                          _createElementVNode("div", _hoisted_115, [
+                      ? (_openBlock(), _createElementBlock("div", _hoisted_121, [
+                          _createElementVNode("div", _hoisted_122, [
                             _createElementVNode("div", {
                               class: "install-guide__acc-head",
                               onClick: _cache[50] || (_cache[50] = $event => (toggleGuide('G7-on')))
                             }, [
-                              _cache[254] || (_cache[254] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
+                              _cache[261] || (_cache[261] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
                               _createVNode(_component_v_icon, { size: "18" }, {
                                 default: _withCtx(() => [
                                   _createTextVNode(_toDisplayString(guideOpen['G7-on'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -3301,7 +3415,7 @@ return (_ctx, _cache) => {
                                 _: 1
                               })
                             ]),
-                            _withDirectives(_createElementVNode("div", _hoisted_116, [...(_cache[255] || (_cache[255] = [
+                            _withDirectives(_createElementVNode("div", _hoisted_123, [...(_cache[262] || (_cache[262] = [
                               _createElementVNode("p", { class: "install-guide__lead" }, " 7z 默认由系统自带的 unar 解压，无需任何配置。py7zr 只在 unar 解不开某些特殊 7z （如加密、分卷、罕见过滤器）时才作为备用解码器，一般不必安装。 ", -1),
                               _createElementVNode("p", { class: "install-guide__lead" }, " 点击上方「安装 / 修复」按钮即可，插件会自动从 PyPI 下载 py7zr 及其依赖的全部 8 个包并安装到上面的目录。 ", -1),
                               _createElementVNode("ol", { class: "install-guide__list" }, [
@@ -3313,12 +3427,12 @@ return (_ctx, _cache) => {
                               [_vShow, guideOpen['G7-on']]
                             ])
                           ]),
-                          _createElementVNode("div", _hoisted_117, [
+                          _createElementVNode("div", _hoisted_124, [
                             _createElementVNode("div", {
                               class: "install-guide__acc-head",
                               onClick: _cache[51] || (_cache[51] = $event => (toggleGuide('G7-off')))
                             }, [
-                              _cache[256] || (_cache[256] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
+                              _cache[263] || (_cache[263] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
                               _createVNode(_component_v_icon, { size: "18" }, {
                                 default: _withCtx(() => [
                                   _createTextVNode(_toDisplayString(guideOpen['G7-off'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -3326,7 +3440,7 @@ return (_ctx, _cache) => {
                                 _: 1
                               })
                             ]),
-                            _withDirectives(_createElementVNode("div", _hoisted_118, [...(_cache[257] || (_cache[257] = [
+                            _withDirectives(_createElementVNode("div", _hoisted_125, [...(_cache[264] || (_cache[264] = [
                               _createElementVNode("p", { class: "install-guide__lead" }, [
                                 _createTextVNode(" 容器无法访问外网时，需要把 py7zr "),
                                 _createElementVNode("strong", null, "及其 8 个依赖"),
@@ -3420,21 +3534,21 @@ return (_ctx, _cache) => {
           ], 512), [
             [_vShow, tab.value === 'basic']
           ]),
-          _withDirectives(_createElementVNode("div", _hoisted_119, [
+          _withDirectives(_createElementVNode("div", _hoisted_126, [
             _createVNode(_component_v_card, {
               variant: "flat",
               class: "block"
             }, {
               default: _withCtx(() => [
                 _createVNode(_component_v_card_title, { class: "block-title" }, {
-                  default: _withCtx(() => [...(_cache[258] || (_cache[258] = [
+                  default: _withCtx(() => [...(_cache[265] || (_cache[265] = [
                     _createTextVNode("媒体服务器", -1)
                   ]))]),
                   _: 1
                 }),
                 _createVNode(_component_v_card_text, null, {
                   default: _withCtx(() => [
-                    _cache[259] || (_cache[259] = _createElementVNode("div", { class: "hint-block" }, "仅用于字幕写入后通知媒体服务器刷新，新字幕即时可见；扫描目录不依赖这里。", -1)),
+                    _cache[266] || (_cache[266] = _createElementVNode("div", { class: "hint-block" }, "仅用于字幕写入后通知媒体服务器刷新，新字幕即时可见；扫描目录不依赖这里。", -1)),
                     _createVNode(_component_v_select, {
                       modelValue: model.media_servers,
                       "onUpdate:modelValue": _cache[52] || (_cache[52] = $event => ((model.media_servers) = $event)),
@@ -3458,7 +3572,7 @@ return (_ctx, _cache) => {
                       class: "mt-3"
                     }, null, 8, ["modelValue"]),
                     (!servers.value.length)
-                      ? (_openBlock(), _createElementBlock("div", _hoisted_120, " 没有读取到媒体服务器，请先在 MoviePilot「设置 → 媒体服务器」里配置并启用。 "))
+                      ? (_openBlock(), _createElementBlock("div", _hoisted_127, " 没有读取到媒体服务器，请先在 MoviePilot「设置 → 媒体服务器」里配置并启用。 "))
                       : _createCommentVNode("", true)
                   ]),
                   _: 1
@@ -3472,16 +3586,16 @@ return (_ctx, _cache) => {
             }, {
               default: _withCtx(() => [
                 _createVNode(_component_v_card_title, { class: "block-title" }, {
-                  default: _withCtx(() => [...(_cache[260] || (_cache[260] = [
+                  default: _withCtx(() => [...(_cache[267] || (_cache[267] = [
                     _createTextVNode("扫描目录", -1)
                   ]))]),
                   _: 1
                 }),
                 _createVNode(_component_v_card_text, null, {
                   default: _withCtx(() => [
-                    _createElementVNode("div", _hoisted_121, [
-                      _createElementVNode("div", _hoisted_122, [
-                        _cache[261] || (_cache[261] = _createElementVNode("div", { class: "cell-label" }, "电影目录（可多选）", -1)),
+                    _createElementVNode("div", _hoisted_128, [
+                      _createElementVNode("div", _hoisted_129, [
+                        _cache[268] || (_cache[268] = _createElementVNode("div", { class: "cell-label" }, "电影目录（可多选）", -1)),
                         _createVNode(_component_v_select, {
                           modelValue: model.movie_paths,
                           "onUpdate:modelValue": _cache[54] || (_cache[54] = $event => ((model.movie_paths) = $event)),
@@ -3512,14 +3626,14 @@ return (_ctx, _cache) => {
                                   _: 2
                                 }, 1032, ["onClick:close"]))
                               : (index === 2)
-                                ? (_openBlock(), _createElementBlock("span", _hoisted_123, " +" + _toDisplayString((model.movie_paths || []).length - 2), 1))
+                                ? (_openBlock(), _createElementBlock("span", _hoisted_130, " +" + _toDisplayString((model.movie_paths || []).length - 2), 1))
                                 : _createCommentVNode("", true)
                           ]),
                           _: 1
                         }, 8, ["modelValue", "items", "loading"])
                       ]),
-                      _createElementVNode("div", _hoisted_124, [
-                        _cache[262] || (_cache[262] = _createElementVNode("div", { class: "cell-label" }, "剧集目录（可多选）", -1)),
+                      _createElementVNode("div", _hoisted_131, [
+                        _cache[269] || (_cache[269] = _createElementVNode("div", { class: "cell-label" }, "剧集目录（可多选）", -1)),
                         _createVNode(_component_v_select, {
                           modelValue: model.series_paths,
                           "onUpdate:modelValue": _cache[55] || (_cache[55] = $event => ((model.series_paths) = $event)),
@@ -3550,7 +3664,7 @@ return (_ctx, _cache) => {
                                   _: 2
                                 }, 1032, ["onClick:close"]))
                               : (index === 2)
-                                ? (_openBlock(), _createElementBlock("span", _hoisted_125, " +" + _toDisplayString((model.series_paths || []).length - 2), 1))
+                                ? (_openBlock(), _createElementBlock("span", _hoisted_132, " +" + _toDisplayString((model.series_paths || []).length - 2), 1))
                                 : _createCommentVNode("", true)
                           ]),
                           _: 1
@@ -3558,8 +3672,8 @@ return (_ctx, _cache) => {
                       ])
                     ]),
                     (otherLibraries.value.length)
-                      ? (_openBlock(), _createElementBlock("div", _hoisted_126, [
-                          _cache[263] || (_cache[263] = _createElementVNode("span", { class: "other-libs__label" }, "其他媒体库（未计入电影/剧集）：", -1)),
+                      ? (_openBlock(), _createElementBlock("div", _hoisted_133, [
+                          _cache[270] || (_cache[270] = _createElementVNode("span", { class: "other-libs__label" }, "其他媒体库（未计入电影/剧集）：", -1)),
                           (_openBlock(true), _createElementBlock(_Fragment, null, _renderList(otherLibraries.value, (item) => {
                             return (_openBlock(), _createElementBlock("span", {
                               key: item.path,
@@ -3568,7 +3682,7 @@ return (_ctx, _cache) => {
                           }), 128))
                         ]))
                       : _createCommentVNode("", true),
-                    _createElementVNode("div", _hoisted_127, " 已选电影 " + _toDisplayString((model.movie_paths || []).length) + " 个 · 剧集 " + _toDisplayString((model.series_paths || []).length) + " 个 ", 1)
+                    _createElementVNode("div", _hoisted_134, " 已选电影 " + _toDisplayString((model.movie_paths || []).length) + " 个 · 剧集 " + _toDisplayString((model.series_paths || []).length) + " 个 ", 1)
                   ]),
                   _: 1
                 })
@@ -3581,14 +3695,14 @@ return (_ctx, _cache) => {
             }, {
               default: _withCtx(() => [
                 _createVNode(_component_v_card_title, { class: "block-title" }, {
-                  default: _withCtx(() => [...(_cache[264] || (_cache[264] = [
+                  default: _withCtx(() => [...(_cache[271] || (_cache[271] = [
                     _createTextVNode("排除目录", -1)
                   ]))]),
                   _: 1
                 }),
                 _createVNode(_component_v_card_text, null, {
                   default: _withCtx(() => [
-                    _cache[265] || (_cache[265] = _createElementVNode("div", { class: "hint-block" }, " 填写不想扫描的目录，一行一个，需使用绝对路径（以 / 开头）。 命中的目录会连同其下所有子目录一起跳过，适用于花絮、样片、合集、待整理下载目录等。 ", -1)),
+                    _cache[272] || (_cache[272] = _createElementVNode("div", { class: "hint-block" }, " 填写不想扫描的目录，一行一个，需使用绝对路径（以 / 开头）。 命中的目录会连同其下所有子目录一起跳过，适用于花絮、样片、合集、待整理下载目录等。 ", -1)),
                     _createVNode(_component_v_textarea, {
                       modelValue: excludeText.value,
                       "onUpdate:modelValue": _cache[56] || (_cache[56] = $event => ((excludeText).value = $event)),
@@ -3600,10 +3714,10 @@ return (_ctx, _cache) => {
                       "hide-details": "",
                       placeholder: "/media/movie/extras\n/media/downloads"
                     }, null, 8, ["modelValue"]),
-                    _createElementVNode("div", _hoisted_128, [
+                    _createElementVNode("div", _hoisted_135, [
                       _createTextVNode(" 已填写 " + _toDisplayString(excludeCount.value) + " 条有效的排除目录 ", 1),
                       (excludeInvalid.value)
-                        ? (_openBlock(), _createElementBlock("span", _hoisted_129, "（" + _toDisplayString(excludeInvalid.value) + " 条不是绝对路径，已忽略）", 1))
+                        ? (_openBlock(), _createElementBlock("span", _hoisted_136, "（" + _toDisplayString(excludeInvalid.value) + " 条不是绝对路径，已忽略）", 1))
                         : _createCommentVNode("", true)
                     ])
                   ]),
@@ -3615,24 +3729,24 @@ return (_ctx, _cache) => {
           ], 512), [
             [_vShow, tab.value === 'library']
           ]),
-          _withDirectives(_createElementVNode("div", _hoisted_130, [
+          _withDirectives(_createElementVNode("div", _hoisted_137, [
             _createVNode(_component_v_card, {
               variant: "flat",
               class: "block"
             }, {
               default: _withCtx(() => [
                 _createVNode(_component_v_card_title, { class: "block-title" }, {
-                  default: _withCtx(() => [...(_cache[266] || (_cache[266] = [
+                  default: _withCtx(() => [...(_cache[273] || (_cache[273] = [
                     _createTextVNode("扫描", -1)
                   ]))]),
                   _: 1
                 }),
                 _createVNode(_component_v_card_text, null, {
                   default: _withCtx(() => [
-                    _cache[286] || (_cache[286] = _createElementVNode("div", { class: "hint-block" }, "不打开“扫描时边扫边补”，扫描只检查不写入：遍历目录、配对同目录字幕、读取内封轨道，得到“谁缺中文字幕”的清单。", -1)),
-                    _createElementVNode("div", _hoisted_131, [
-                      _createElementVNode("div", _hoisted_132, [
-                        _cache[267] || (_cache[267] = _createElementVNode("div", { class: "cell-label" }, "扫描周期方式", -1)),
+                    _cache[293] || (_cache[293] = _createElementVNode("div", { class: "hint-block" }, "不打开“扫描时边扫边补”，扫描只检查不写入：遍历目录、配对同目录字幕、读取内封轨道，得到“谁缺中文字幕”的清单。", -1)),
+                    _createElementVNode("div", _hoisted_138, [
+                      _createElementVNode("div", _hoisted_139, [
+                        _cache[274] || (_cache[274] = _createElementVNode("div", { class: "cell-label" }, "扫描周期方式", -1)),
                         _createVNode(_component_v_select, {
                           modelValue: model.scan_mode,
                           "onUpdate:modelValue": _cache[57] || (_cache[57] = $event => ((model.scan_mode) = $event)),
@@ -3641,10 +3755,10 @@ return (_ctx, _cache) => {
                           "hide-details": "",
                           items: [{ title: '固定间隔', value: 'interval' }, { title: '指定时间(cron)', value: 'assign' }]
                         }, null, 8, ["modelValue"]),
-                        _cache[268] || (_cache[268] = _createElementVNode("div", { class: "cell-hint" }, "固定间隔＝每 N 小时扫一次；指定时间＝按 cron 定点扫", -1))
+                        _cache[275] || (_cache[275] = _createElementVNode("div", { class: "cell-hint" }, "固定间隔＝每 N 小时扫一次；指定时间＝按 cron 定点扫", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_133, [
-                        _createElementVNode("div", _hoisted_134, _toDisplayString(model.scan_mode === 'interval' ? '扫描间隔（小时）' : 'cron 表达式'), 1),
+                      _createElementVNode("div", _hoisted_140, [
+                        _createElementVNode("div", _hoisted_141, _toDisplayString(model.scan_mode === 'interval' ? '扫描间隔（小时）' : 'cron 表达式'), 1),
                         (model.scan_mode === 'interval')
                           ? (_openBlock(), _createBlock(_component_v_text_field, {
                               key: 0,
@@ -3665,10 +3779,10 @@ return (_ctx, _cache) => {
                               "hide-details": "",
                               placeholder: "0 4 * * *"
                             }, null, 8, ["modelValue"])),
-                        _cache[269] || (_cache[269] = _createElementVNode("div", { class: "cell-hint" }, "当前生效的自动扫描周期，如 0 4 * * * 表示每天 04:00", -1))
+                        _cache[276] || (_cache[276] = _createElementVNode("div", { class: "cell-hint" }, "当前生效的自动扫描周期，如 0 4 * * * 表示每天 04:00", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_135, [
-                        _cache[270] || (_cache[270] = _createElementVNode("div", { class: "cell-label" }, "扫描并发线程", -1)),
+                      _createElementVNode("div", _hoisted_142, [
+                        _cache[277] || (_cache[277] = _createElementVNode("div", { class: "cell-label" }, "扫描并发线程", -1)),
                         _createVNode(_component_v_text_field, {
                           modelValue: model.threads,
                           "onUpdate:modelValue": _cache[60] || (_cache[60] = $event => ((model.threads) = $event)),
@@ -3678,10 +3792,10 @@ return (_ctx, _cache) => {
                           variant: "outlined",
                           "hide-details": ""
                         }, null, 8, ["modelValue"]),
-                        _cache[271] || (_cache[271] = _createElementVNode("div", { class: "cell-hint" }, "同时处理几个文件；越大越快，但更吃磁盘 IO", -1))
+                        _cache[278] || (_cache[278] = _createElementVNode("div", { class: "cell-hint" }, "同时处理几个文件；越大越快，但更吃磁盘 IO", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_136, [
-                        _cache[272] || (_cache[272] = _createElementVNode("div", { class: "cell-label" }, "最大目录深度", -1)),
+                      _createElementVNode("div", _hoisted_143, [
+                        _cache[279] || (_cache[279] = _createElementVNode("div", { class: "cell-label" }, "最大目录深度", -1)),
                         _createVNode(_component_v_text_field, {
                           modelValue: model.max_depth,
                           "onUpdate:modelValue": _cache[61] || (_cache[61] = $event => ((model.max_depth) = $event)),
@@ -3691,10 +3805,10 @@ return (_ctx, _cache) => {
                           variant: "outlined",
                           "hide-details": ""
                         }, null, 8, ["modelValue"]),
-                        _cache[273] || (_cache[273] = _createElementVNode("div", { class: "cell-hint" }, "电影/片名(年份)/文件 这类结构 3~4 层足够", -1))
+                        _cache[280] || (_cache[280] = _createElementVNode("div", { class: "cell-hint" }, "电影/片名(年份)/文件 这类结构 3~4 层足够", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_137, [
-                        _cache[274] || (_cache[274] = _createElementVNode("div", { class: "cell-label" }, "跳过最近入库天数", -1)),
+                      _createElementVNode("div", _hoisted_144, [
+                        _cache[281] || (_cache[281] = _createElementVNode("div", { class: "cell-label" }, "跳过最近入库天数", -1)),
                         _createVNode(_component_v_text_field, {
                           modelValue: model.skip_recent_days,
                           "onUpdate:modelValue": _cache[62] || (_cache[62] = $event => ((model.skip_recent_days) = $event)),
@@ -3704,10 +3818,10 @@ return (_ctx, _cache) => {
                           variant: "outlined",
                           "hide-details": ""
                         }, null, 8, ["modelValue"]),
-                        _cache[275] || (_cache[275] = _createElementVNode("div", { class: "cell-hint" }, "最近 N 天新增的文件先不检查，0 表示不跳过", -1))
+                        _cache[282] || (_cache[282] = _createElementVNode("div", { class: "cell-hint" }, "最近 N 天新增的文件先不检查，0 表示不跳过", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_138, [
-                        _cache[276] || (_cache[276] = _createElementVNode("div", { class: "cell-label" }, "额外视频扩展名", -1)),
+                      _createElementVNode("div", _hoisted_145, [
+                        _cache[283] || (_cache[283] = _createElementVNode("div", { class: "cell-label" }, "额外视频扩展名", -1)),
                         _createVNode(_component_v_text_field, {
                           "model-value": (model.custom_video_exts || []).join(','),
                           density: "compact",
@@ -3716,11 +3830,11 @@ return (_ctx, _cache) => {
                           placeholder: "如 mk3d,mts,webm",
                           "onUpdate:modelValue": _cache[63] || (_cache[63] = (v) => model.custom_video_exts = String(v).split(',').map(s => s.trim()).filter(Boolean))
                         }, null, 8, ["model-value"]),
-                        _cache[277] || (_cache[277] = _createElementVNode("div", { class: "cell-hint" }, " 英文逗号分隔。扫描默认只认 mkv / mp4 / ts / m2ts / avi / mov / wmv / flv / rmvb / mpeg / mpg / m4v / iso， 其他格式（如 mk3d/mts/webm）写在这里才会被扫描 ", -1))
+                        _cache[284] || (_cache[284] = _createElementVNode("div", { class: "cell-hint" }, " 英文逗号分隔。扫描默认只认 mkv / mp4 / ts / m2ts / avi / mov / wmv / flv / rmvb / mpeg / mpg / m4v / iso， 其他格式（如 mk3d/mts/webm）写在这里才会被扫描 ", -1))
                       ])
                     ]),
-                    _createElementVNode("div", _hoisted_139, [
-                      _createElementVNode("div", _hoisted_140, [
+                    _createElementVNode("div", _hoisted_146, [
+                      _createElementVNode("div", _hoisted_147, [
                         _createVNode(_component_v_switch, {
                           modelValue: model.chinese_media_satisfied,
                           "onUpdate:modelValue": _cache[64] || (_cache[64] = $event => ((model.chinese_media_satisfied) = $event)),
@@ -3729,9 +3843,9 @@ return (_ctx, _cache) => {
                           inset: "",
                           density: "compact"
                         }, null, 8, ["modelValue"]),
-                        _cache[278] || (_cache[278] = _createElementVNode("div", { class: "switch-hint" }, " 国语/粤语等中文原生影片本来就不需要中文字幕，开启后不再算作缺口，避免白下载 ", -1))
+                        _cache[285] || (_cache[285] = _createElementVNode("div", { class: "switch-hint" }, " 国语/粤语等中文原生影片本来就不需要中文字幕，开启后不再算作缺口，避免白下载 ", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_141, [
+                      _createElementVNode("div", _hoisted_148, [
                         _createVNode(_component_v_switch, {
                           modelValue: model.season_search_per_episode,
                           "onUpdate:modelValue": _cache[65] || (_cache[65] = $event => ((model.season_search_per_episode) = $event)),
@@ -3740,13 +3854,13 @@ return (_ctx, _cache) => {
                           inset: "",
                           density: "compact"
                         }, null, 8, ["modelValue"]),
-                        _cache[279] || (_cache[279] = _createElementVNode("div", { class: "switch-hint" }, [
+                        _cache[286] || (_cache[286] = _createElementVNode("div", { class: "switch-hint" }, [
                           _createTextVNode(" 关闭（默认）：选「全部集」时只搜一次季包，几秒出结果，适合拿整季资源。"),
                           _createElementVNode("br"),
                           _createTextVNode(" 开启：按该季每一集分别检索再合并，能找出只按单集命名的资源，但 4 集约需 100 秒。 ")
                         ], -1))
                       ]),
-                      _createElementVNode("div", _hoisted_142, [
+                      _createElementVNode("div", _hoisted_149, [
                         _createVNode(_component_v_switch, {
                           modelValue: model.movie_cn_first,
                           "onUpdate:modelValue": _cache[66] || (_cache[66] = $event => ((model.movie_cn_first) = $event)),
@@ -3755,13 +3869,13 @@ return (_ctx, _cache) => {
                           inset: "",
                           density: "compact"
                         }, null, 8, ["modelValue"]),
-                        _cache[280] || (_cache[280] = _createElementVNode("div", { class: "switch-hint" }, [
+                        _cache[287] || (_cache[287] = _createElementVNode("div", { class: "switch-hint" }, [
                           _createTextVNode(" 开启（默认）：电影先用中文片名搜，英文名排在后面兜底，中文站命中率更高。"),
                           _createElementVNode("br"),
                           _createTextVNode(" 关闭：按英文名优先的老做法。 ")
                         ], -1))
                       ]),
-                      _createElementVNode("div", _hoisted_143, [
+                      _createElementVNode("div", _hoisted_150, [
                         _createVNode(_component_v_switch, {
                           modelValue: model.movie_strict_cn,
                           "onUpdate:modelValue": _cache[67] || (_cache[67] = $event => ((model.movie_strict_cn) = $event)),
@@ -3770,9 +3884,9 @@ return (_ctx, _cache) => {
                           inset: "",
                           density: "compact"
                         }, null, 8, ["modelValue"]),
-                        _cache[281] || (_cache[281] = _createElementVNode("div", { class: "switch-hint" }, " 开启后电影只用中文片名检索，搜不到就放弃、不会退回英文名。 适合担心「用英文名搜到同名外国片」的情况；代价是冷门片可能搜不到字幕。 ", -1))
+                        _cache[288] || (_cache[288] = _createElementVNode("div", { class: "switch-hint" }, " 开启后电影只用中文片名检索，搜不到就放弃、不会退回英文名。 适合担心「用英文名搜到同名外国片」的情况；代价是冷门片可能搜不到字幕。 ", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_144, [
+                      _createElementVNode("div", _hoisted_151, [
                         _createVNode(_component_v_switch, {
                           modelValue: model.auto_fill_after_scan,
                           "onUpdate:modelValue": _cache[68] || (_cache[68] = $event => ((model.auto_fill_after_scan) = $event)),
@@ -3781,13 +3895,13 @@ return (_ctx, _cache) => {
                           inset: "",
                           density: "compact"
                         }, null, 8, ["modelValue"]),
-                        _cache[282] || (_cache[282] = _createElementVNode("div", { class: "switch-hint" }, [
+                        _cache[289] || (_cache[289] = _createElementVNode("div", { class: "switch-hint" }, [
                           _createTextVNode(" 开启后扫到一个缺口就立刻交给下载线程，扫描与下载并行，补齐与写入全部由插件自动完成； 此时「媒体库」里的“补齐”“补齐所选”和「下载队列」里的“执行补齐”按钮会置灰不可点，避免重复提交。"),
                           _createElementVNode("br"),
                           _createTextVNode(" 关闭后扫描只检查不下载，缺口进入下载队列，由你手动点补齐按钮决定补哪些。 ")
                         ], -1))
                       ]),
-                      _createElementVNode("div", _hoisted_145, [
+                      _createElementVNode("div", _hoisted_152, [
                         _createVNode(_component_v_switch, {
                           modelValue: model.skip_chinese_movie,
                           "onUpdate:modelValue": _cache[69] || (_cache[69] = $event => ((model.skip_chinese_movie) = $event)),
@@ -3796,9 +3910,9 @@ return (_ctx, _cache) => {
                           inset: "",
                           density: "compact"
                         }, null, 8, ["modelValue"]),
-                        _cache[283] || (_cache[283] = _createElementVNode("div", { class: "switch-hint" }, "华语片通常自带中字或本就中文对白，勾选后不检查", -1))
+                        _cache[290] || (_cache[290] = _createElementVNode("div", { class: "switch-hint" }, "华语片通常自带中字或本就中文对白，勾选后不检查", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_146, [
+                      _createElementVNode("div", _hoisted_153, [
                         _createVNode(_component_v_switch, {
                           modelValue: model.skip_chinese_series,
                           "onUpdate:modelValue": _cache[70] || (_cache[70] = $event => ((model.skip_chinese_series) = $event)),
@@ -3807,9 +3921,9 @@ return (_ctx, _cache) => {
                           inset: "",
                           density: "compact"
                         }, null, 8, ["modelValue"]),
-                        _cache[284] || (_cache[284] = _createElementVNode("div", { class: "switch-hint" }, "同上，作用于剧集", -1))
+                        _cache[291] || (_cache[291] = _createElementVNode("div", { class: "switch-hint" }, "同上，作用于剧集", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_147, [
+                      _createElementVNode("div", _hoisted_154, [
                         _createVNode(_component_v_switch, {
                           modelValue: model.skip_specials,
                           "onUpdate:modelValue": _cache[71] || (_cache[71] = $event => ((model.skip_specials) = $event)),
@@ -3818,7 +3932,7 @@ return (_ctx, _cache) => {
                           inset: "",
                           density: "compact"
                         }, null, 8, ["modelValue"]),
-                        _cache[285] || (_cache[285] = _createElementVNode("div", { class: "switch-hint" }, " 打开后，剧集第 0 季（Specials / 特别篇等特殊季）的文件仍会在媒体库里展示，但不进入下载队列， 也不计入「缺少字幕」的统计（总览缺口数与作品卡片的缺口中都不包含它们） ", -1))
+                        _cache[292] || (_cache[292] = _createElementVNode("div", { class: "switch-hint" }, " 打开后，剧集第 0 季（Specials / 特别篇等特殊季）的文件仍会在媒体库里展示，但不进入下载队列， 也不计入「缺少字幕」的统计（总览缺口数与作品卡片的缺口中都不包含它们） ", -1))
                       ])
                     ])
                   ]),
@@ -3833,17 +3947,17 @@ return (_ctx, _cache) => {
             }, {
               default: _withCtx(() => [
                 _createVNode(_component_v_card_title, { class: "block-title" }, {
-                  default: _withCtx(() => [...(_cache[287] || (_cache[287] = [
+                  default: _withCtx(() => [...(_cache[294] || (_cache[294] = [
                     _createTextVNode("任务队列（下载周期限制，防止封号）", -1)
                   ]))]),
                   _: 1
                 }),
                 _createVNode(_component_v_card_text, null, {
                   default: _withCtx(() => [
-                    _cache[304] || (_cache[304] = _createElementVNode("div", { class: "hint-block" }, "控制补字幕的节奏：从扫描结果里挑出现在可以补的片子，并限制“多久补一个、失败几次放弃”。", -1)),
-                    _createElementVNode("div", _hoisted_148, [
-                      _createElementVNode("div", _hoisted_149, [
-                        _cache[288] || (_cache[288] = _createElementVNode("div", { class: "cell-label" }, "下载间隔（秒）", -1)),
+                    _cache[311] || (_cache[311] = _createElementVNode("div", { class: "hint-block" }, "控制补字幕的节奏：从扫描结果里挑出现在可以补的片子，并限制“多久补一个、失败几次放弃”。", -1)),
+                    _createElementVNode("div", _hoisted_155, [
+                      _createElementVNode("div", _hoisted_156, [
+                        _cache[295] || (_cache[295] = _createElementVNode("div", { class: "cell-label" }, "下载间隔（秒）", -1)),
                         _createVNode(_component_v_text_field, {
                           modelValue: model.fill_interval_seconds,
                           "onUpdate:modelValue": _cache[72] || (_cache[72] = $event => ((model.fill_interval_seconds) = $event)),
@@ -3854,12 +3968,12 @@ return (_ctx, _cache) => {
                           "hide-details": "",
                           disabled: !model.auto_fill_after_scan
                         }, null, 8, ["modelValue", "disabled"]),
-                        _createElementVNode("div", _hoisted_150, _toDisplayString(model.auto_fill_after_scan
+                        _createElementVNode("div", _hoisted_157, _toDisplayString(model.auto_fill_after_scan
                     ? '扫描时边扫边补，每个任务之间等待的秒数；0 表示不等待，间隔太短容易触发站点风控'
                     : '需先在「扫描」里开启「扫描时边扫边补」'), 1)
                       ]),
-                      _createElementVNode("div", _hoisted_151, [
-                        _cache[289] || (_cache[289] = _createElementVNode("div", { class: "cell-label" }, "单条最大重试次数（1-5）", -1)),
+                      _createElementVNode("div", _hoisted_158, [
+                        _cache[296] || (_cache[296] = _createElementVNode("div", { class: "cell-label" }, "单条最大重试次数（1-5）", -1)),
                         _createVNode(_component_v_text_field, {
                           modelValue: model.max_retry_times,
                           "onUpdate:modelValue": _cache[73] || (_cache[73] = $event => ((model.max_retry_times) = $event)),
@@ -3869,10 +3983,10 @@ return (_ctx, _cache) => {
                           variant: "outlined",
                           "hide-details": ""
                         }, null, 8, ["modelValue"]),
-                        _cache[290] || (_cache[290] = _createElementVNode("div", { class: "cell-hint" }, "同一视频失败达到此数后优先级排到末尾", -1))
+                        _cache[297] || (_cache[297] = _createElementVNode("div", { class: "cell-hint" }, "同一视频失败达到此数后优先级排到末尾", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_152, [
-                        _cache[291] || (_cache[291] = _createElementVNode("div", { class: "cell-label" }, "单任务超时（秒）", -1)),
+                      _createElementVNode("div", _hoisted_159, [
+                        _cache[298] || (_cache[298] = _createElementVNode("div", { class: "cell-label" }, "单任务超时（秒）", -1)),
                         _createVNode(_component_v_text_field, {
                           modelValue: model.one_job_time_out,
                           "onUpdate:modelValue": _cache[74] || (_cache[74] = $event => ((model.one_job_time_out) = $event)),
@@ -3882,10 +3996,10 @@ return (_ctx, _cache) => {
                           variant: "outlined",
                           "hide-details": ""
                         }, null, 8, ["modelValue"]),
-                        _cache[292] || (_cache[292] = _createElementVNode("div", { class: "cell-hint" }, "单个视频超过此时长即放弃，防止卡住整个队列", -1))
+                        _cache[299] || (_cache[299] = _createElementVNode("div", { class: "cell-hint" }, "单个视频超过此时长即放弃，防止卡住整个队列", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_153, [
-                        _cache[293] || (_cache[293] = _createElementVNode("div", { class: "cell-label" }, "任务间隔（秒）", -1)),
+                      _createElementVNode("div", _hoisted_160, [
+                        _cache[300] || (_cache[300] = _createElementVNode("div", { class: "cell-label" }, "任务间隔（秒）", -1)),
                         _createVNode(_component_v_text_field, {
                           modelValue: model.interval_seconds,
                           "onUpdate:modelValue": _cache[75] || (_cache[75] = $event => ((model.interval_seconds) = $event)),
@@ -3895,10 +4009,10 @@ return (_ctx, _cache) => {
                           variant: "outlined",
                           "hide-details": ""
                         }, null, 8, ["modelValue"]),
-                        _cache[294] || (_cache[294] = _createElementVNode("div", { class: "cell-hint" }, "两个视频之间的等待；实际取 1~2 倍随机值，避免规律请求", -1))
+                        _cache[301] || (_cache[301] = _createElementVNode("div", { class: "cell-hint" }, "两个视频之间的等待；实际取 1~2 倍随机值，避免规律请求", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_154, [
-                        _cache[295] || (_cache[295] = _createElementVNode("div", { class: "cell-label" }, "入库过期天数", -1)),
+                      _createElementVNode("div", _hoisted_161, [
+                        _cache[302] || (_cache[302] = _createElementVNode("div", { class: "cell-label" }, "入库过期天数", -1)),
                         _createVNode(_component_v_text_field, {
                           modelValue: model.expiration_days,
                           "onUpdate:modelValue": _cache[76] || (_cache[76] = $event => ((model.expiration_days) = $event)),
@@ -3908,10 +4022,10 @@ return (_ctx, _cache) => {
                           variant: "outlined",
                           "hide-details": ""
                         }, null, 8, ["modelValue"]),
-                        _cache[296] || (_cache[296] = _createElementVNode("div", { class: "cell-hint" }, "老片超过此天数且从未尝试过就不自动补", -1))
+                        _cache[303] || (_cache[303] = _createElementVNode("div", { class: "cell-hint" }, "老片超过此天数且从未尝试过就不自动补", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_155, [
-                        _cache[297] || (_cache[297] = _createElementVNode("div", { class: "cell-label" }, "新片 x 天内也补（天）", -1)),
+                      _createElementVNode("div", _hoisted_162, [
+                        _cache[304] || (_cache[304] = _createElementVNode("div", { class: "cell-label" }, "新片 x 天内也补（天）", -1)),
                         _createVNode(_component_v_text_field, {
                           modelValue: model.download_sub_during_x_days,
                           "onUpdate:modelValue": _cache[77] || (_cache[77] = $event => ((model.download_sub_during_x_days) = $event)),
@@ -3921,10 +4035,10 @@ return (_ctx, _cache) => {
                           variant: "outlined",
                           "hide-details": ""
                         }, null, 8, ["modelValue"]),
-                        _cache[298] || (_cache[298] = _createElementVNode("div", { class: "cell-hint" }, "新入库片子的补字幕窗口，0 表示新片一律跳过", -1))
+                        _cache[305] || (_cache[305] = _createElementVNode("div", { class: "cell-hint" }, "新入库片子的补字幕窗口，0 表示新片一律跳过", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_156, [
-                        _cache[299] || (_cache[299] = _createElementVNode("div", { class: "cell-label" }, "同一视频重试间隔（小时）", -1)),
+                      _createElementVNode("div", _hoisted_163, [
+                        _cache[306] || (_cache[306] = _createElementVNode("div", { class: "cell-label" }, "同一视频重试间隔（小时）", -1)),
                         _createVNode(_component_v_text_field, {
                           modelValue: model.one_sub_download_interval_hours,
                           "onUpdate:modelValue": _cache[78] || (_cache[78] = $event => ((model.one_sub_download_interval_hours) = $event)),
@@ -3934,10 +4048,10 @@ return (_ctx, _cache) => {
                           variant: "outlined",
                           "hide-details": ""
                         }, null, 8, ["modelValue"]),
-                        _cache[300] || (_cache[300] = _createElementVNode("div", { class: "cell-hint" }, "同一视频两次尝试至少间隔这么久，避免连续轰炸字幕站", -1))
+                        _cache[307] || (_cache[307] = _createElementVNode("div", { class: "cell-hint" }, "同一视频两次尝试至少间隔这么久，避免连续轰炸字幕站", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_157, [
-                        _cache[301] || (_cache[301] = _createElementVNode("div", { class: "cell-label" }, "失败超过 N 天后自动忽略（天）", -1)),
+                      _createElementVNode("div", _hoisted_164, [
+                        _cache[308] || (_cache[308] = _createElementVNode("div", { class: "cell-label" }, "失败超过 N 天后自动忽略（天）", -1)),
                         _createVNode(_component_v_text_field, {
                           modelValue: model.ignore_failed_after_days,
                           "onUpdate:modelValue": _cache[79] || (_cache[79] = $event => ((model.ignore_failed_after_days) = $event)),
@@ -3947,10 +4061,10 @@ return (_ctx, _cache) => {
                           variant: "outlined",
                           "hide-details": ""
                         }, null, 8, ["modelValue"]),
-                        _cache[302] || (_cache[302] = _createElementVNode("div", { class: "cell-hint" }, "失败任务超过此天数仍没补上，自动改为「忽略」，避免队列越积越多；0 表示不自动忽略", -1))
+                        _cache[309] || (_cache[309] = _createElementVNode("div", { class: "cell-hint" }, "失败任务超过此天数仍没补上，自动改为「忽略」，避免队列越积越多；0 表示不自动忽略", -1))
                       ])
                     ]),
-                    _createElementVNode("div", _hoisted_158, [
+                    _createElementVNode("div", _hoisted_165, [
                       _createVNode(_component_v_switch, {
                         modelValue: model.auto_requeue_failed,
                         "onUpdate:modelValue": _cache[80] || (_cache[80] = $event => ((model.auto_requeue_failed) = $event)),
@@ -3960,7 +4074,7 @@ return (_ctx, _cache) => {
                         density: "compact",
                         color: "primary"
                       }, null, 8, ["modelValue"]),
-                      _cache[303] || (_cache[303] = _createElementVNode("div", { class: "switch-hint" }, [
+                      _cache[310] || (_cache[310] = _createElementVNode("div", { class: "switch-hint" }, [
                         _createTextVNode(" 开启后，状态为「失败」的任务在距上次尝试超过「同一视频重试间隔」的时长后， 自动改回「等待下载」并清空该次的重试进度，交给下载线程重新尝试，无需手动处理。"),
                         _createElementVNode("br"),
                         _createTextVNode(" 关闭时失败任务会一直停在「失败」，需要在下载队列里手动改状态才会再试。 ")
@@ -3975,7 +4089,7 @@ return (_ctx, _cache) => {
           ], 512), [
             [_vShow, tab.value === 'scan']
           ]),
-          _withDirectives(_createElementVNode("div", _hoisted_159, [
+          _withDirectives(_createElementVNode("div", _hoisted_166, [
             (_openBlock(true), _createElementBlock(_Fragment, null, _renderList(providerList.value, (provider) => {
               return (_openBlock(), _createBlock(_component_v_card, {
                 key: provider.id,
@@ -3985,7 +4099,7 @@ return (_ctx, _cache) => {
                 default: _withCtx(() => [
                   _createVNode(_component_v_card_text, null, {
                     default: _withCtx(() => [
-                      _createElementVNode("div", _hoisted_160, [
+                      _createElementVNode("div", _hoisted_167, [
                         _createVNode(_component_v_switch, {
                           modelValue: model.providers[provider.id].enabled,
                           "onUpdate:modelValue": $event => ((model.providers[provider.id].enabled) = $event),
@@ -4014,23 +4128,23 @@ return (_ctx, _cache) => {
                           variant: "text",
                           onClick: $event => (runTest(provider.id))
                         }, {
-                          default: _withCtx(() => [...(_cache[305] || (_cache[305] = [
+                          default: _withCtx(() => [...(_cache[312] || (_cache[312] = [
                             _createTextVNode("测试", -1)
                           ]))]),
                           _: 1
                         }, 8, ["onClick"]),
                         (testResult[provider.id])
-                          ? (_openBlock(), _createElementBlock("span", _hoisted_161, _toDisplayString(testResult[provider.id]), 1))
+                          ? (_openBlock(), _createElementBlock("span", _hoisted_168, _toDisplayString(testResult[provider.id]), 1))
                           : _createCommentVNode("", true)
                       ]),
                       (model.providers[provider.id].enabled)
                         ? (_openBlock(), _createElementBlock(_Fragment, { key: 0 }, [
-                            _createElementVNode("div", _hoisted_162, _toDisplayString(provider.desc), 1),
+                            _createElementVNode("div", _hoisted_169, _toDisplayString(provider.desc), 1),
                             (provider.auth_note)
-                              ? (_openBlock(), _createElementBlock("div", _hoisted_163, " 鉴权方式：" + _toDisplayString(provider.auth_note), 1))
+                              ? (_openBlock(), _createElementBlock("div", _hoisted_170, " 鉴权方式：" + _toDisplayString(provider.auth_note), 1))
                               : _createCommentVNode("", true),
                             (provider.id !== 'moviepilot')
-                              ? (_openBlock(), _createElementBlock("div", _hoisted_164, [
+                              ? (_openBlock(), _createElementBlock("div", _hoisted_171, [
                                   _createVNode(_component_v_switch, {
                                     modelValue: model.providers[provider.id].use_proxy,
                                     "onUpdate:modelValue": $event => ((model.providers[provider.id].use_proxy) = $event),
@@ -4041,14 +4155,14 @@ return (_ctx, _cache) => {
                                     density: "compact",
                                     disabled: !model.proxy_enabled
                                   }, null, 8, ["modelValue", "onUpdate:modelValue", "disabled"]),
-                                  _createElementVNode("span", _hoisted_165, _toDisplayString(model.proxy_enabled
+                                  _createElementVNode("span", _hoisted_172, _toDisplayString(model.proxy_enabled
                   ? '关闭则直连。部分站点经代理会被拒绝，建议关闭'
                   : '代理总开关已关闭，所有来源强制直连'), 1)
                                 ]))
                               : _createCommentVNode("", true),
-                            _createElementVNode("div", _hoisted_166, [
-                              _createElementVNode("div", _hoisted_167, [
-                                _cache[306] || (_cache[306] = _createElementVNode("div", { class: "cell-label" }, "站点地址 / 接口根地址", -1)),
+                            _createElementVNode("div", _hoisted_173, [
+                              _createElementVNode("div", _hoisted_174, [
+                                _cache[313] || (_cache[313] = _createElementVNode("div", { class: "cell-label" }, "站点地址 / 接口根地址", -1)),
                                 _createVNode(_component_v_text_field, {
                                   modelValue: model.providers[provider.id].root_url,
                                   "onUpdate:modelValue": $event => ((model.providers[provider.id].root_url) = $event),
@@ -4056,10 +4170,10 @@ return (_ctx, _cache) => {
                                   variant: "outlined",
                                   "hide-details": ""
                                 }, null, 8, ["modelValue", "onUpdate:modelValue"]),
-                                _cache[307] || (_cache[307] = _createElementVNode("div", { class: "cell-hint" }, "该来源的访问根地址", -1))
+                                _cache[314] || (_cache[314] = _createElementVNode("div", { class: "cell-hint" }, "该来源的访问根地址", -1))
                               ]),
-                              _createElementVNode("div", _hoisted_168, [
-                                _cache[308] || (_cache[308] = _createElementVNode("div", { class: "cell-label" }, "搜索路径（可含 %s）", -1)),
+                              _createElementVNode("div", _hoisted_175, [
+                                _cache[315] || (_cache[315] = _createElementVNode("div", { class: "cell-label" }, "搜索路径（可含 %s）", -1)),
                                 _createVNode(_component_v_text_field, {
                                   modelValue: model.providers[provider.id].search_url,
                                   "onUpdate:modelValue": $event => ((model.providers[provider.id].search_url) = $event),
@@ -4067,10 +4181,10 @@ return (_ctx, _cache) => {
                                   variant: "outlined",
                                   "hide-details": ""
                                 }, null, 8, ["modelValue", "onUpdate:modelValue"]),
-                                _cache[309] || (_cache[309] = _createElementVNode("div", { class: "cell-hint" }, "%s 会被替换为片名", -1))
+                                _cache[316] || (_cache[316] = _createElementVNode("div", { class: "cell-hint" }, "%s 会被替换为片名", -1))
                               ]),
-                              _createElementVNode("div", _hoisted_169, [
-                                _cache[310] || (_cache[310] = _createElementVNode("div", { class: "cell-label" }, "每日自动上限（-1 不限）", -1)),
+                              _createElementVNode("div", _hoisted_176, [
+                                _cache[317] || (_cache[317] = _createElementVNode("div", { class: "cell-label" }, "每日自动上限（-1 不限）", -1)),
                                 _createVNode(_component_v_text_field, {
                                   modelValue: model.providers[provider.id].daily_download_limit,
                                   "onUpdate:modelValue": $event => ((model.providers[provider.id].daily_download_limit) = $event),
@@ -4080,10 +4194,10 @@ return (_ctx, _cache) => {
                                   variant: "outlined",
                                   "hide-details": ""
                                 }, null, 8, ["modelValue", "onUpdate:modelValue"]),
-                                _cache[311] || (_cache[311] = _createElementVNode("div", { class: "cell-hint" }, "自动补齐每天最多从该源下载几次，防止超限被封", -1))
+                                _cache[318] || (_cache[318] = _createElementVNode("div", { class: "cell-hint" }, "自动补齐每天最多从该源下载几次，防止超限被封", -1))
                               ]),
-                              _createElementVNode("div", _hoisted_170, [
-                                _cache[312] || (_cache[312] = _createElementVNode("div", { class: "cell-label" }, "每日手动上限（-1 不限）", -1)),
+                              _createElementVNode("div", _hoisted_177, [
+                                _cache[319] || (_cache[319] = _createElementVNode("div", { class: "cell-label" }, "每日手动上限（-1 不限）", -1)),
                                 _createVNode(_component_v_text_field, {
                                   modelValue: model.providers[provider.id].manual_daily_limit,
                                   "onUpdate:modelValue": $event => ((model.providers[provider.id].manual_daily_limit) = $event),
@@ -4093,10 +4207,10 @@ return (_ctx, _cache) => {
                                   variant: "outlined",
                                   "hide-details": ""
                                 }, null, 8, ["modelValue", "onUpdate:modelValue"]),
-                                _cache[313] || (_cache[313] = _createElementVNode("div", { class: "cell-hint" }, "放大镜检索后手动选定的下载单独计数，不占用自动上限", -1))
+                                _cache[320] || (_cache[320] = _createElementVNode("div", { class: "cell-hint" }, "放大镜检索后手动选定的下载单独计数，不占用自动上限", -1))
                               ]),
-                              _createElementVNode("div", _hoisted_171, [
-                                _cache[314] || (_cache[314] = _createElementVNode("div", { class: "cell-label" }, "请求间隔（秒）", -1)),
+                              _createElementVNode("div", _hoisted_178, [
+                                _cache[321] || (_cache[321] = _createElementVNode("div", { class: "cell-label" }, "请求间隔（秒）", -1)),
                                 _createVNode(_component_v_text_field, {
                                   modelValue: model.providers[provider.id].min_interval_seconds,
                                   "onUpdate:modelValue": $event => ((model.providers[provider.id].min_interval_seconds) = $event),
@@ -4106,13 +4220,13 @@ return (_ctx, _cache) => {
                                   variant: "outlined",
                                   "hide-details": ""
                                 }, null, 8, ["modelValue", "onUpdate:modelValue"]),
-                                _cache[315] || (_cache[315] = _createElementVNode("div", { class: "cell-hint" }, "两次请求该源之间的最短间隔", -1))
+                                _cache[322] || (_cache[322] = _createElementVNode("div", { class: "cell-hint" }, "两次请求该源之间的最短间隔", -1))
                               ])
                             ]),
                             (CREDENTIAL_FIELDS[provider.id])
-                              ? (_openBlock(), _createElementBlock("div", _hoisted_172, [
-                                  _createElementVNode("div", _hoisted_173, [
-                                    _createElementVNode("div", _hoisted_174, _toDisplayString(CREDENTIAL_FIELDS[provider.id].label) + _toDisplayString(credentialStateText(provider.id)), 1),
+                              ? (_openBlock(), _createElementBlock("div", _hoisted_179, [
+                                  _createElementVNode("div", _hoisted_180, [
+                                    _createElementVNode("div", _hoisted_181, _toDisplayString(CREDENTIAL_FIELDS[provider.id].label) + _toDisplayString(credentialStateText(provider.id)), 1),
                                     _createVNode(_component_v_text_field, {
                                       modelValue: model[CREDENTIAL_FIELDS[provider.id].field],
                                       "onUpdate:modelValue": $event => ((model[CREDENTIAL_FIELDS[provider.id].field]) = $event),
@@ -4121,14 +4235,14 @@ return (_ctx, _cache) => {
                                       "hide-details": "",
                                       placeholder: credentialPlaceholder(provider.id)
                                     }, null, 8, ["modelValue", "onUpdate:modelValue", "placeholder"]),
-                                    _createElementVNode("div", _hoisted_175, _toDisplayString(CREDENTIAL_FIELDS[provider.id].hint), 1)
+                                    _createElementVNode("div", _hoisted_182, _toDisplayString(CREDENTIAL_FIELDS[provider.id].hint), 1)
                                   ])
                                 ]))
                               : _createCommentVNode("", true),
                             (provider.id === 'opensubtitles')
-                              ? (_openBlock(), _createElementBlock("div", _hoisted_176, [
-                                  _createElementVNode("div", _hoisted_177, [
-                                    _cache[316] || (_cache[316] = _createElementVNode("div", { class: "cell-label" }, "用户名（可选）", -1)),
+                              ? (_openBlock(), _createElementBlock("div", _hoisted_183, [
+                                  _createElementVNode("div", _hoisted_184, [
+                                    _cache[323] || (_cache[323] = _createElementVNode("div", { class: "cell-label" }, "用户名（可选）", -1)),
                                     _createVNode(_component_v_text_field, {
                                       modelValue: model.opensubtitles_username,
                                       "onUpdate:modelValue": _cache[81] || (_cache[81] = $event => ((model.opensubtitles_username) = $event)),
@@ -4136,10 +4250,10 @@ return (_ctx, _cache) => {
                                       variant: "outlined",
                                       "hide-details": ""
                                     }, null, 8, ["modelValue"]),
-                                    _cache[317] || (_cache[317] = _createElementVNode("div", { class: "cell-hint" }, "用于提高每日配额", -1))
+                                    _cache[324] || (_cache[324] = _createElementVNode("div", { class: "cell-hint" }, "用于提高每日配额", -1))
                                   ]),
-                                  _createElementVNode("div", _hoisted_178, [
-                                    _cache[318] || (_cache[318] = _createElementVNode("div", { class: "cell-label" }, "密码（可选）", -1)),
+                                  _createElementVNode("div", _hoisted_185, [
+                                    _cache[325] || (_cache[325] = _createElementVNode("div", { class: "cell-label" }, "密码（可选）", -1)),
                                     _createVNode(_component_v_text_field, {
                                       modelValue: model.opensubtitles_password,
                                       "onUpdate:modelValue": _cache[82] || (_cache[82] = $event => ((model.opensubtitles_password) = $event)),
@@ -4148,7 +4262,7 @@ return (_ctx, _cache) => {
                                       "hide-details": "",
                                       placeholder: "留空表示不修改"
                                     }, null, 8, ["modelValue"]),
-                                    _cache[319] || (_cache[319] = _createElementVNode("div", { class: "cell-hint" }, "与用户名配合使用", -1))
+                                    _cache[326] || (_cache[326] = _createElementVNode("div", { class: "cell-hint" }, "与用户名配合使用", -1))
                                   ])
                                 ]))
                               : _createCommentVNode("", true),
@@ -4175,31 +4289,31 @@ return (_ctx, _cache) => {
           ], 512), [
             [_vShow, tab.value === 'providers']
           ]),
-          _withDirectives(_createElementVNode("div", _hoisted_179, [
+          _withDirectives(_createElementVNode("div", _hoisted_186, [
             _createVNode(_component_v_card, {
               variant: "flat",
               class: "block"
             }, {
               default: _withCtx(() => [
                 _createVNode(_component_v_card_title, { class: "block-title" }, {
-                  default: _withCtx(() => [...(_cache[320] || (_cache[320] = [
+                  default: _withCtx(() => [...(_cache[327] || (_cache[327] = [
                     _createTextVNode("语言优先级", -1)
                   ]))]),
                   _: 1
                 }),
                 _createVNode(_component_v_card_text, null, {
                   default: _withCtx(() => [
-                    _createElementVNode("div", _hoisted_180, [
-                      _createElementVNode("div", _hoisted_181, [
-                        _cache[321] || (_cache[321] = _createElementVNode("div", { class: "priority-label" }, "目标语言（点击启用或停用，至少保留一个）", -1)),
-                        _createElementVNode("div", _hoisted_182, [
+                    _createElementVNode("div", _hoisted_187, [
+                      _createElementVNode("div", _hoisted_188, [
+                        _cache[328] || (_cache[328] = _createElementVNode("div", { class: "priority-label" }, "目标语言（点击启用或停用，至少保留一个）", -1)),
+                        _createElementVNode("div", _hoisted_189, [
                           (_openBlock(true), _createElementBlock(_Fragment, null, _renderList(languageOptions.value, (item) => {
                             return (_openBlock(), _createElementBlock("button", {
                               key: item.value,
                               type: "button",
                               class: _normalizeClass(["fmt-chip", { on: (model.target_langs || []).includes(item.value) }]),
                               onClick: $event => (toggleTargetLanguage(item.value))
-                            }, _toDisplayString(item.title), 11, _hoisted_183))
+                            }, _toDisplayString(item.title), 11, _hoisted_190))
                           }), 128))
                         ])
                       ]),
@@ -4210,8 +4324,8 @@ return (_ctx, _cache) => {
                         "hide-details": "",
                         inset: ""
                       }, null, 8, ["modelValue"]),
-                      _createElementVNode("div", _hoisted_184, [
-                        _cache[322] || (_cache[322] = _createElementVNode("div", { class: "cell-label" }, "自动多字幕处理", -1)),
+                      _createElementVNode("div", _hoisted_191, [
+                        _cache[329] || (_cache[329] = _createElementVNode("div", { class: "cell-label" }, "自动多字幕处理", -1)),
                         _createVNode(_component_v_select, {
                           modelValue: model.multi_subtitle_mode,
                           "onUpdate:modelValue": _cache[85] || (_cache[85] = $event => ((model.multi_subtitle_mode) = $event)),
@@ -4220,12 +4334,12 @@ return (_ctx, _cache) => {
                           "hide-details": "",
                           items: MULTI_MODES
                         }, null, 8, ["modelValue"]),
-                        _createElementVNode("div", _hoisted_185, _toDisplayString(multiModeHint.value), 1)
+                        _createElementVNode("div", _hoisted_192, _toDisplayString(multiModeHint.value), 1)
                       ])
                     ]),
-                    _createElementVNode("div", _hoisted_186, [
-                      _cache[323] || (_cache[323] = _createElementVNode("div", { class: "priority-label" }, "语言优先级（点击启用或停用，顺序即优先级）", -1)),
-                      _createElementVNode("div", _hoisted_187, [
+                    _createElementVNode("div", _hoisted_193, [
+                      _cache[330] || (_cache[330] = _createElementVNode("div", { class: "priority-label" }, "语言优先级（点击启用或停用，顺序即优先级）", -1)),
+                      _createElementVNode("div", _hoisted_194, [
                         (_openBlock(true), _createElementBlock(_Fragment, null, _renderList(model.language_priority || [], (item, index) => {
                           return (_openBlock(), _createElementBlock("button", {
                             key: item,
@@ -4233,14 +4347,14 @@ return (_ctx, _cache) => {
                             class: "fmt-chip on",
                             onClick: $event => (toggleLanguagePriority(item))
                           }, [
-                            _createElementVNode("span", _hoisted_189, _toDisplayString(index + 1), 1),
+                            _createElementVNode("span", _hoisted_196, _toDisplayString(index + 1), 1),
                             _createTextVNode(" " + _toDisplayString(LANGUAGE_LABEL_MAP[item] || item) + " ", 1),
                             _createVNode(_component_v_icon, {
                               size: "12",
                               icon: "mdi-close",
                               class: "ml-1"
                             })
-                          ], 8, _hoisted_188))
+                          ], 8, _hoisted_195))
                         }), 128)),
                         (_openBlock(true), _createElementBlock(_Fragment, null, _renderList(disabledLanguages.value, (item) => {
                           return (_openBlock(), _createElementBlock("button", {
@@ -4248,7 +4362,7 @@ return (_ctx, _cache) => {
                             type: "button",
                             class: "fmt-chip",
                             onClick: $event => (toggleLanguagePriority(item))
-                          }, _toDisplayString(LANGUAGE_LABEL_MAP[item] || item), 9, _hoisted_190))
+                          }, _toDisplayString(LANGUAGE_LABEL_MAP[item] || item), 9, _hoisted_197))
                         }), 128))
                       ])
                     ])
@@ -4264,16 +4378,16 @@ return (_ctx, _cache) => {
             }, {
               default: _withCtx(() => [
                 _createVNode(_component_v_card_title, { class: "block-title" }, {
-                  default: _withCtx(() => [...(_cache[324] || (_cache[324] = [
+                  default: _withCtx(() => [...(_cache[331] || (_cache[331] = [
                     _createTextVNode("格式与命名", -1)
                   ]))]),
                   _: 1
                 }),
                 _createVNode(_component_v_card_text, null, {
                   default: _withCtx(() => [
-                    _createElementVNode("div", _hoisted_191, [
-                      _createElementVNode("div", _hoisted_192, [
-                        _cache[325] || (_cache[325] = _createElementVNode("div", { class: "cell-label" }, "字幕类型优先级", -1)),
+                    _createElementVNode("div", _hoisted_198, [
+                      _createElementVNode("div", _hoisted_199, [
+                        _cache[332] || (_cache[332] = _createElementVNode("div", { class: "cell-label" }, "字幕类型优先级", -1)),
                         _createVNode(_component_v_select, {
                           modelValue: model.sub_type_priority,
                           "onUpdate:modelValue": _cache[86] || (_cache[86] = $event => ((model.sub_type_priority) = $event)),
@@ -4283,12 +4397,12 @@ return (_ctx, _cache) => {
                           variant: "outlined",
                           "hide-details": ""
                         }, null, 8, ["modelValue"]),
-                        _cache[326] || (_cache[326] = _createElementVNode("div", { class: "cell-hint" }, "自动＝按格式优先级判断；也可强制偏好 SRT 或 ASS", -1))
+                        _cache[333] || (_cache[333] = _createElementVNode("div", { class: "cell-hint" }, "自动＝按格式优先级判断；也可强制偏好 SRT 或 ASS", -1))
                       ])
                     ]),
-                    _createElementVNode("div", _hoisted_193, [
-                      _cache[327] || (_cache[327] = _createElementVNode("div", { class: "cell-label" }, "字幕保存的命名格式", -1)),
-                      _createElementVNode("div", _hoisted_194, [
+                    _createElementVNode("div", _hoisted_200, [
+                      _cache[334] || (_cache[334] = _createElementVNode("div", { class: "cell-label" }, "字幕保存的命名格式", -1)),
+                      _createElementVNode("div", _hoisted_201, [
                         (_openBlock(), _createElementBlock(_Fragment, null, _renderList(NAME_FORMATS, (opt) => {
                           return _createElementVNode("label", {
                             key: opt.value,
@@ -4299,18 +4413,18 @@ return (_ctx, _cache) => {
                               value: opt.value,
                               checked: Number(model.sub_name_formatter) === opt.value,
                               onChange: $event => (model.sub_name_formatter = opt.value)
-                            }, null, 40, _hoisted_195),
-                            _createElementVNode("span", _hoisted_196, [
-                              _createElementVNode("span", _hoisted_197, _toDisplayString(opt.title), 1),
-                              _createElementVNode("span", _hoisted_198, _toDisplayString(opt.desc), 1)
+                            }, null, 40, _hoisted_202),
+                            _createElementVNode("span", _hoisted_203, [
+                              _createElementVNode("span", _hoisted_204, _toDisplayString(opt.title), 1),
+                              _createElementVNode("span", _hoisted_205, _toDisplayString(opt.desc), 1)
                             ])
                           ], 2)
                         }), 64))
                       ])
                     ]),
-                    _createElementVNode("div", _hoisted_199, [
-                      _cache[328] || (_cache[328] = _createElementVNode("div", { class: "priority-label" }, "格式优先级（点击启用或停用，顺序即优先级）", -1)),
-                      _createElementVNode("div", _hoisted_200, [
+                    _createElementVNode("div", _hoisted_206, [
+                      _cache[335] || (_cache[335] = _createElementVNode("div", { class: "priority-label" }, "格式优先级（点击启用或停用，顺序即优先级）", -1)),
+                      _createElementVNode("div", _hoisted_207, [
                         (_openBlock(true), _createElementBlock(_Fragment, null, _renderList(model.format_priority || [], (item, index) => {
                           return (_openBlock(), _createElementBlock("button", {
                             key: item,
@@ -4318,14 +4432,14 @@ return (_ctx, _cache) => {
                             class: "fmt-chip on",
                             onClick: $event => (toggleFormat(item))
                           }, [
-                            _createElementVNode("span", _hoisted_202, _toDisplayString(index + 1), 1),
+                            _createElementVNode("span", _hoisted_209, _toDisplayString(index + 1), 1),
                             _createTextVNode(" " + _toDisplayString(FORMAT_LABEL_MAP[item] || item.toUpperCase()) + " ", 1),
                             _createVNode(_component_v_icon, {
                               size: "12",
                               icon: "mdi-close",
                               class: "ml-1"
                             })
-                          ], 8, _hoisted_201))
+                          ], 8, _hoisted_208))
                         }), 128)),
                         (_openBlock(true), _createElementBlock(_Fragment, null, _renderList(disabledFormats.value, (item) => {
                           return (_openBlock(), _createElementBlock("button", {
@@ -4333,12 +4447,12 @@ return (_ctx, _cache) => {
                             type: "button",
                             class: "fmt-chip",
                             onClick: $event => (toggleFormat(item))
-                          }, _toDisplayString(item.toUpperCase()), 9, _hoisted_203))
+                          }, _toDisplayString(item.toUpperCase()), 9, _hoisted_210))
                         }), 128))
                       ])
                     ]),
-                    _createElementVNode("div", _hoisted_204, [
-                      _createElementVNode("div", _hoisted_205, [
+                    _createElementVNode("div", _hoisted_211, [
+                      _createElementVNode("div", _hoisted_212, [
                         _createVNode(_component_v_switch, {
                           modelValue: model.overwrite,
                           "onUpdate:modelValue": _cache[87] || (_cache[87] = $event => ((model.overwrite) = $event)),
@@ -4347,9 +4461,9 @@ return (_ctx, _cache) => {
                           inset: "",
                           density: "compact"
                         }, null, 8, ["modelValue"]),
-                        _cache[329] || (_cache[329] = _createElementVNode("div", { class: "switch-hint" }, "关闭则只补缺失，不动已有的外挂字幕", -1))
+                        _cache[336] || (_cache[336] = _createElementVNode("div", { class: "switch-hint" }, "关闭则只补缺失，不动已有的外挂字幕", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_206, [
+                      _createElementVNode("div", _hoisted_213, [
                         _createVNode(_component_v_switch, {
                           modelValue: model.save_multi_sub,
                           "onUpdate:modelValue": _cache[88] || (_cache[88] = $event => ((model.save_multi_sub) = $event)),
@@ -4358,9 +4472,9 @@ return (_ctx, _cache) => {
                           inset: "",
                           density: "compact"
                         }, null, 8, ["modelValue"]),
-                        _cache[330] || (_cache[330] = _createElementVNode("div", { class: "switch-hint" }, "开启后每个来源各存一份最优字幕，便于对比", -1))
+                        _cache[337] || (_cache[337] = _createElementVNode("div", { class: "switch-hint" }, "开启后每个来源各存一份最优字幕，便于对比", -1))
                       ]),
-                      _createElementVNode("div", _hoisted_207, [
+                      _createElementVNode("div", _hoisted_214, [
                         _createVNode(_component_v_switch, {
                           modelValue: model.save_full_season_tmp_subtitles,
                           "onUpdate:modelValue": _cache[89] || (_cache[89] = $event => ((model.save_full_season_tmp_subtitles) = $event)),
@@ -4369,7 +4483,7 @@ return (_ctx, _cache) => {
                           inset: "",
                           density: "compact"
                         }, null, 8, ["modelValue"]),
-                        _cache[331] || (_cache[331] = _createElementVNode("div", { class: "switch-hint" }, "整季下载的中间文件留在缓存目录，不自动清理", -1))
+                        _cache[338] || (_cache[338] = _createElementVNode("div", { class: "switch-hint" }, "整季下载的中间文件留在缓存目录，不自动清理", -1))
                       ])
                     ])
                   ]),
@@ -4384,14 +4498,14 @@ return (_ctx, _cache) => {
             }, {
               default: _withCtx(() => [
                 _createVNode(_component_v_card_title, { class: "block-title" }, {
-                  default: _withCtx(() => [...(_cache[332] || (_cache[332] = [
+                  default: _withCtx(() => [...(_cache[339] || (_cache[339] = [
                     _createTextVNode("字幕编码处理（chardet）", -1)
                   ]))]),
                   _: 1
                 }),
                 _createVNode(_component_v_card_text, null, {
                   default: _withCtx(() => [
-                    _createElementVNode("div", _hoisted_208, [
+                    _createElementVNode("div", _hoisted_215, [
                       _createVNode(_component_v_switch, {
                         modelValue: model.encoding_enabled,
                         "onUpdate:modelValue": _cache[90] || (_cache[90] = $event => ((model.encoding_enabled) = $event)),
@@ -4400,10 +4514,10 @@ return (_ctx, _cache) => {
                         inset: "",
                         density: "compact"
                       }, null, 8, ["modelValue"]),
-                      _cache[333] || (_cache[333] = _createElementVNode("div", { class: "switch-hint" }, " 把新下载字幕的文本编码统一成目标编码。GBK 字幕在部分播放器或刮削工具里会显示乱码， 统一转 UTF-8 兼容性最好；非特殊情况不建议改 ", -1))
+                      _cache[340] || (_cache[340] = _createElementVNode("div", { class: "switch-hint" }, " 把新下载字幕的文本编码统一成目标编码。GBK 字幕在部分播放器或刮削工具里会显示乱码， 统一转 UTF-8 兼容性最好；非特殊情况不建议改 ", -1))
                     ]),
                     (model.encoding_enabled)
-                      ? (_openBlock(), _createElementBlock("div", _hoisted_209, [
+                      ? (_openBlock(), _createElementBlock("div", _hoisted_216, [
                           _createVNode(_component_v_switch, {
                             "model-value": encodingBatch.running,
                             label: "启动一次全量转换",
@@ -4412,19 +4526,19 @@ return (_ctx, _cache) => {
                             density: "compact",
                             "onUpdate:modelValue": toggleEncodingBatch
                           }, null, 8, ["model-value"]),
-                          _cache[334] || (_cache[334] = _createElementVNode("div", { class: "switch-hint" }, " 把扫描目录里现有的外挂字幕全部按目标编码重新写一遍（转换前逐个备份为 .bak，已经是目标编码的跳过）。 打开后立即开始，转完自动关闭；转码期间可在下面看进度。 ", -1)),
+                          _cache[341] || (_cache[341] = _createElementVNode("div", { class: "switch-hint" }, " 把扫描目录里现有的外挂字幕全部按目标编码重新写一遍（转换前逐个备份为 .bak，已经是目标编码的跳过）。 打开后立即开始，转完自动关闭；转码期间可在下面看进度。 ", -1)),
                           (encodingBatchStarted.value)
-                            ? (_openBlock(), _createElementBlock("div", _hoisted_210, [
+                            ? (_openBlock(), _createElementBlock("div", _hoisted_217, [
                                 _createVNode(_component_v_progress_linear, {
                                   "model-value": encodingBatchPercent.value,
                                   height: "6",
                                   rounded: "",
                                   color: "primary"
                                 }, null, 8, ["model-value"]),
-                                _createElementVNode("div", _hoisted_211, [
+                                _createElementVNode("div", _hoisted_218, [
                                   _createElementVNode("span", null, _toDisplayString(encodingBatchText.value), 1),
                                   (encodingBatch.phase !== 'finished')
-                                    ? (_openBlock(), _createElementBlock("span", _hoisted_212, _toDisplayString(encodingBatchPercent.value) + "%", 1))
+                                    ? (_openBlock(), _createElementBlock("span", _hoisted_219, _toDisplayString(encodingBatchPercent.value) + "%", 1))
                                     : _createCommentVNode("", true)
                                 ])
                               ]))
@@ -4432,7 +4546,7 @@ return (_ctx, _cache) => {
                         ]))
                       : _createCommentVNode("", true),
                     (model.encoding_enabled)
-                      ? (_openBlock(), _createElementBlock("div", _hoisted_213, [
+                      ? (_openBlock(), _createElementBlock("div", _hoisted_220, [
                           (_openBlock(), _createElementBlock(_Fragment, null, _renderList(ENCODING_OPTIONS, (opt) => {
                             return _createElementVNode("label", {
                               key: opt.value,
@@ -4443,7 +4557,7 @@ return (_ctx, _cache) => {
                                 value: opt.value,
                                 checked: model.encoding_target === opt.value,
                                 onChange: $event => (model.encoding_target = opt.value)
-                              }, null, 40, _hoisted_214),
+                              }, null, 40, _hoisted_221),
                               _createElementVNode("span", null, _toDisplayString(opt.title), 1)
                             ], 2)
                           }), 64))
@@ -4451,45 +4565,60 @@ return (_ctx, _cache) => {
                       : _createCommentVNode("", true),
                     (model.encoding_enabled)
                       ? (_openBlock(), _createElementBlock(_Fragment, { key: 2 }, [
-                          _createElementVNode("div", _hoisted_215, [
-                            _createElementVNode("div", _hoisted_216, [
-                              _cache[336] || (_cache[336] = _createElementVNode("span", { class: "dep-name" }, "依赖总览", -1)),
-                              _cache[337] || (_cache[337] = _createElementVNode("span", { class: "dep-hint" }, "各项是否可用，点右侧「刷新」重新检测", -1)),
-                              _createElementVNode("span", _hoisted_217, [
+                          _createElementVNode("div", _hoisted_222, [
+                            _createElementVNode("div", _hoisted_223, [
+                              _cache[343] || (_cache[343] = _createElementVNode("span", { class: "dep-name" }, "依赖总览", -1)),
+                              _cache[344] || (_cache[344] = _createElementVNode("span", { class: "dep-hint" }, "各项是否可用，点右侧「刷新」重新检测", -1)),
+                              _createElementVNode("span", _hoisted_224, [
                                 _createVNode(_component_v_btn, {
                                   size: "x-small",
                                   variant: "text",
                                   "prepend-icon": "mdi-refresh",
                                   onClick: loadTextlibStatus
                                 }, {
-                                  default: _withCtx(() => [...(_cache[335] || (_cache[335] = [
+                                  default: _withCtx(() => [...(_cache[342] || (_cache[342] = [
                                     _createTextVNode("刷新", -1)
                                   ]))]),
                                   _: 1
                                 })
                               ])
                             ]),
-                            _createElementVNode("div", _hoisted_218, [
-                              _cache[338] || (_cache[338] = _createElementVNode("span", { class: "dep-name" }, "chardet", -1)),
+                            _createElementVNode("div", _hoisted_225, [
+                              _cache[345] || (_cache[345] = _createElementVNode("span", { class: "dep-name" }, "chardet", -1)),
                               _createElementVNode("span", {
                                 class: _normalizeClass(["dep-state", chardetStatus.value && chardetStatus.value.chardet_available ? 'ok' : 'bad'])
                               }, _toDisplayString(chardetStatus.value && chardetStatus.value.chardet_available ? '✓' : '✗'), 3),
-                              _createElementVNode("span", _hoisted_219, _toDisplayString(chardetStatusText.value), 1)
+                              _createElementVNode("span", _hoisted_226, _toDisplayString(chardetStatusText.value), 1)
                             ])
                           ]),
-                          _createElementVNode("div", _hoisted_220, [
-                            _cache[339] || (_cache[339] = _createTextVNode(" 当前容器：架构 ", -1)),
+                          _createElementVNode("div", _hoisted_227, [
+                            _cache[346] || (_cache[346] = _createTextVNode(" 当前容器：架构 ", -1)),
                             _createElementVNode("code", null, _toDisplayString((chardetStatus.value && chardetStatus.value.arch) || '未知'), 1),
-                            _cache[340] || (_cache[340] = _createTextVNode(" · Python ", -1)),
+                            _cache[347] || (_cache[347] = _createTextVNode(" · Python ", -1)),
                             _createElementVNode("code", null, _toDisplayString((chardetStatus.value && chardetStatus.value.python_version) || '未知'), 1),
-                            _cache[341] || (_cache[341] = _createTextVNode(" （离线安装的 wheel 文件名须包含 ", -1)),
+                            _cache[348] || (_cache[348] = _createTextVNode(" （离线安装的 wheel 文件名须包含 ", -1)),
                             _createElementVNode("code", null, _toDisplayString((chardetStatus.value && chardetStatus.value.python_tag) || 'cpXXX'), 1),
-                            _cache[342] || (_cache[342] = _createTextVNode(" 与本机架构） ", -1))
+                            _cache[349] || (_cache[349] = _createTextVNode(" 与本机架构） ", -1))
                           ]),
-                          _createElementVNode("div", _hoisted_221, [
-                            _cache[351] || (_cache[351] = _createElementVNode("div", { class: "tool-block__title" }, "chardet", -1)),
-                            _createElementVNode("div", _hoisted_222, [
-                              _cache[343] || (_cache[343] = _createElementVNode("div", { class: "cell-label" }, "chardet 安装目录", -1)),
+                          _createElementVNode("div", _hoisted_228, [
+                            _createElementVNode("div", _hoisted_229, [
+                              _cache[351] || (_cache[351] = _createTextVNode("chardet ", -1)),
+                              (chardetStatus.value && chardetStatus.value.chardet_available)
+                                ? (_openBlock(), _createBlock(_component_v_chip, {
+                                    key: 0,
+                                    color: "success",
+                                    size: "small",
+                                    variant: "tonal"
+                                  }, {
+                                    default: _withCtx(() => [...(_cache[350] || (_cache[350] = [
+                                      _createTextVNode("已就绪", -1)
+                                    ]))]),
+                                    _: 1
+                                  }))
+                                : _createCommentVNode("", true)
+                            ]),
+                            _createElementVNode("div", _hoisted_230, [
+                              _cache[352] || (_cache[352] = _createElementVNode("div", { class: "cell-label" }, "chardet 安装目录", -1)),
                               _createVNode(_component_v_text_field, {
                                 modelValue: model.chardet_dir,
                                 "onUpdate:modelValue": _cache[91] || (_cache[91] = $event => ((model.chardet_dir) = $event)),
@@ -4499,9 +4628,9 @@ return (_ctx, _cache) => {
                                 placeholder: "/config/tools/chardet",
                                 onBlur: loadTextlibStatus
                               }, null, 8, ["modelValue"]),
-                              _createElementVNode("div", _hoisted_223, _toDisplayString(chardetStatusText.value), 1)
+                              _createElementVNode("div", _hoisted_231, _toDisplayString(chardetStatusText.value), 1)
                             ]),
-                            _createElementVNode("div", _hoisted_224, [
+                            _createElementVNode("div", _hoisted_232, [
                               _createVNode(_component_v_btn, {
                                 color: "primary",
                                 variant: "flat",
@@ -4510,7 +4639,7 @@ return (_ctx, _cache) => {
                                 loading: chardetInstalling.value,
                                 onClick: installChardet
                               }, {
-                                default: _withCtx(() => [...(_cache[344] || (_cache[344] = [
+                                default: _withCtx(() => [...(_cache[353] || (_cache[353] = [
                                   _createTextVNode("安装 / 修复", -1)
                                 ]))]),
                                 _: 1
@@ -4521,7 +4650,7 @@ return (_ctx, _cache) => {
                                 size: "small",
                                 onClick: loadTextlibStatus
                               }, {
-                                default: _withCtx(() => [...(_cache[345] || (_cache[345] = [
+                                default: _withCtx(() => [...(_cache[354] || (_cache[354] = [
                                   _createTextVNode("刷新状态", -1)
                                 ]))]),
                                 _: 1
@@ -4533,7 +4662,7 @@ return (_ctx, _cache) => {
                                 disabled: chardetInstalling.value || !chardetStatus.value || !chardetStatus.value.chardet_available,
                                 onClick: uninstallChardet
                               }, {
-                                default: _withCtx(() => [...(_cache[346] || (_cache[346] = [
+                                default: _withCtx(() => [...(_cache[355] || (_cache[355] = [
                                   _createTextVNode("卸载", -1)
                                 ]))]),
                                 _: 1
@@ -4554,13 +4683,13 @@ return (_ctx, _cache) => {
                                   _: 1
                                 }, 8, ["type"]))
                               : _createCommentVNode("", true),
-                            _createElementVNode("div", _hoisted_225, [
-                              _createElementVNode("div", _hoisted_226, [
+                            _createElementVNode("div", _hoisted_233, [
+                              _createElementVNode("div", _hoisted_234, [
                                 _createElementVNode("div", {
                                   class: "install-guide__acc-head",
                                   onClick: _cache[92] || (_cache[92] = $event => (toggleGuide('G8-on')))
                                 }, [
-                                  _cache[347] || (_cache[347] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
+                                  _cache[356] || (_cache[356] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
                                   _createVNode(_component_v_icon, { size: "18" }, {
                                     default: _withCtx(() => [
                                       _createTextVNode(_toDisplayString(guideOpen['G8-on'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -4568,7 +4697,7 @@ return (_ctx, _cache) => {
                                     _: 1
                                   })
                                 ]),
-                                _withDirectives(_createElementVNode("div", _hoisted_227, [...(_cache[348] || (_cache[348] = [
+                                _withDirectives(_createElementVNode("div", _hoisted_235, [...(_cache[357] || (_cache[357] = [
                                   _createElementVNode("ol", { class: "install-guide__list" }, [
                                     _createElementVNode("li", null, "容器能访问 pypi.org 时点「安装 / 修复」，插件会自动从 PyPI 下载 chardet 装到上面的目录"),
                                     _createElementVNode("li", null, "装完自动清除导入缓存并试导入，状态显示「可用」即完成"),
@@ -4578,12 +4707,12 @@ return (_ctx, _cache) => {
                                   [_vShow, guideOpen['G8-on']]
                                 ])
                               ]),
-                              _createElementVNode("div", _hoisted_228, [
+                              _createElementVNode("div", _hoisted_236, [
                                 _createElementVNode("div", {
                                   class: "install-guide__acc-head",
                                   onClick: _cache[93] || (_cache[93] = $event => (toggleGuide('G8-off')))
                                 }, [
-                                  _cache[349] || (_cache[349] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
+                                  _cache[358] || (_cache[358] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
                                   _createVNode(_component_v_icon, { size: "18" }, {
                                     default: _withCtx(() => [
                                       _createTextVNode(_toDisplayString(guideOpen['G8-off'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -4591,7 +4720,7 @@ return (_ctx, _cache) => {
                                     _: 1
                                   })
                                 ]),
-                                _withDirectives(_createElementVNode("div", _hoisted_229, [...(_cache[350] || (_cache[350] = [
+                                _withDirectives(_createElementVNode("div", _hoisted_237, [...(_cache[359] || (_cache[359] = [
                                   _createElementVNode("ol", { class: "install-guide__list" }, [
                                     _createElementVNode("li", null, [
                                       _createElementVNode("strong", null, "chardet 是纯 Python 包，不分架构"),
@@ -4630,14 +4759,14 @@ return (_ctx, _cache) => {
             }, {
               default: _withCtx(() => [
                 _createVNode(_component_v_card_title, { class: "block-title" }, {
-                  default: _withCtx(() => [...(_cache[352] || (_cache[352] = [
+                  default: _withCtx(() => [...(_cache[360] || (_cache[360] = [
                     _createTextVNode("简繁转换（opencc）", -1)
                   ]))]),
                   _: 1
                 }),
                 _createVNode(_component_v_card_text, null, {
                   default: _withCtx(() => [
-                    _createElementVNode("div", _hoisted_230, [
+                    _createElementVNode("div", _hoisted_238, [
                       _createVNode(_component_v_switch, {
                         modelValue: model.zh_enabled,
                         "onUpdate:modelValue": _cache[94] || (_cache[94] = $event => ((model.zh_enabled) = $event)),
@@ -4646,10 +4775,10 @@ return (_ctx, _cache) => {
                         inset: "",
                         density: "compact"
                       }, null, 8, ["modelValue"]),
-                      _cache[353] || (_cache[353] = _createElementVNode("div", { class: "switch-hint" }, " 把字幕文字在简体与繁体之间转换（只换字形，不换用语，如「軟體」→「软体」）。 ", -1))
+                      _cache[361] || (_cache[361] = _createElementVNode("div", { class: "switch-hint" }, " 把字幕文字在简体与繁体之间转换（只换字形，不换用语，如「軟體」→「软体」）。 ", -1))
                     ]),
                     (model.zh_enabled)
-                      ? (_openBlock(), _createElementBlock("div", _hoisted_231, [
+                      ? (_openBlock(), _createElementBlock("div", _hoisted_239, [
                           _createVNode(_component_v_switch, {
                             "model-value": zhBatch.running,
                             label: "启动一次全量转换",
@@ -4659,19 +4788,19 @@ return (_ctx, _cache) => {
                             disabled: zhBatchStarting.value,
                             "onUpdate:modelValue": toggleZhBatch
                           }, null, 8, ["model-value", "disabled"]),
-                          _cache[354] || (_cache[354] = _createElementVNode("div", { class: "switch-hint" }, " 把扫描目录里现有的外挂字幕全部按下面选择的方向转一遍（只换字形，不换用语），转换前逐个备份为 .bak。 打开后立即开始，转完自动关闭；期间可在下面看进度。 ", -1)),
+                          _cache[362] || (_cache[362] = _createElementVNode("div", { class: "switch-hint" }, " 把扫描目录里现有的外挂字幕全部按下面选择的方向转一遍（只换字形，不换用语），转换前逐个备份为 .bak。 打开后立即开始，转完自动关闭；期间可在下面看进度。 ", -1)),
                           (zhBatchStarted.value)
-                            ? (_openBlock(), _createElementBlock("div", _hoisted_232, [
+                            ? (_openBlock(), _createElementBlock("div", _hoisted_240, [
                                 _createVNode(_component_v_progress_linear, {
                                   "model-value": zhBatchPercent.value,
                                   height: "6",
                                   rounded: "",
                                   color: "primary"
                                 }, null, 8, ["model-value"]),
-                                _createElementVNode("div", _hoisted_233, [
+                                _createElementVNode("div", _hoisted_241, [
                                   _createElementVNode("span", null, _toDisplayString(zhBatchText.value), 1),
                                   (zhBatch.phase !== 'finished')
-                                    ? (_openBlock(), _createElementBlock("span", _hoisted_234, _toDisplayString(zhBatchPercent.value) + "%", 1))
+                                    ? (_openBlock(), _createElementBlock("span", _hoisted_242, _toDisplayString(zhBatchPercent.value) + "%", 1))
                                     : _createCommentVNode("", true)
                                 ])
                               ]))
@@ -4679,7 +4808,7 @@ return (_ctx, _cache) => {
                         ]))
                       : _createCommentVNode("", true),
                     (model.zh_enabled)
-                      ? (_openBlock(), _createElementBlock("div", _hoisted_235, [
+                      ? (_openBlock(), _createElementBlock("div", _hoisted_243, [
                           (_openBlock(), _createElementBlock(_Fragment, null, _renderList(ZH_OPTIONS, (opt) => {
                             return _createElementVNode("label", {
                               key: opt.value,
@@ -4690,7 +4819,7 @@ return (_ctx, _cache) => {
                                 value: opt.value,
                                 checked: model.subtitle_zh_convert === opt.value,
                                 onChange: $event => (model.subtitle_zh_convert = opt.value)
-                              }, null, 40, _hoisted_236),
+                              }, null, 40, _hoisted_244),
                               _createElementVNode("span", null, _toDisplayString(opt.title), 1)
                             ], 2)
                           }), 64))
@@ -4698,45 +4827,60 @@ return (_ctx, _cache) => {
                       : _createCommentVNode("", true),
                     (model.zh_enabled)
                       ? (_openBlock(), _createElementBlock(_Fragment, { key: 2 }, [
-                          _createElementVNode("div", _hoisted_237, [
-                            _createElementVNode("div", _hoisted_238, [
-                              _cache[356] || (_cache[356] = _createElementVNode("span", { class: "dep-name" }, "依赖总览", -1)),
-                              _cache[357] || (_cache[357] = _createElementVNode("span", { class: "dep-hint" }, "各项是否可用，点右侧「刷新」重新检测", -1)),
-                              _createElementVNode("span", _hoisted_239, [
+                          _createElementVNode("div", _hoisted_245, [
+                            _createElementVNode("div", _hoisted_246, [
+                              _cache[364] || (_cache[364] = _createElementVNode("span", { class: "dep-name" }, "依赖总览", -1)),
+                              _cache[365] || (_cache[365] = _createElementVNode("span", { class: "dep-hint" }, "各项是否可用，点右侧「刷新」重新检测", -1)),
+                              _createElementVNode("span", _hoisted_247, [
                                 _createVNode(_component_v_btn, {
                                   size: "x-small",
                                   variant: "text",
                                   "prepend-icon": "mdi-refresh",
                                   onClick: loadTextlibStatus
                                 }, {
-                                  default: _withCtx(() => [...(_cache[355] || (_cache[355] = [
+                                  default: _withCtx(() => [...(_cache[363] || (_cache[363] = [
                                     _createTextVNode("刷新", -1)
                                   ]))]),
                                   _: 1
                                 })
                               ])
                             ]),
-                            _createElementVNode("div", _hoisted_240, [
-                              _cache[358] || (_cache[358] = _createElementVNode("span", { class: "dep-name" }, "opencc", -1)),
+                            _createElementVNode("div", _hoisted_248, [
+                              _cache[366] || (_cache[366] = _createElementVNode("span", { class: "dep-name" }, "opencc", -1)),
                               _createElementVNode("span", {
                                 class: _normalizeClass(["dep-state", openccStatus.value && openccStatus.value.opencc_available ? 'ok' : 'bad'])
                               }, _toDisplayString(openccStatus.value && openccStatus.value.opencc_available ? '✓' : '✗'), 3),
-                              _createElementVNode("span", _hoisted_241, _toDisplayString(openccStatusText.value), 1)
+                              _createElementVNode("span", _hoisted_249, _toDisplayString(openccStatusText.value), 1)
                             ])
                           ]),
-                          _createElementVNode("div", _hoisted_242, [
-                            _cache[359] || (_cache[359] = _createTextVNode(" 当前容器：架构 ", -1)),
+                          _createElementVNode("div", _hoisted_250, [
+                            _cache[367] || (_cache[367] = _createTextVNode(" 当前容器：架构 ", -1)),
                             _createElementVNode("code", null, _toDisplayString((openccStatus.value && openccStatus.value.arch) || '未知'), 1),
-                            _cache[360] || (_cache[360] = _createTextVNode(" · Python ", -1)),
+                            _cache[368] || (_cache[368] = _createTextVNode(" · Python ", -1)),
                             _createElementVNode("code", null, _toDisplayString((openccStatus.value && openccStatus.value.python_version) || '未知'), 1),
-                            _cache[361] || (_cache[361] = _createTextVNode(" （离线安装的 wheel 文件名须包含 ", -1)),
+                            _cache[369] || (_cache[369] = _createTextVNode(" （离线安装的 wheel 文件名须包含 ", -1)),
                             _createElementVNode("code", null, _toDisplayString((openccStatus.value && openccStatus.value.python_tag) || 'cpXXX'), 1),
-                            _cache[362] || (_cache[362] = _createTextVNode(" 与本机架构） ", -1))
+                            _cache[370] || (_cache[370] = _createTextVNode(" 与本机架构） ", -1))
                           ]),
-                          _createElementVNode("div", _hoisted_243, [
-                            _cache[378] || (_cache[378] = _createElementVNode("div", { class: "tool-block__title" }, "opencc", -1)),
-                            _createElementVNode("div", _hoisted_244, [
-                              _cache[363] || (_cache[363] = _createElementVNode("div", { class: "cell-label" }, "opencc 安装目录", -1)),
+                          _createElementVNode("div", _hoisted_251, [
+                            _createElementVNode("div", _hoisted_252, [
+                              _cache[372] || (_cache[372] = _createTextVNode("opencc ", -1)),
+                              (openccStatus.value && openccStatus.value.opencc_available)
+                                ? (_openBlock(), _createBlock(_component_v_chip, {
+                                    key: 0,
+                                    color: "success",
+                                    size: "small",
+                                    variant: "tonal"
+                                  }, {
+                                    default: _withCtx(() => [...(_cache[371] || (_cache[371] = [
+                                      _createTextVNode("已就绪", -1)
+                                    ]))]),
+                                    _: 1
+                                  }))
+                                : _createCommentVNode("", true)
+                            ]),
+                            _createElementVNode("div", _hoisted_253, [
+                              _cache[373] || (_cache[373] = _createElementVNode("div", { class: "cell-label" }, "opencc 安装目录", -1)),
                               _createVNode(_component_v_text_field, {
                                 modelValue: model.opencc_dir,
                                 "onUpdate:modelValue": _cache[95] || (_cache[95] = $event => ((model.opencc_dir) = $event)),
@@ -4746,9 +4890,9 @@ return (_ctx, _cache) => {
                                 placeholder: "/config/tools/opencc",
                                 onBlur: loadTextlibStatus
                               }, null, 8, ["modelValue"]),
-                              _createElementVNode("div", _hoisted_245, _toDisplayString(openccStatusText.value), 1)
+                              _createElementVNode("div", _hoisted_254, _toDisplayString(openccStatusText.value), 1)
                             ]),
-                            _createElementVNode("div", _hoisted_246, [
+                            _createElementVNode("div", _hoisted_255, [
                               _createVNode(_component_v_btn, {
                                 color: "primary",
                                 variant: "flat",
@@ -4757,7 +4901,7 @@ return (_ctx, _cache) => {
                                 loading: openccInstalling.value,
                                 onClick: installOpencc
                               }, {
-                                default: _withCtx(() => [...(_cache[364] || (_cache[364] = [
+                                default: _withCtx(() => [...(_cache[374] || (_cache[374] = [
                                   _createTextVNode("安装 / 修复", -1)
                                 ]))]),
                                 _: 1
@@ -4768,7 +4912,7 @@ return (_ctx, _cache) => {
                                 size: "small",
                                 onClick: loadTextlibStatus
                               }, {
-                                default: _withCtx(() => [...(_cache[365] || (_cache[365] = [
+                                default: _withCtx(() => [...(_cache[375] || (_cache[375] = [
                                   _createTextVNode("刷新状态", -1)
                                 ]))]),
                                 _: 1
@@ -4780,7 +4924,7 @@ return (_ctx, _cache) => {
                                 disabled: openccInstalling.value || !openccStatus.value || !openccStatus.value.opencc_available,
                                 onClick: uninstallOpencc
                               }, {
-                                default: _withCtx(() => [...(_cache[366] || (_cache[366] = [
+                                default: _withCtx(() => [...(_cache[376] || (_cache[376] = [
                                   _createTextVNode("卸载", -1)
                                 ]))]),
                                 _: 1
@@ -4801,13 +4945,13 @@ return (_ctx, _cache) => {
                                   _: 1
                                 }, 8, ["type"]))
                               : _createCommentVNode("", true),
-                            _createElementVNode("div", _hoisted_247, [
-                              _createElementVNode("div", _hoisted_248, [
+                            _createElementVNode("div", _hoisted_256, [
+                              _createElementVNode("div", _hoisted_257, [
                                 _createElementVNode("div", {
                                   class: "install-guide__acc-head",
                                   onClick: _cache[96] || (_cache[96] = $event => (toggleGuide('G9-on')))
                                 }, [
-                                  _cache[367] || (_cache[367] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
+                                  _cache[377] || (_cache[377] = _createElementVNode("span", { class: "install-guide__title" }, "在线安装", -1)),
                                   _createVNode(_component_v_icon, { size: "18" }, {
                                     default: _withCtx(() => [
                                       _createTextVNode(_toDisplayString(guideOpen['G9-on'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -4815,7 +4959,7 @@ return (_ctx, _cache) => {
                                     _: 1
                                   })
                                 ]),
-                                _withDirectives(_createElementVNode("div", _hoisted_249, [...(_cache[368] || (_cache[368] = [
+                                _withDirectives(_createElementVNode("div", _hoisted_258, [...(_cache[378] || (_cache[378] = [
                                   _createElementVNode("ol", { class: "install-guide__list" }, [
                                     _createElementVNode("li", null, "容器能访问 pypi.org 时点「安装 / 修复」，插件按当前容器架构与 Python 版本自动选择并下载对应 wheel"),
                                     _createElementVNode("li", null, "装完自动清除导入缓存并试导入，状态显示「可用（OpenCC x.y.z）」即完成"),
@@ -4825,12 +4969,12 @@ return (_ctx, _cache) => {
                                   [_vShow, guideOpen['G9-on']]
                                 ])
                               ]),
-                              _createElementVNode("div", _hoisted_250, [
+                              _createElementVNode("div", _hoisted_259, [
                                 _createElementVNode("div", {
                                   class: "install-guide__acc-head",
                                   onClick: _cache[97] || (_cache[97] = $event => (toggleGuide('G9-off')))
                                 }, [
-                                  _cache[369] || (_cache[369] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
+                                  _cache[379] || (_cache[379] = _createElementVNode("span", { class: "install-guide__title" }, "离线安装", -1)),
                                   _createVNode(_component_v_icon, { size: "18" }, {
                                     default: _withCtx(() => [
                                       _createTextVNode(_toDisplayString(guideOpen['G9-off'] ? 'mdi-chevron-up' : 'mdi-chevron-down'), 1)
@@ -4838,19 +4982,19 @@ return (_ctx, _cache) => {
                                     _: 1
                                   })
                                 ]),
-                                _withDirectives(_createElementVNode("div", _hoisted_251, [
-                                  _createElementVNode("ol", _hoisted_252, [
+                                _withDirectives(_createElementVNode("div", _hoisted_260, [
+                                  _createElementVNode("ol", _hoisted_261, [
                                     _createElementVNode("li", null, [
-                                      _cache[370] || (_cache[370] = _createElementVNode("strong", null, "opencc 是 C++ 扩展，必须选与容器「架构 + Python 版本」完全匹配的 wheel", -1)),
-                                      _cache[371] || (_cache[371] = _createTextVNode("，选错装完仍不可用。 当前容器：架构 ", -1)),
+                                      _cache[380] || (_cache[380] = _createElementVNode("strong", null, "opencc 是 C++ 扩展，必须选与容器「架构 + Python 版本」完全匹配的 wheel", -1)),
+                                      _cache[381] || (_cache[381] = _createTextVNode("，选错装完仍不可用。 当前容器：架构 ", -1)),
                                       _createElementVNode("code", null, _toDisplayString((openccStatus.value && openccStatus.value.arch) || '未知'), 1),
-                                      _cache[372] || (_cache[372] = _createTextVNode(" · Python ", -1)),
+                                      _cache[382] || (_cache[382] = _createTextVNode(" · Python ", -1)),
                                       _createElementVNode("code", null, _toDisplayString((openccStatus.value && openccStatus.value.python_version) || '未知'), 1),
-                                      _cache[373] || (_cache[373] = _createTextVNode(" （文件名需含 ", -1)),
+                                      _cache[383] || (_cache[383] = _createTextVNode(" （文件名需含 ", -1)),
                                       _createElementVNode("code", null, _toDisplayString((openccStatus.value && openccStatus.value.python_tag) || 'cpXXX'), 1),
-                                      _cache[374] || (_cache[374] = _createTextVNode(" 与对应架构） ", -1))
+                                      _cache[384] || (_cache[384] = _createTextVNode(" 与对应架构） ", -1))
                                     ]),
-                                    _cache[375] || (_cache[375] = _createElementVNode("li", null, [
+                                    _cache[385] || (_cache[385] = _createElementVNode("li", null, [
                                       _createTextVNode(" 在 "),
                                       _createElementVNode("a", {
                                         href: "https://pypi.org/project/opencc/#files",
@@ -4865,14 +5009,14 @@ return (_ctx, _cache) => {
                                       _createElementVNode("code", null, "aarch64"),
                                       _createTextVNode(" 的 ")
                                     ], -1)),
-                                    _cache[376] || (_cache[376] = _createElementVNode("li", null, [
+                                    _cache[386] || (_cache[386] = _createElementVNode("li", null, [
                                       _createTextVNode(" 或在联网机器上 "),
                                       _createElementVNode("code", null, "uv pip download opencc -d ./wheels"),
                                       _createTextVNode("（架构不同时加 "),
                                       _createElementVNode("code", null, "--python-platform aarch64-manylinux2014"),
                                       _createTextVNode(" 之类的参数） ")
                                     ], -1)),
-                                    _cache[377] || (_cache[377] = _createElementVNode("li", null, "把 .whl 上传到上面的目录，再点一次「安装 / 修复」；刷新状态确认「可用」", -1))
+                                    _cache[387] || (_cache[387] = _createElementVNode("li", null, "把 .whl 上传到上面的目录，再点一次「安装 / 修复」；刷新状态确认「可用」", -1))
                                   ])
                                 ], 512), [
                                   [_vShow, guideOpen['G9-off']]
@@ -4894,14 +5038,14 @@ return (_ctx, _cache) => {
             }, {
               default: _withCtx(() => [
                 _createVNode(_component_v_card_title, { class: "block-title" }, {
-                  default: _withCtx(() => [...(_cache[379] || (_cache[379] = [
+                  default: _withCtx(() => [...(_cache[388] || (_cache[388] = [
                     _createTextVNode("AI 翻译", -1)
                   ]))]),
                   _: 1
                 }),
                 _createVNode(_component_v_card_text, null, {
                   default: _withCtx(() => [
-                    _createElementVNode("div", _hoisted_253, [
+                    _createElementVNode("div", _hoisted_262, [
                       _createVNode(_component_v_switch, {
                         modelValue: model.ai_translate_enabled,
                         "onUpdate:modelValue": _cache[98] || (_cache[98] = $event => ((model.ai_translate_enabled) = $event)),
@@ -4910,13 +5054,13 @@ return (_ctx, _cache) => {
                         inset: "",
                         density: "compact"
                       }, null, 8, ["modelValue"]),
-                      _cache[380] || (_cache[380] = _createElementVNode("div", { class: "switch-hint" }, " 搜索到的字幕都不是中文时，调用 MoviePilot 内置 AI（当前模型）译成简体中文， 另存为带「AI-翻译」标记的外挂字幕；已有的人工中文字幕不会被覆盖。 ", -1))
+                      _cache[389] || (_cache[389] = _createElementVNode("div", { class: "switch-hint" }, " 搜索到的字幕都不是中文时，调用 MoviePilot 内置 AI（当前模型）译成简体中文， 另存为带「AI-翻译」标记的外挂字幕；已有的人工中文字幕不会被覆盖。 ", -1))
                     ]),
                     (model.ai_translate_enabled)
                       ? (_openBlock(), _createElementBlock(_Fragment, { key: 0 }, [
-                          _createElementVNode("div", _hoisted_254, [
-                            _createElementVNode("div", _hoisted_255, [
-                              _cache[381] || (_cache[381] = _createElementVNode("div", { class: "cell-label" }, "只搜到非中文字幕满多少天才翻译（天）", -1)),
+                          _createElementVNode("div", _hoisted_263, [
+                            _createElementVNode("div", _hoisted_264, [
+                              _cache[390] || (_cache[390] = _createElementVNode("div", { class: "cell-label" }, "只搜到非中文字幕满多少天才翻译（天）", -1)),
                               _createVNode(_component_v_text_field, {
                                 modelValue: model.ai_translate_days,
                                 "onUpdate:modelValue": _cache[99] || (_cache[99] = $event => ((model.ai_translate_days) = $event)),
@@ -4927,10 +5071,10 @@ return (_ctx, _cache) => {
                                 variant: "outlined",
                                 "hide-details": ""
                               }, null, 8, ["modelValue"]),
-                              _cache[382] || (_cache[382] = _createElementVNode("div", { class: "cell-hint" }, " 连续这么多天都只能搜到非中文字幕才交给 AI 翻译；0 表示只要有非中文候选就翻译。 点海报上的灰色 AI 标记可对单部影片跳过此限制。 ", -1))
+                              _cache[391] || (_cache[391] = _createElementVNode("div", { class: "cell-hint" }, " 连续这么多天都只能搜到非中文字幕才交给 AI 翻译；0 表示只要有非中文候选就翻译。 点海报上的灰色 AI 标记可对单部影片跳过此限制。 ", -1))
                             ]),
-                            _createElementVNode("div", _hoisted_256, [
-                              _cache[383] || (_cache[383] = _createElementVNode("div", { class: "cell-label" }, "每日翻译上限（部）", -1)),
+                            _createElementVNode("div", _hoisted_265, [
+                              _cache[392] || (_cache[392] = _createElementVNode("div", { class: "cell-label" }, "每日翻译上限（部）", -1)),
                               _createVNode(_component_v_text_field, {
                                 modelValue: model.ai_translate_daily_limit,
                                 "onUpdate:modelValue": _cache[100] || (_cache[100] = $event => ((model.ai_translate_daily_limit) = $event)),
@@ -4941,10 +5085,10 @@ return (_ctx, _cache) => {
                                 variant: "outlined",
                                 "hide-details": ""
                               }, null, 8, ["modelValue"]),
-                              _cache[384] || (_cache[384] = _createElementVNode("div", { class: "cell-hint" }, "每天最多翻译多少部；0 表示不限。用于控制费用", -1))
+                              _cache[393] || (_cache[393] = _createElementVNode("div", { class: "cell-hint" }, "每天最多翻译多少部；0 表示不限。用于控制费用", -1))
                             ]),
-                            _createElementVNode("div", _hoisted_257, [
-                              _cache[385] || (_cache[385] = _createElementVNode("div", { class: "cell-label" }, "每轮翻译上限（部）", -1)),
+                            _createElementVNode("div", _hoisted_266, [
+                              _cache[394] || (_cache[394] = _createElementVNode("div", { class: "cell-label" }, "每轮翻译上限（部）", -1)),
                               _createVNode(_component_v_text_field, {
                                 modelValue: model.ai_translate_per_run_limit,
                                 "onUpdate:modelValue": _cache[101] || (_cache[101] = $event => ((model.ai_translate_per_run_limit) = $event)),
@@ -4955,10 +5099,10 @@ return (_ctx, _cache) => {
                                 variant: "outlined",
                                 "hide-details": ""
                               }, null, 8, ["modelValue"]),
-                              _cache[386] || (_cache[386] = _createElementVNode("div", { class: "cell-hint" }, "一次补齐任务里最多翻译几部，避免长时间占用队列；0 表示不限", -1))
+                              _cache[395] || (_cache[395] = _createElementVNode("div", { class: "cell-hint" }, "一次补齐任务里最多翻译几部，避免长时间占用队列；0 表示不限", -1))
                             ]),
-                            _createElementVNode("div", _hoisted_258, [
-                              _cache[387] || (_cache[387] = _createElementVNode("div", { class: "cell-label" }, "调用间隔（秒）", -1)),
+                            _createElementVNode("div", _hoisted_267, [
+                              _cache[396] || (_cache[396] = _createElementVNode("div", { class: "cell-label" }, "调用间隔（秒）", -1)),
                               _createVNode(_component_v_text_field, {
                                 modelValue: model.ai_translate_min_interval,
                                 "onUpdate:modelValue": _cache[102] || (_cache[102] = $event => ((model.ai_translate_min_interval) = $event)),
@@ -4969,10 +5113,10 @@ return (_ctx, _cache) => {
                                 variant: "outlined",
                                 "hide-details": ""
                               }, null, 8, ["modelValue"]),
-                              _cache[388] || (_cache[388] = _createElementVNode("div", { class: "cell-hint" }, "两次模型请求之间的最小间隔，防止触发限速", -1))
+                              _cache[397] || (_cache[397] = _createElementVNode("div", { class: "cell-hint" }, "两次模型请求之间的最小间隔，防止触发限速", -1))
                             ])
                           ]),
-                          _createElementVNode("div", _hoisted_259, [
+                          _createElementVNode("div", _hoisted_268, [
                             _createVNode(_component_v_switch, {
                               modelValue: model.ai_translate_embedded,
                               "onUpdate:modelValue": _cache[103] || (_cache[103] = $event => ((model.ai_translate_embedded) = $event)),
@@ -4981,10 +5125,10 @@ return (_ctx, _cache) => {
                               inset: "",
                               density: "compact"
                             }, null, 8, ["modelValue"]),
-                            _cache[389] || (_cache[389] = _createElementVNode("div", { class: "switch-hint" }, " 视频内嵌的若是文本字幕（SRT/ASS 等），可直接抽取并翻译；PGS 图形字幕无法取文本，会跳过。 ", -1))
+                            _cache[398] || (_cache[398] = _createElementVNode("div", { class: "switch-hint" }, " 视频内嵌的若是文本字幕（SRT/ASS 等），可直接抽取并翻译；PGS 图形字幕无法取文本，会跳过。 ", -1))
                           ]),
-                          _createElementVNode("div", _hoisted_260, [
-                            _cache[391] || (_cache[391] = _createElementVNode("div", null, [
+                          _createElementVNode("div", _hoisted_269, [
+                            _cache[400] || (_cache[400] = _createElementVNode("div", null, [
                               _createElementVNode("div", { class: "cell-label" }, "翻译时间"),
                               _createElementVNode("div", { class: "cell-hint" }, " 只有落在这些时间段内才会调用 AI（DeepSeek 高峰时段价格是空闲时段的两倍）。 不添加任何规则时不受时间限制；起止时间可跨零点，例如 18:00-09:00。 ")
                             ], -1)),
@@ -4995,31 +5139,31 @@ return (_ctx, _cache) => {
                               "prepend-icon": "mdi-plus",
                               onClick: addAiWindow
                             }, {
-                              default: _withCtx(() => [...(_cache[390] || (_cache[390] = [
+                              default: _withCtx(() => [...(_cache[399] || (_cache[399] = [
                                 _createTextVNode(" 添加时间段 ", -1)
                               ]))]),
                               _: 1
                             })
                           ]),
                           (!(model.ai_translate_windows || []).length)
-                            ? (_openBlock(), _createElementBlock("div", _hoisted_261, " 未设置时间窗：全天允许 AI 翻译 "))
+                            ? (_openBlock(), _createElementBlock("div", _hoisted_270, " 未设置时间窗：全天允许 AI 翻译 "))
                             : _createCommentVNode("", true),
                           (_openBlock(true), _createElementBlock(_Fragment, null, _renderList((model.ai_translate_windows || []), (win, index) => {
                             return (_openBlock(), _createElementBlock("div", {
                               key: index,
                               class: "ai-window-row"
                             }, [
-                              _createElementVNode("div", _hoisted_262, [
+                              _createElementVNode("div", _hoisted_271, [
                                 (_openBlock(), _createElementBlock(_Fragment, null, _renderList(WEEK_LABELS, (label, day) => {
                                   return _createElementVNode("button", {
                                     key: day,
                                     type: "button",
                                     class: _normalizeClass(["ai-day-chip", { on: (win.days || []).includes(day) }]),
                                     onClick: $event => (toggleAiDay(win, day))
-                                  }, _toDisplayString(label), 11, _hoisted_263)
+                                  }, _toDisplayString(label), 11, _hoisted_272)
                                 }), 64))
                               ]),
-                              _createElementVNode("div", _hoisted_264, [
+                              _createElementVNode("div", _hoisted_273, [
                                 _createVNode(_component_v_text_field, {
                                   modelValue: win.start,
                                   "onUpdate:modelValue": $event => ((win.start) = $event),
@@ -5029,7 +5173,7 @@ return (_ctx, _cache) => {
                                   placeholder: "18:00",
                                   class: "ai-time-field"
                                 }, null, 8, ["modelValue", "onUpdate:modelValue"]),
-                                _cache[392] || (_cache[392] = _createElementVNode("span", { class: "ai-time-sep" }, "至", -1)),
+                                _cache[401] || (_cache[401] = _createElementVNode("span", { class: "ai-time-sep" }, "至", -1)),
                                 _createVNode(_component_v_text_field, {
                                   modelValue: win.end,
                                   "onUpdate:modelValue": $event => ((win.end) = $event),
@@ -5040,7 +5184,7 @@ return (_ctx, _cache) => {
                                   class: "ai-time-field"
                                 }, null, 8, ["modelValue", "onUpdate:modelValue"])
                               ]),
-                              _createElementVNode("div", _hoisted_265, _toDisplayString(aiDaysText(win.days)) + " " + _toDisplayString(win.start) + "-" + _toDisplayString(win.end), 1),
+                              _createElementVNode("div", _hoisted_274, _toDisplayString(aiDaysText(win.days)) + " " + _toDisplayString(win.start) + "-" + _toDisplayString(win.end), 1),
                               _createVNode(_component_v_btn, {
                                 icon: "mdi-delete-outline",
                                 size: "x-small",
@@ -5050,20 +5194,20 @@ return (_ctx, _cache) => {
                               }, null, 8, ["onClick"])
                             ]))
                           }), 128)),
-                          _createElementVNode("div", _hoisted_266, [
+                          _createElementVNode("div", _hoisted_275, [
                             _createVNode(_component_v_btn, {
                               variant: "text",
                               "prepend-icon": "mdi-refresh",
                               size: "small",
                               onClick: loadAiStatus
                             }, {
-                              default: _withCtx(() => [...(_cache[393] || (_cache[393] = [
+                              default: _withCtx(() => [...(_cache[402] || (_cache[402] = [
                                 _createTextVNode("刷新状态", -1)
                               ]))]),
                               _: 1
                             })
                           ]),
-                          _createElementVNode("div", _hoisted_267, _toDisplayString(aiStatusText.value), 1)
+                          _createElementVNode("div", _hoisted_276, _toDisplayString(aiStatusText.value), 1)
                         ], 64))
                       : _createCommentVNode("", true)
                   ]),
@@ -5075,21 +5219,21 @@ return (_ctx, _cache) => {
           ], 512), [
             [_vShow, tab.value === 'language']
           ]),
-          _withDirectives(_createElementVNode("div", _hoisted_268, [
+          _withDirectives(_createElementVNode("div", _hoisted_277, [
             _createVNode(_component_v_card, {
               variant: "flat",
               class: "block"
             }, {
               default: _withCtx(() => [
                 _createVNode(_component_v_card_title, { class: "block-title" }, {
-                  default: _withCtx(() => [...(_cache[394] || (_cache[394] = [
+                  default: _withCtx(() => [...(_cache[403] || (_cache[403] = [
                     _createTextVNode("代理", -1)
                   ]))]),
                   _: 1
                 }),
                 _createVNode(_component_v_card_text, null, {
                   default: _withCtx(() => [
-                    _createElementVNode("div", _hoisted_269, [
+                    _createElementVNode("div", _hoisted_278, [
                       _createVNode(_component_v_switch, {
                         modelValue: model.proxy_enabled,
                         "onUpdate:modelValue": _cache[104] || (_cache[104] = $event => ((model.proxy_enabled) = $event)),
@@ -5098,12 +5242,12 @@ return (_ctx, _cache) => {
                         inset: "",
                         density: "compact"
                       }, null, 8, ["modelValue"]),
-                      _cache[395] || (_cache[395] = _createElementVNode("div", { class: "switch-hint" }, " 关闭后所有字幕来源一律直连，各来源的「使用代理」开关也会失效 ", -1))
+                      _cache[404] || (_cache[404] = _createElementVNode("div", { class: "switch-hint" }, " 关闭后所有字幕来源一律直连，各来源的「使用代理」开关也会失效 ", -1))
                     ]),
                     (model.proxy_enabled)
                       ? (_openBlock(), _createElementBlock(_Fragment, { key: 0 }, [
-                          _createElementVNode("div", _hoisted_270, [
-                            _cache[396] || (_cache[396] = _createElementVNode("div", { class: "cell-label" }, "代理模式", -1)),
+                          _createElementVNode("div", _hoisted_279, [
+                            _cache[405] || (_cache[405] = _createElementVNode("div", { class: "cell-label" }, "代理模式", -1)),
                             _createVNode(_component_v_select, {
                               modelValue: model.proxy_mode,
                               "onUpdate:modelValue": _cache[105] || (_cache[105] = $event => ((model.proxy_mode) = $event)),
@@ -5114,10 +5258,10 @@ return (_ctx, _cache) => {
                               variant: "outlined",
                               "hide-details": ""
                             }, null, 8, ["modelValue"]),
-                            _createElementVNode("div", _hoisted_271, _toDisplayString(proxyModeHint.value), 1)
+                            _createElementVNode("div", _hoisted_280, _toDisplayString(proxyModeHint.value), 1)
                           ]),
                           (model.proxy_mode === 'custom')
-                            ? (_openBlock(), _createElementBlock("div", _hoisted_272, [
+                            ? (_openBlock(), _createElementBlock("div", _hoisted_281, [
                                 _createVNode(_component_v_select, {
                                   modelValue: model.proxy_protocol,
                                   "onUpdate:modelValue": _cache[106] || (_cache[106] = $event => ((model.proxy_protocol) = $event)),
@@ -5127,8 +5271,8 @@ return (_ctx, _cache) => {
                                   variant: "outlined",
                                   "hide-details": ""
                                 }, null, 8, ["modelValue"]),
-                                _createElementVNode("div", _hoisted_273, [
-                                  _cache[397] || (_cache[397] = _createElementVNode("div", { class: "cell-label" }, "代理地址", -1)),
+                                _createElementVNode("div", _hoisted_282, [
+                                  _cache[406] || (_cache[406] = _createElementVNode("div", { class: "cell-label" }, "代理地址", -1)),
                                   _createVNode(_component_v_text_field, {
                                     modelValue: model.proxy_address,
                                     "onUpdate:modelValue": _cache[107] || (_cache[107] = $event => ((model.proxy_address) = $event)),
@@ -5138,8 +5282,8 @@ return (_ctx, _cache) => {
                                     placeholder: "如 192.168.1.10 或 proxy.example.com"
                                   }, null, 8, ["modelValue"])
                                 ]),
-                                _createElementVNode("div", _hoisted_274, [
-                                  _cache[398] || (_cache[398] = _createElementVNode("div", { class: "cell-label" }, "代理端口", -1)),
+                                _createElementVNode("div", _hoisted_283, [
+                                  _cache[407] || (_cache[407] = _createElementVNode("div", { class: "cell-label" }, "代理端口", -1)),
                                   _createVNode(_component_v_text_field, {
                                     modelValue: model.proxy_port,
                                     "onUpdate:modelValue": _cache[108] || (_cache[108] = $event => ((model.proxy_port) = $event)),
@@ -5151,7 +5295,7 @@ return (_ctx, _cache) => {
                                     placeholder: "如 7890"
                                   }, null, 8, ["modelValue"])
                                 ]),
-                                _createElementVNode("div", _hoisted_275, [
+                                _createElementVNode("div", _hoisted_284, [
                                   _createVNode(_component_v_switch, {
                                     modelValue: model.proxy_need_auth,
                                     "onUpdate:modelValue": _cache[109] || (_cache[109] = $event => ((model.proxy_need_auth) = $event)),
@@ -5192,7 +5336,7 @@ return (_ctx, _cache) => {
                                 density: "compact",
                                 class: "mt-2"
                               }, {
-                                default: _withCtx(() => [...(_cache[399] || (_cache[399] = [
+                                default: _withCtx(() => [...(_cache[408] || (_cache[408] = [
                                   _createTextVNode(" 自定义代理需要同时填写地址与端口，否则相关请求将直连 ", -1)
                                 ]))]),
                                 _: 1
@@ -5215,6 +5359,6 @@ return (_ctx, _cache) => {
 }
 
 };
-const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-f1a242a3"]]);
+const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-eb4d93ae"]]);
 
 export { SettingsPane as S, _export_sfc as _, getOverview as a, stopTask as b, callPlugin as c, getMedia as d, getMediaDetail as e, fixTimeline as f, getBootstrap as g, getQueue as h, getConfig as i, startFill as j, queueTask as k, setApi as l, queueAction as q, startScan as s };

@@ -1495,7 +1495,9 @@ defineExpose({ save, saving })
             <template v-if="model.pgs_ocr && model.probe_embedded">
               <!-- tesseract：负责「把图片认成中文文字」 -->
               <div class="tool-block">
-                <div class="tool-block__title">tesseract + chi_sim</div>
+                <div class="tool-block__title">tesseract + chi_sim
+                  <v-chip v-if="pgsTesseractReady" color="success" size="small" variant="tonal">已就绪</v-chip>
+                </div>
                 <div class="field-cell">
                   <div class="cell-label">tesseract + chi_sim 安装目录（图形字幕 OCR 专用）</div>
                   <v-text-field v-model="model.pgs_tess_dir" density="compact" variant="outlined" hide-details
@@ -1554,7 +1556,9 @@ defineExpose({ save, saving })
 
               <!-- pyav：负责「把图形字幕轨解成图片」 -->
               <div class="tool-block mt-3">
-                <div class="tool-block__title">pyav</div>
+                <div class="tool-block__title">pyav
+                  <v-chip v-if="pgsStatus.pyav" color="success" size="small" variant="tonal">已就绪</v-chip>
+                </div>
                 <div class="field-cell">
                   <div class="cell-label">pyav 安装目录</div>
                   <v-text-field v-model="model.pyav_dir" density="compact" variant="outlined" hide-details
@@ -1668,7 +1672,9 @@ defineExpose({ save, saving })
               （离线安装的 wheel 文件名须包含 <code>{{ (tesseractStatus && tesseractStatus.python_tag) || 'cpXXX' }}</code> 与本机架构）
             </div>
             <div v-if="model.hardsub_detect" class="field-cell">
-              <div class="cell-label">tesseract 安装目录</div>
+              <div class="cell-label">tesseract 安装目录
+                <v-chip v-if="tesseractStatus && tesseractStatus.available" color="success" size="small" variant="tonal">已就绪</v-chip>
+              </div>
               <v-text-field v-model="model.hardsub_dir" density="compact" variant="outlined" hide-details
                             placeholder="/config/tools/tesseract" @blur="loadTesseractStatus" />
               <div class="cell-hint">{{ tesseractStatusText }}</div>
@@ -1799,7 +1805,9 @@ defineExpose({ save, saving })
             <template v-if="model.fix_time_line">
               <!-- pysubs2：读写并改写 SRT/ASS/SSA/VTT 时间轴 -->
               <div class="tool-block mt-3">
-                <div class="tool-block__title">pysubs2</div>
+                <div class="tool-block__title">pysubs2
+                  <v-chip v-if="timelineItemReady('pysubs2')" color="success" size="small" variant="tonal">已就绪</v-chip>
+                </div>
                 <div class="field-cell">
                   <div class="cell-label">pysubs2 安装目录</div>
                   <v-text-field v-model="model.pysubs2_dir" density="compact" variant="outlined" hide-details
@@ -1847,7 +1855,9 @@ defineExpose({ save, saving })
               </div>
               <!-- webrtcvad-wheels：判断「哪一段有语音」，与字幕事件对齐 -->
               <div class="tool-block mt-3">
-                <div class="tool-block__title">webrtcvad-wheels</div>
+                <div class="tool-block__title">webrtcvad-wheels
+                  <v-chip v-if="timelineItemReady('webrtcvad-wheels')" color="success" size="small" variant="tonal">已就绪</v-chip>
+                </div>
                 <div class="field-cell">
                   <div class="cell-label">webrtcvad-wheels 安装目录</div>
                   <v-text-field v-model="model.webrtcvad_dir" density="compact" variant="outlined" hide-details
@@ -1895,7 +1905,9 @@ defineExpose({ save, saving })
               </div>
               <!-- numpy：FFT 互相关求最佳平移量与帧率缩放 -->
               <div class="tool-block mt-3">
-                <div class="tool-block__title">numpy</div>
+                <div class="tool-block__title">numpy
+                  <v-chip v-if="timelineItemReady('numpy')" color="success" size="small" variant="tonal">已就绪</v-chip>
+                </div>
                 <div class="field-cell">
                   <div class="cell-label">numpy 安装目录</div>
                   <v-text-field v-model="model.numpy_dir" density="compact" variant="outlined" hide-details
@@ -1976,7 +1988,9 @@ defineExpose({ save, saving })
                 （离线安装的 wheel 文件名须包含 <code>{{ (sevenZipStatus && sevenZipStatus.python_tag) || 'cpXXX' }}</code> 与本机架构）
               </div>
                     <div v-if="model.enable_7z" class="field-cell">
-                      <div class="cell-label">py7zr 安装目录</div>
+                      <div class="cell-label">py7zr 安装目录
+                        <v-chip v-if="sevenZipStatus && sevenZipStatus.available" color="success" size="small" variant="tonal">已就绪</v-chip>
+                      </div>
                       <v-text-field v-model="model.py7zr_dir" density="compact" variant="outlined" hide-details
                                     placeholder="/config/tools/py7zr" @blur="loadSevenZipStatus" />
                       <div class="cell-hint">{{ sevenZipStatusText }}</div>
@@ -2630,7 +2644,9 @@ defineExpose({ save, saving })
                   （离线安装的 wheel 文件名须包含 <code>{{ (chardetStatus && chardetStatus.python_tag) || 'cpXXX' }}</code> 与本机架构）
                 </div>
               <div class="tool-block mt-3">
-                <div class="tool-block__title">chardet</div>
+                <div class="tool-block__title">chardet
+                  <v-chip v-if="chardetStatus && chardetStatus.chardet_available" color="success" size="small" variant="tonal">已就绪</v-chip>
+                </div>
                 <div class="field-cell">
                   <div class="cell-label">chardet 安装目录</div>
                   <v-text-field v-model="model.chardet_dir" density="compact" variant="outlined" hide-details
@@ -2743,7 +2759,9 @@ defineExpose({ save, saving })
                   （离线安装的 wheel 文件名须包含 <code>{{ (openccStatus && openccStatus.python_tag) || 'cpXXX' }}</code> 与本机架构）
                 </div>
               <div class="tool-block mt-3">
-                <div class="tool-block__title">opencc</div>
+                <div class="tool-block__title">opencc
+                  <v-chip v-if="openccStatus && openccStatus.opencc_available" color="success" size="small" variant="tonal">已就绪</v-chip>
+                </div>
                 <div class="field-cell">
                   <div class="cell-label">opencc 安装目录</div>
                   <v-text-field v-model="model.opencc_dir" density="compact" variant="outlined" hide-details
