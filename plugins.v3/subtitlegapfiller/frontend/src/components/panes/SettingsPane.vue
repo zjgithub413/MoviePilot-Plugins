@@ -541,10 +541,17 @@ const chardetStatusText = computed(() => {
 const sevenZipStatusText = computed(() => {
   const st = sevenZipStatus.value
   if (!st) return '检测中…'
-  if (!st.enabled) return '未启用（启用后才会检查 py7zr）'
+  // 「装了没有」与「启用没有」分开说：开关关着也能看出 py7zr 在不在
+  if (!st.enabled) {
+    return st.installed
+      ? `未启用（py7zr ${st.installed_version || st.version || ''} 已安装 · ${st.directory}）`
+      : '未启用（启用后才会检查 py7zr）'
+  }
   if (!st.directory_exists) return `目录不存在：${st.directory}`
   if (st.available) return `可用 · py7zr ${st.version || ''}（${st.directory}）`
-  return `目录存在但未找到 py7zr：${st.directory}`
+  return st.installed
+    ? `py7zr ${st.installed_version || ''} 已安装但未加载成功：${st.directory}`
+    : `目录存在但未找到 py7zr：${st.directory}`
 })
 
 // 硬字幕检测依赖（tesseract + chi_sim 语言包）
@@ -1216,7 +1223,8 @@ async function installPy7zr() {
   installMessage.value = ''
   try {
     const data = await callPlugin('sevenzip_install', 'POST', {})
-    installOk.value = Boolean(data && data.available)
+    // 成功看 success（安装结果本身），available 表示当前是否在用 —— 开关没开时它是 false
+    installOk.value = Boolean(data && (data.success || data.available))
     const parts = []
     if (data && data.mode === 'offline') parts.push('[离线安装]')
     else if (data && data.mode === 'online') parts.push('[联网安装]')
@@ -1989,7 +1997,7 @@ defineExpose({ save, saving })
               </div>
                     <div v-if="model.enable_7z" class="field-cell">
                       <div class="cell-label">py7zr 安装目录
-                        <v-chip v-if="sevenZipStatus && sevenZipStatus.available" color="success" size="small" variant="tonal">已就绪</v-chip>
+                        <v-chip v-if="sevenZipStatus && sevenZipStatus.installed" color="success" size="small" variant="tonal">已就绪</v-chip>
                       </div>
                       <v-text-field v-model="model.py7zr_dir" density="compact" variant="outlined" hide-details
                                     placeholder="/config/tools/py7zr" @blur="loadSevenZipStatus" />

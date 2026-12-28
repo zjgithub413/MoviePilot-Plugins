@@ -90,6 +90,11 @@ def diagnostic(config: Dict[str, Any]) -> Dict[str, Any]:
     enabled = bool(config.get("enable_7z"))
     directory = resolve_py7zr_dir(str(config.get("py7zr_dir") or ""))
     module = load_py7zr(config) if enabled else None
+    # 「装上了没有」与「是否启用」分开：开关关着时也要能看出 py7zr 在不在，
+    # 否则装完还显示「未找到 py7zr」、安装成功的提示也变红
+    probe = load_py7zr({**config, "enable_7z": True}) if not enabled else module
+    installed = probe is not None
+    installed_version = str(getattr(probe, "__version__", "")) if probe else ""
     wheels = []
     if directory.is_dir():
         try:
@@ -102,6 +107,8 @@ def diagnostic(config: Dict[str, Any]) -> Dict[str, Any]:
         "directory": str(directory),
         "directory_exists": directory.is_dir(),
         "available": module is not None,
+        "installed": installed,
+        "installed_version": installed_version,
         "version": str(getattr(module, "__version__", "")) if module else "",
         "recommended_version": RECOMMENDED_VERSION,
         "download_page": DOWNLOAD_PAGE,

@@ -177,7 +177,7 @@ class SubtitleGapFiller(_PluginBase):
     plugin_name = "字幕补齐"
     plugin_desc = "按目录扫描媒体库，判定缺中文字幕的视频，从MP站点与第三方字幕源补齐（学习海拉鲁字幕大师及ChineseSubFinder，一行代码不会写，用AI搓的屎山代码，纯自用，不能保证所有的环境都能正常使用）"
     plugin_icon = "moviepilot.png"
-    plugin_version = "2.59.124"
+    plugin_version = "2.59.125"
     plugin_label = "字幕,媒体库"
     plugin_author = "Pianoboy"
     plugin_config_prefix = "subtitlegapfiller_"
@@ -1839,7 +1839,10 @@ class SubtitleGapFiller(_PluginBase):
         for name in list(_sys.modules):
             if name == "py7zr" or name.startswith("py7zr."):
                 _sys.modules.pop(name, None)
-        module = load_py7zr(config) if config.get("enable_7z") else None
+        # 「装上了没有」不受 enable_7z 开关影响：load_py7zr 在开关为关时直接返回 None，
+        # 会把安装成功误报成 available=False（前端据此显示红色失败提示）
+        probe_config = {**config, "enable_7z": True}
+        module = load_py7zr(probe_config)
         result["available"] = module is not None
         result["version"] = str(getattr(module, "__version__", "")) if module else ""
         result["status"] = diagnostic(config)

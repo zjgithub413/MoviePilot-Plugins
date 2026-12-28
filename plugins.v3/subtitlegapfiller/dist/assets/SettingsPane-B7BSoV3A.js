@@ -1029,10 +1029,17 @@ const chardetStatusText = computed(() => {
 const sevenZipStatusText = computed(() => {
   const st = sevenZipStatus.value;
   if (!st) return '检测中…'
-  if (!st.enabled) return '未启用（启用后才会检查 py7zr）'
+  // 「装了没有」与「启用没有」分开说：开关关着也能看出 py7zr 在不在
+  if (!st.enabled) {
+    return st.installed
+      ? `未启用（py7zr ${st.installed_version || st.version || ''} 已安装 · ${st.directory}）`
+      : '未启用（启用后才会检查 py7zr）'
+  }
   if (!st.directory_exists) return `目录不存在：${st.directory}`
   if (st.available) return `可用 · py7zr ${st.version || ''}（${st.directory}）`
-  return `目录存在但未找到 py7zr：${st.directory}`
+  return st.installed
+    ? `py7zr ${st.installed_version || ''} 已安装但未加载成功：${st.directory}`
+    : `目录存在但未找到 py7zr：${st.directory}`
 });
 
 // 硬字幕检测依赖（tesseract + chi_sim 语言包）
@@ -1679,7 +1686,8 @@ async function installPy7zr() {
   installMessage.value = '';
   try {
     const data = await callPlugin('sevenzip_install', 'POST', {});
-    installOk.value = Boolean(data && data.available);
+    // 成功看 success（安装结果本身），available 表示当前是否在用 —— 开关没开时它是 false
+    installOk.value = Boolean(data && (data.success || data.available));
     const parts = [];
     if (data && data.mode === 'offline') parts.push('[离线安装]');
     else if (data && data.mode === 'online') parts.push('[联网安装]');
@@ -3321,7 +3329,7 @@ return (_ctx, _cache) => {
                       ? (_openBlock(), _createElementBlock("div", _hoisted_116, [
                           _createElementVNode("div", _hoisted_117, [
                             _cache[257] || (_cache[257] = _createTextVNode("py7zr 安装目录 ", -1)),
-                            (sevenZipStatus.value && sevenZipStatus.value.available)
+                            (sevenZipStatus.value && sevenZipStatus.value.installed)
                               ? (_openBlock(), _createBlock(_component_v_chip, {
                                   key: 0,
                                   color: "success",
@@ -5361,6 +5369,6 @@ return (_ctx, _cache) => {
 }
 
 };
-const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-81fba7f2"]]);
+const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-9d25247c"]]);
 
 export { SettingsPane as S, _export_sfc as _, getOverview as a, stopTask as b, callPlugin as c, getMedia as d, getMediaDetail as e, fixTimeline as f, getBootstrap as g, getQueue as h, getConfig as i, startFill as j, queueTask as k, setApi as l, queueAction as q, startScan as s };
