@@ -126,7 +126,7 @@ class MovieDuplicateLimiter(_PluginBase):
     # 插件图标
     plugin_icon = "moviepilot.png"
     # 插件版本
-    plugin_version = "1.11.7"
+    plugin_version = "1.11.8"
     # 插件作者
     plugin_author = "Pianoboy"
     # 作者主页
@@ -152,7 +152,7 @@ class MovieDuplicateLimiter(_PluginBase):
     # return，__current_config() 取 get_form 就会 AttributeError。类级给默认值兜底。
     _read_remux_records: bool = True
     _clean_orphan_nfo: bool = False
-    _enable_mkvtoolnix: bool = True
+    _enable_mkvtoolnix: bool = False
     _mkvtoolnix_dir: str = DEFAULT_MKVTOOLNIX_DIR
     _cron: Optional[str] = None
     _mappings: List[Dict[str, Any]] = []
@@ -207,7 +207,7 @@ class MovieDuplicateLimiter(_PluginBase):
         # 本地找不到海报时是否从 TMDB 取海报
         self._use_tmdb_poster = bool(config.get("use_tmdb_poster", True))
         # 是否启用 MKVToolNix（mkvmerge）：关闭后只用 ffprobe 探测
-        self._enable_mkvtoolnix = bool(config.get("enable_mkvtoolnix", True))
+        self._enable_mkvtoolnix = bool(config.get("enable_mkvtoolnix", False))
         # MKVToolNix 安装目录：默认 /config/tools/mkvtoolnix，可改到自定义位置
         self._mkvtoolnix_dir = normalize_mkvtoolnix_dir(config.get("mkvtoolnix_dir"))
         set_mkvtoolnix_enabled(self._enable_mkvtoolnix)

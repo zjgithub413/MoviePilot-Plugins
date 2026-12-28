@@ -1,5 +1,5 @@
 import { importShared } from './__federation_fn_import-JrT3xvdd.js';
-import AppPage from './__federation_expose_AppPage-B8HUvz_N.js';
+import AppPage from './__federation_expose_AppPage-Ck0DXRPb.js';
 
 const {openBlock:_openBlock,createBlock:_createBlock} = await importShared('vue');
 

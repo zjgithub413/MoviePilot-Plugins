@@ -78,7 +78,7 @@ const form = ref({
   read_remux_records: true,
   clean_orphan_nfo: false,
   use_tmdb_poster: true,
-  enable_mkvtoolnix: true,
+  enable_mkvtoolnix: false,
   mkvtoolnix_dir: '/config/tools/mkvtoolnix',
   clean_mode: 'auto',
   delete_loser_torrent: false,
