@@ -131,7 +131,7 @@ DEFAULT_CONFIG: Dict[str, Any] = {
     "max_depth": 4,
     "skip_chinese_movie": False,
     "skip_chinese_series": False,
-    "probe_embedded": True,
+    "probe_embedded": False,
     # 语言未标注的图形字幕轨（PGS/VobSub）做 OCR 判定：属于「内封探测」的延伸，
     # 与硬字幕（烧录字幕）检测互相独立，各自开关互不影响
     "pgs_ocr": False,
@@ -456,7 +456,7 @@ def normalize_config(config: Any) -> Dict[str, Any]:
         "max_depth": _int(data.get("max_depth"), 4, 1, 12),
         "skip_chinese_movie": bool(data.get("skip_chinese_movie")),
         "skip_chinese_series": bool(data.get("skip_chinese_series")),
-        "probe_embedded": bool(data.get("probe_embedded", True)),
+        "probe_embedded": bool(data.get("probe_embedded", False)),
         "pgs_ocr": bool(data.get("pgs_ocr", False)),
         "pyav_dir": _text(data.get("pyav_dir")) or "/config/tools/subtitlepgs",
         "chinese_media_satisfied": bool(data.get("chinese_media_satisfied", True)),

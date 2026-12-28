@@ -177,7 +177,7 @@ class SubtitleGapFiller(_PluginBase):
     plugin_name = "字幕补齐"
     plugin_desc = "按目录扫描媒体库，判定缺中文字幕的视频，从MP站点与第三方字幕源补齐（学习海拉鲁字幕大师及ChineseSubFinder，一行代码不会写，用AI搓的屎山代码，纯自用，不能保证所有的环境都能正常使用）"
     plugin_icon = "moviepilot.png"
-    plugin_version = "2.59.122"
+    plugin_version = "2.59.123"
     plugin_label = "字幕,媒体库"
     plugin_author = "Pianoboy"
     plugin_config_prefix = "subtitlegapfiller_"
@@ -606,7 +606,7 @@ class SubtitleGapFiller(_PluginBase):
             detector=ChineseDetector(),
             # 单文件不需要遍历目录，深度给 1 即可
             limits=ScanLimits(max_depth=1),
-            probe_embedded=bool(config.get("probe_embedded", True)),
+            probe_embedded=bool(config.get("probe_embedded", False)),
             chinese_media_satisfied=bool(config.get("chinese_media_satisfied", True)),
             hardsub_enabled=hardsub_enabled,
             hardsub_samples=int(config.get("hardsub_samples", 60) or 60),
@@ -2749,7 +2749,7 @@ class SubtitleGapFiller(_PluginBase):
             "python_version": self._env_info()["python_version"],
             "python_tag": self._env_info()["python_tag"],
             "enabled": bool(config.get("pgs_ocr", False)),
-            "probe_embedded": bool(config.get("probe_embedded", True)),
+            "probe_embedded": bool(config.get("probe_embedded", False)),
         }
 
     @staticmethod

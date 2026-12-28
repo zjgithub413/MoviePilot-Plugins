@@ -242,7 +242,7 @@ class Orchestrator:
                     extra_video_exts=self._config.get("custom_video_exts") or [],
                     exclude_paths=self._config.get("exclude_paths") or [],
                 ),
-                probe_embedded=bool(self._config.get("probe_embedded", True)),
+                probe_embedded=bool(self._config.get("probe_embedded", False)),
                 threads=int(self._config.get("threads") or 1),
                 # 固定全盘扫描：不传上次记录，所有文件都重新探测，避免沿用陈旧结论
                 lookup=None,

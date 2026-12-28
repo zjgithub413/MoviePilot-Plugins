@@ -691,7 +691,7 @@ class LibraryScanner:
             logger.warning(f"字幕补齐：硬字幕检测失败 {video.name} {err}")
             return False
 
-    def __init__(self, *, detector: Any, limits: Optional[ScanLimits] = None, probe_embedded: bool = True,
+    def __init__(self, *, detector: Any, limits: Optional[ScanLimits] = None, probe_embedded: bool = False,
                  enrich: bool = False, threads: int = 1,
                  lookup: Optional[Callable[[str], Optional[Dict[str, Any]]]] = None,
                  chinese_media_satisfied: bool = True,
