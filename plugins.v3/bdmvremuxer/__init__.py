@@ -278,7 +278,7 @@ class BDmvRemuxer(_PluginBase):
     # 插件图标
     plugin_icon = "ffmpeg.png"
     # 插件版本
-    plugin_version = "2.8.27"
+    plugin_version = "2.8.28"
     # 插件作者
     plugin_author = "Pianoboy"
     # 作者主页
@@ -616,6 +616,8 @@ class BDmvRemuxer(_PluginBase):
              "summary": "MKVToolNix 安装与可用状态"},
             {"path": "/mkvtoolnix_install", "endpoint": self.api_mkvtoolnix_install, "methods": ["POST"], "auth": "bear", "dependencies": [self._auth_dependency()], "allow_anonymous": True,
              "summary": "安装 MKVToolNix（联网或离线包）"},
+            {"path": "/mkvtoolnix_uninstall", "endpoint": self.api_mkvtoolnix_uninstall, "methods": ["POST"], "auth": "bear", "dependencies": [self._auth_dependency()], "allow_anonymous": True,
+             "summary": "卸载 MKVToolNix（删除安装目录里的可执行文件与库）"},
             {"path": "/lock_check", "endpoint": self.api_lock_check, "methods": ["POST"], "auth": "bear", "dependencies": [self._auth_dependency()], "allow_anonymous": True,
              "summary": "试算某部影片的订阅优先级（只读，不写库）"},
             {"path": "/lock_apply", "endpoint": self.api_lock_apply, "methods": ["POST"], "auth": "bear", "dependencies": [self._auth_dependency()], "allow_anonymous": True,
@@ -1803,6 +1805,27 @@ class BDmvRemuxer(_PluginBase):
             logger.info(f"原盘封装：MKVToolNix {result.get('message', '')}")
         else:
             logger.warning(f"原盘封装：MKVToolNix 安装未完成：{result.get('message', '')}")
+        return result
+
+    def api_mkvtoolnix_uninstall(self, payload: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+        """
+        卸载 MKVToolNix：删除安装目录里装好的可执行文件与 lib/。
+
+        用户放进安装目录的离线安装包（.appimage / .tar.*）保留 —— 那是重装用的材料。
+
+        :param payload: 可选请求体，可含 directory 指定安装目录
+        :return: 卸载结果与最新状态
+        """
+        from . import mkvtoolnix as mkvtoolnix_module
+
+        data = payload if isinstance(payload, dict) else {}
+        try:
+            mkvtoolnix_module.set_install_dir(self._mkvtoolnix_dir)
+            result = mkvtoolnix_module.uninstall()
+        except Exception as err:  # noqa: BLE001
+            return {"success": False, "message": f"卸载失败：{err}"}
+        if result.get("removed"):
+            logger.info(f"原盘封装：MKVToolNix 已卸载：{'、'.join(result['removed'])}")
         return result
 
     def api_lock_batch(self, payload: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:

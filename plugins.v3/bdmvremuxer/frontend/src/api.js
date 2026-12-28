@@ -187,6 +187,15 @@ export function installMkvToolnix(mode) {
 }
 
 /**
+ * 卸载 MKVToolNix（删除安装目录里的可执行文件与库）。
+ *
+ * @returns {Promise<object>} 卸载结果
+ */
+export function uninstallMkvToolnix() {
+  return callPlugin('mkvtoolnix_uninstall', 'POST', {})
+}
+
+/**
  * 检测容器挂载 ISO 所需的能力。
  *
  * @returns {Promise<object>} 能力检测结果
