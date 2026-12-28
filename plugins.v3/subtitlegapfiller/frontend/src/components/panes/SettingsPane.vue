@@ -11,6 +11,8 @@ import { callPlugin, getConfig, getOptions, getPgsStatus, getSevenZipStatus, get
 const props = defineProps({
   api: { type: Object, default: () => ({}) },
   pluginId: { type: String, default: 'SubtitleGapFiller' },
+  // 弹窗场景（「我的插件-设置」）由外层顶部栏提供保存/关闭按钮，这里隐藏自带的动作按钮
+  hideActions: { type: Boolean, default: false },
 })
 
 const loading = ref(true)
@@ -1370,6 +1372,9 @@ onMounted(async () => {
   // 页面刷新或重新进入时，若后端还有任务在跑，恢复开关与进度显示
   await restoreBatches()
 })
+
+// 「我的插件-设置」弹窗的顶部栏通过 ref 调用保存，与页头保存按钮走同一段逻辑
+defineExpose({ save, saving })
 </script>
 
 <template>
@@ -1379,7 +1384,7 @@ onMounted(async () => {
         <h2>设置</h2>
         <p>扫描、媒体服务器、任务队列、字幕来源、语言与命名、代理</p>
       </div>
-      <div class="pane-actions">
+      <div v-if="!hideActions" class="pane-actions">
         <v-btn color="primary" :loading="saving" prepend-icon="mdi-content-save" @click="save">保存</v-btn>
       </div>
     </div>

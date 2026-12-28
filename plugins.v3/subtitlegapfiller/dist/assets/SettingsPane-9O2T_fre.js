@@ -112,12 +112,15 @@ const getSevenZipStatus = () => callPlugin('sevenzip_status');
 const queueAction = (payload) => callPlugin('queue_action', 'POST', payload || {});
 const queueTask = (path) => callPlugin('queue_task?path=' + encodeURIComponent(path));
 
-const {createElementVNode:_createElementVNode,createTextVNode:_createTextVNode,resolveComponent:_resolveComponent,withCtx:_withCtx,createVNode:_createVNode,toDisplayString:_toDisplayString,openBlock:_openBlock,createBlock:_createBlock,createCommentVNode:_createCommentVNode,createElementBlock:_createElementBlock,normalizeClass:_normalizeClass,vShow:_vShow,withDirectives:_withDirectives,Fragment:_Fragment,renderList:_renderList} = await importShared('vue');
+const {createElementVNode:_createElementVNode,createTextVNode:_createTextVNode,resolveComponent:_resolveComponent,withCtx:_withCtx,createVNode:_createVNode,openBlock:_openBlock,createElementBlock:_createElementBlock,createCommentVNode:_createCommentVNode,toDisplayString:_toDisplayString,createBlock:_createBlock,normalizeClass:_normalizeClass,vShow:_vShow,withDirectives:_withDirectives,Fragment:_Fragment,renderList:_renderList} = await importShared('vue');
 
 
 const _hoisted_1 = { class: "pane" };
 const _hoisted_2 = { class: "pane-head" };
-const _hoisted_3 = { class: "pane-actions" };
+const _hoisted_3 = {
+  key: 0,
+  class: "pane-actions"
+};
 const _hoisted_4 = {
   key: 2,
   class: "loading"
@@ -492,8 +495,10 @@ const _sfc_main = {
   props: {
   api: { type: Object, default: () => ({}) },
   pluginId: { type: String, default: 'SubtitleGapFiller' },
+  // 弹窗场景（「我的插件-设置」）由外层顶部栏提供保存/关闭按钮，这里隐藏自带的动作按钮
+  hideActions: { type: Boolean, default: false },
 },
-  setup(__props) {
+  setup(__props, { expose: __expose }) {
 
 const loading = ref(true);
 // 安装说明的展开状态：同组内「在线安装」「离线安装」互斥，一次只展开一个
@@ -1806,6 +1811,9 @@ onMounted(async () => {
   await restoreBatches();
 });
 
+// 「我的插件-设置」弹窗的顶部栏通过 ref 调用保存，与页头保存按钮走同一段逻辑
+__expose({ save, saving });
+
 return (_ctx, _cache) => {
   const _component_v_btn = _resolveComponent("v-btn");
   const _component_v_alert = _resolveComponent("v-alert");
@@ -1828,19 +1836,21 @@ return (_ctx, _cache) => {
         _createElementVNode("h2", null, "设置"),
         _createElementVNode("p", null, "扫描、媒体服务器、任务队列、字幕来源、语言与命名、代理")
       ], -1)),
-      _createElementVNode("div", _hoisted_3, [
-        _createVNode(_component_v_btn, {
-          color: "primary",
-          loading: saving.value,
-          "prepend-icon": "mdi-content-save",
-          onClick: save
-        }, {
-          default: _withCtx(() => [...(_cache[112] || (_cache[112] = [
-            _createTextVNode("保存", -1)
-          ]))]),
-          _: 1
-        }, 8, ["loading"])
-      ])
+      (!__props.hideActions)
+        ? (_openBlock(), _createElementBlock("div", _hoisted_3, [
+            _createVNode(_component_v_btn, {
+              color: "primary",
+              loading: saving.value,
+              "prepend-icon": "mdi-content-save",
+              onClick: save
+            }, {
+              default: _withCtx(() => [...(_cache[112] || (_cache[112] = [
+                _createTextVNode("保存", -1)
+              ]))]),
+              _: 1
+            }, 8, ["loading"])
+          ]))
+        : _createCommentVNode("", true)
     ]),
     (error.value)
       ? (_openBlock(), _createBlock(_component_v_alert, {
@@ -5205,6 +5215,6 @@ return (_ctx, _cache) => {
 }
 
 };
-const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-44774f60"]]);
+const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-f1a242a3"]]);
 
 export { SettingsPane as S, _export_sfc as _, getOverview as a, stopTask as b, callPlugin as c, getMedia as d, getMediaDetail as e, fixTimeline as f, getBootstrap as g, getQueue as h, getConfig as i, startFill as j, queueTask as k, setApi as l, queueAction as q, startScan as s };
