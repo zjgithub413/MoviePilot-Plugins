@@ -431,10 +431,10 @@ defineExpose({ save: saveAll, saving })
             <VChip
               v-if="form.enable_mkvtoolnix"
               size="small"
-              :color="mkvtoolnix.available ? 'success' : 'warning'"
+              :color="mkvtoolnix.installed ? 'success' : 'warning'"
               variant="tonal"
             >
-              {{ mkvtoolnix.available ? '已就绪' : '未安装' }}
+              {{ mkvtoolnix.installed ? '已就绪' : '未安装' }}
             </VChip>
             <VChip v-else size="small" variant="tonal">使用 ffmpeg</VChip>
           </VCardTitle>

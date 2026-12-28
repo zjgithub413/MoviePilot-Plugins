@@ -1014,11 +1014,11 @@ return (_ctx, _cache) => {
                           ? (_openBlock(), _createBlock(_component_VChip, {
                               key: 0,
                               size: "small",
-                              color: mkvtoolnix.value.available ? 'success' : 'warning',
+                              color: mkvtoolnix.value.installed ? 'success' : 'warning',
                               variant: "tonal"
                             }, {
                               default: _withCtx(() => [
-                                _createTextVNode(_toDisplayString(mkvtoolnix.value.available ? '已就绪' : '未安装'), 1)
+                                _createTextVNode(_toDisplayString(mkvtoolnix.value.installed ? '已就绪' : '未安装'), 1)
                               ]),
                               _: 1
                             }, 8, ["color"]))
@@ -1654,6 +1654,6 @@ return (_ctx, _cache) => {
 }
 
 };
-const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-e89aed44"]]);
+const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-04b09511"]]);
 
 export { SettingsPane as S, _export_sfc as _, resetFailed as a, recheckOutput as b, restoreDone as c, lockCheck as d, lockApply as e, loadPageData as f, stopAllTasks as g, stopCurrentTask as h, scan as i, loadPreview as l, processItems as p, recheckVideo as r, setApi as s };
