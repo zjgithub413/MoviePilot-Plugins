@@ -186,6 +186,30 @@ def install_av(directory: Optional[Path] = None) -> Dict[str, Any]:
     }
 
 
+def av_available(directory: Optional[Path] = None) -> bool:
+    """
+    只检查 pyav 是否能导入，缺失也不安装。
+
+    状态查询接口（api_pgs_status）必须用这个：_load_av 缺失时会就地下载安装
+    （111MB），状态检查不该有副作用——否则点一下 tesseract 的「安装 / 修复」，
+    前端刷新状态就会顺手把 pyav 也装上。
+
+    :param directory: pyav 安装目录（缺省用默认目录）
+    :return: 能否导入
+    """
+    import sys
+
+    target = Path(directory) if directory else Path(DEFAULT_AV_DIR)
+    for extra in (str(target), "/config/tools/av"):
+        if Path(extra).is_dir() and extra not in sys.path:
+            sys.path.insert(0, extra)
+    try:
+        import av  # noqa: F401
+        return True
+    except Exception:
+        return False
+
+
 def _load_av() -> Any:
     """
     加载 pyav（ffmpeg 绑定），缺失时就地安装到持久化目录。

@@ -2577,6 +2577,7 @@ return (_ctx, _cache) => {
                             color: "primary",
                             variant: "flat",
                             "prepend-icon": "mdi-download-box",
+                            size: "small",
                             loading: tesseractInstalling.value,
                             onClick: installTesseract
                           }, {
@@ -3352,6 +3353,7 @@ return (_ctx, _cache) => {
                             color: "primary",
                             variant: "flat",
                             "prepend-icon": "mdi-download-box",
+                            size: "small",
                             loading: installing.value,
                             onClick: installPy7zr
                           }, {
@@ -5359,6 +5361,6 @@ return (_ctx, _cache) => {
 }
 
 };
-const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-eb4d93ae"]]);
+const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-81fba7f2"]]);
 
 export { SettingsPane as S, _export_sfc as _, getOverview as a, stopTask as b, callPlugin as c, getMedia as d, getMediaDetail as e, fixTimeline as f, getBootstrap as g, getQueue as h, getConfig as i, startFill as j, queueTask as k, setApi as l, queueAction as q, startScan as s };

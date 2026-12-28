@@ -177,7 +177,7 @@ class SubtitleGapFiller(_PluginBase):
     plugin_name = "字幕补齐"
     plugin_desc = "按目录扫描媒体库，判定缺中文字幕的视频，从MP站点与第三方字幕源补齐（学习海拉鲁字幕大师及ChineseSubFinder，一行代码不会写，用AI搓的屎山代码，纯自用，不能保证所有的环境都能正常使用）"
     plugin_icon = "moviepilot.png"
-    plugin_version = "2.59.123"
+    plugin_version = "2.59.124"
     plugin_label = "字幕,媒体库"
     plugin_author = "Pianoboy"
     plugin_config_prefix = "subtitlegapfiller_"
@@ -2715,13 +2715,14 @@ class SubtitleGapFiller(_PluginBase):
 
         from .hard_subtitle import tesseract_available
 
+        # 只检查、不安装：_load_av 缺失时会就地下载安装 pyav（111MB），
+        # 状态查询若有副作用，点一下 tesseract 的「安装 / 修复」就会顺手把 pyav 也装上
         pyav_ok = "av" in sys.modules or importlib.util.find_spec("av") is not None
         if not pyav_ok:
-            # 持久化目录是运行时注入 sys.path 的，find_spec 之前先注入一次
             try:
-                from .pgs_probe import _load_av
+                from .pgs_probe import av_available
 
-                pyav_ok = _load_av() is not None
+                pyav_ok = av_available()
             except Exception:
                 pyav_ok = False
         config = self._config or {}

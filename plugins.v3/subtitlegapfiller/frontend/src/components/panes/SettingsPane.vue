@@ -1681,7 +1681,7 @@ defineExpose({ save, saving })
             </div>
 
             <div v-if="model.hardsub_detect" class="install-actions">
-              <v-btn color="primary" variant="flat" prepend-icon="mdi-download-box" :loading="tesseractInstalling"
+              <v-btn color="primary" variant="flat" prepend-icon="mdi-download-box" size="small" :loading="tesseractInstalling"
                      @click="installTesseract">安装 / 修复</v-btn>
               <v-btn variant="text" prepend-icon="mdi-refresh" @click="loadTesseractStatus">刷新状态</v-btn>
               <v-btn variant="text" color="error" size="x-small" :disabled="tesseractInstalling || !tesseractStatus || !tesseractStatus.available"
@@ -1997,7 +1997,7 @@ defineExpose({ save, saving })
                     </div>
 
                     <div v-if="model.enable_7z" class="install-actions">
-                      <v-btn color="primary" variant="flat" prepend-icon="mdi-download-box" :loading="installing"
+                      <v-btn color="primary" variant="flat" prepend-icon="mdi-download-box" size="small" :loading="installing"
                              @click="installPy7zr">安装 / 修复</v-btn>
                       <v-btn variant="text" prepend-icon="mdi-refresh" @click="loadSevenZipStatus">刷新状态</v-btn>
                       <v-btn variant="text" color="error" size="x-small" :disabled="installing || !sevenZipStatus || !sevenZipStatus.available"

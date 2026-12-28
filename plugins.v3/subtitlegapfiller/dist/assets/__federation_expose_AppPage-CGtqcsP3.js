@@ -1,5 +1,5 @@
 import { importShared } from './__federation_fn_import-JrT3xvdd.js';
-import { _ as _export_sfc, g as getBootstrap, a as getOverview, s as startScan, b as stopTask, c as callPlugin, d as getMedia, e as getMediaDetail, f as fixTimeline, h as getQueue, i as getConfig, j as startFill, q as queueAction, k as queueTask, l as setApi, S as SettingsPane } from './SettingsPane-lwHmhsWH.js';
+import { _ as _export_sfc, g as getBootstrap, a as getOverview, s as startScan, b as stopTask, c as callPlugin, d as getMedia, e as getMediaDetail, f as fixTimeline, h as getQueue, i as getConfig, j as startFill, q as queueAction, k as queueTask, l as setApi, S as SettingsPane } from './SettingsPane-BpYGy7ZX.js';
 
 /**
  * 错误边界：插件内部渲染出错时只在自己区域内提示，绝不冒泡到宿主前端。

@@ -1,6 +1,6 @@
 import { importShared } from './__federation_fn_import-JrT3xvdd.js';
-import AppPage from './__federation_expose_AppPage-RqhsHucR.js';
-import { _ as _export_sfc } from './SettingsPane-lwHmhsWH.js';
+import AppPage from './__federation_expose_AppPage-CGtqcsP3.js';
+import { _ as _export_sfc } from './SettingsPane-BpYGy7ZX.js';
 
 const {createVNode:_createVNode,openBlock:_openBlock,createElementBlock:_createElementBlock} = await importShared('vue');
 
