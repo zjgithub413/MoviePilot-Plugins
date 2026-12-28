@@ -1,0 +1,27 @@
+
+.pane[data-v-fcc5b0c8] { display: flex; flex-direction: column; gap: 12px; min-inline-size: 0;
+}
+.pane-head[data-v-fcc5b0c8] { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+}
+.pane-head h2[data-v-fcc5b0c8] { margin: 0; font-size: 1.15rem; font-weight: 600;
+}
+.pane-head p[data-v-fcc5b0c8] { margin: 3px 0 0; font-size: 0.78rem; opacity: 0.7;
+}
+.pane-actions[data-v-fcc5b0c8] { display: flex; gap: 8px; flex-wrap: wrap;
+}
+.loading[data-v-fcc5b0c8] { padding: 24px; text-align: center; opacity: 0.7;
+}
+.cron-wrap[data-v-fcc5b0c8] { min-width: 220px;
+}
+.cron-panel[data-v-fcc5b0c8] { overflow-x: auto;
+}
+.mkv-switch[data-v-fcc5b0c8] .v-label { white-space: normal; word-break: break-word;
+}
+.cap-snippet[data-v-fcc5b0c8] { background: rgba(255, 255, 255, 0.08); border-radius: 6px; padding: 8px 10px; margin: 6px 0; font-size: 12px; line-height: 1.5; overflow-x: auto; white-space: pre;
+}
+.mkv-path[data-v-fcc5b0c8] { word-break: break-all; line-height: 1.4;
+}
+@media (max-width: 600px) {
+.mkv-switch[data-v-fcc5b0c8] .v-label { font-size: 0.875rem;
+}
+}

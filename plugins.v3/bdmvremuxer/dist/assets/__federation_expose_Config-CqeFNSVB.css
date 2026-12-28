@@ -1,0 +1,13 @@
+
+.bdmv-config[data-v-20cd7e8f] {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 4px;
+}
+.bdmv-config__footer[data-v-20cd7e8f] {
+  display: flex;
+  justify-content: flex-end;
+  padding-block-start: 4px;
+  border-block-start: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+}
