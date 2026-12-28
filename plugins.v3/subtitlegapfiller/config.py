@@ -134,7 +134,7 @@ DEFAULT_CONFIG: Dict[str, Any] = {
     "probe_embedded": True,
     # 语言未标注的图形字幕轨（PGS/VobSub）做 OCR 判定：属于「内封探测」的延伸，
     # 与硬字幕（烧录字幕）检测互相独立，各自开关互不影响
-    "pgs_ocr": True,
+    "pgs_ocr": False,
     # pyav（图形字幕解码）的持久化安装目录
     "pyav_dir": "/config/tools/subtitlepgs",
     # 中文原生影片（原语言为中文）本身不需要中文字幕，视为已满足
@@ -457,7 +457,7 @@ def normalize_config(config: Any) -> Dict[str, Any]:
         "skip_chinese_movie": bool(data.get("skip_chinese_movie")),
         "skip_chinese_series": bool(data.get("skip_chinese_series")),
         "probe_embedded": bool(data.get("probe_embedded", True)),
-        "pgs_ocr": bool(data.get("pgs_ocr", True)),
+        "pgs_ocr": bool(data.get("pgs_ocr", False)),
         "pyav_dir": _text(data.get("pyav_dir")) or "/config/tools/subtitlepgs",
         "chinese_media_satisfied": bool(data.get("chinese_media_satisfied", True)),
         "hardsub_detect": bool(data.get("hardsub_detect", False)),
