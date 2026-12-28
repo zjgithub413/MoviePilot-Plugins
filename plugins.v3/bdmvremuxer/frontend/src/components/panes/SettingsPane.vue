@@ -5,6 +5,8 @@ import { loadOptions, setApi, loadMkvToolnix, installMkvToolnix, loadMountCapabi
 const props = defineProps({
   api: { type: Object, default: () => ({}) },
   pluginId: { type: String, default: 'BDmvRemuxer' },
+  // 弹窗场景（「我的插件-设置」）由外层顶部栏提供保存/关闭按钮，这里隐藏自带的动作按钮
+  hideActions: { type: Boolean, default: false },
 })
 
 const emit = defineEmits(['notify', 'notify-error'])
@@ -239,6 +241,9 @@ onMounted(() => {
   fetchOptions()
 })
 
+// 「我的插件-设置」弹窗的顶部栏通过 ref 调用保存，与页头保存按钮走同一段逻辑
+defineExpose({ save: saveAll, saving })
+
 </script>
 
 <template>
@@ -248,8 +253,7 @@ onMounted(() => {
         <h2>设置</h2>
         <p>基本开关、媒体目录与媒体扫描；所有字段与「我的插件-设置」共用同一份配置</p>
       </div>
-      <div class="pane-actions">
-        <v-btn variant="text" prepend-icon="mdi-refresh" :loading="loading" @click="loadConfigFromServer">重新读取</v-btn>
+      <div v-if="!hideActions" class="pane-actions">
         <v-btn color="success" variant="flat" prepend-icon="mdi-content-save" :loading="saving" @click="saveAll">保存</v-btn>
       </div>
     </div>

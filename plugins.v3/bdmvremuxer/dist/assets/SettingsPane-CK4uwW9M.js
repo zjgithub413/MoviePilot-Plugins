@@ -262,12 +262,15 @@ function lockApply(payload) {
   return callPlugin('lock_apply', 'POST', payload || {})
 }
 
-const {createElementVNode:_createElementVNode,createTextVNode:_createTextVNode,resolveComponent:_resolveComponent,withCtx:_withCtx,createVNode:_createVNode,toDisplayString:_toDisplayString,openBlock:_openBlock,createBlock:_createBlock,createCommentVNode:_createCommentVNode,createElementBlock:_createElementBlock} = await importShared('vue');
+const {createElementVNode:_createElementVNode,createTextVNode:_createTextVNode,resolveComponent:_resolveComponent,withCtx:_withCtx,createVNode:_createVNode,openBlock:_openBlock,createElementBlock:_createElementBlock,createCommentVNode:_createCommentVNode,toDisplayString:_toDisplayString,createBlock:_createBlock} = await importShared('vue');
 
 
 const _hoisted_1 = { class: "pane" };
 const _hoisted_2 = { class: "pane-head" };
-const _hoisted_3 = { class: "pane-actions" };
+const _hoisted_3 = {
+  key: 0,
+  class: "pane-actions"
+};
 const _hoisted_4 = {
   key: 1,
   class: "loading"
@@ -295,9 +298,11 @@ const _sfc_main = {
   props: {
   api: { type: Object, default: () => ({}) },
   pluginId: { type: String, default: 'BDmvRemuxer' },
+  // 弹窗场景（「我的插件-设置」）由外层顶部栏提供保存/关闭按钮，这里隐藏自带的动作按钮
+  hideActions: { type: Boolean, default: false },
 },
   emits: ['notify', 'notify-error'],
-  setup(__props, { emit: __emit }) {
+  setup(__props, { expose: __expose, emit: __emit }) {
 
 const props = __props;
 
@@ -533,6 +538,9 @@ onMounted(() => {
   fetchOptions();
 });
 
+// 「我的插件-设置」弹窗的顶部栏通过 ref 调用保存，与页头保存按钮走同一段逻辑
+__expose({ save: saveAll, saving });
+
 
 return (_ctx, _cache) => {
   const _component_v_btn = _resolveComponent("v-btn");
@@ -563,35 +571,26 @@ return (_ctx, _cache) => {
 
   return (_openBlock(), _createElementBlock("section", _hoisted_1, [
     _createElementVNode("div", _hoisted_2, [
-      _cache[30] || (_cache[30] = _createElementVNode("div", null, [
+      _cache[29] || (_cache[29] = _createElementVNode("div", null, [
         _createElementVNode("h2", null, "设置"),
         _createElementVNode("p", null, "基本开关、媒体目录与媒体扫描；所有字段与「我的插件-设置」共用同一份配置")
       ], -1)),
-      _createElementVNode("div", _hoisted_3, [
-        _createVNode(_component_v_btn, {
-          variant: "text",
-          "prepend-icon": "mdi-refresh",
-          loading: loading.value,
-          onClick: loadConfigFromServer
-        }, {
-          default: _withCtx(() => [...(_cache[28] || (_cache[28] = [
-            _createTextVNode("重新读取", -1)
-          ]))]),
-          _: 1
-        }, 8, ["loading"]),
-        _createVNode(_component_v_btn, {
-          color: "success",
-          variant: "flat",
-          "prepend-icon": "mdi-content-save",
-          loading: saving.value,
-          onClick: saveAll
-        }, {
-          default: _withCtx(() => [...(_cache[29] || (_cache[29] = [
-            _createTextVNode("保存", -1)
-          ]))]),
-          _: 1
-        }, 8, ["loading"])
-      ])
+      (!__props.hideActions)
+        ? (_openBlock(), _createElementBlock("div", _hoisted_3, [
+            _createVNode(_component_v_btn, {
+              color: "success",
+              variant: "flat",
+              "prepend-icon": "mdi-content-save",
+              loading: saving.value,
+              onClick: saveAll
+            }, {
+              default: _withCtx(() => [...(_cache[28] || (_cache[28] = [
+                _createTextVNode("保存", -1)
+              ]))]),
+              _: 1
+            }, 8, ["loading"])
+          ]))
+        : _createCommentVNode("", true)
     ]),
     (loadError.value)
       ? (_openBlock(), _createBlock(_component_v_alert, {
@@ -614,19 +613,19 @@ return (_ctx, _cache) => {
     }, {
       default: _withCtx(() => [
         _createVNode(_component_v_tab, { value: "basic" }, {
-          default: _withCtx(() => [...(_cache[31] || (_cache[31] = [
+          default: _withCtx(() => [...(_cache[30] || (_cache[30] = [
             _createTextVNode("基本", -1)
           ]))]),
           _: 1
         }),
         _createVNode(_component_v_tab, { value: "library" }, {
-          default: _withCtx(() => [...(_cache[32] || (_cache[32] = [
+          default: _withCtx(() => [...(_cache[31] || (_cache[31] = [
             _createTextVNode("媒体目录", -1)
           ]))]),
           _: 1
         }),
         _createVNode(_component_v_tab, { value: "scan" }, {
-          default: _withCtx(() => [...(_cache[33] || (_cache[33] = [
+          default: _withCtx(() => [...(_cache[32] || (_cache[32] = [
             _createTextVNode("媒体扫描", -1)
           ]))]),
           _: 1
@@ -652,7 +651,7 @@ return (_ctx, _cache) => {
                 }, {
                   default: _withCtx(() => [
                     _createVNode(_component_VCardTitle, { class: "text-subtitle-1" }, {
-                      default: _withCtx(() => [...(_cache[34] || (_cache[34] = [
+                      default: _withCtx(() => [...(_cache[33] || (_cache[33] = [
                         _createTextVNode("基本开关", -1)
                       ]))]),
                       _: 1
@@ -800,7 +799,7 @@ return (_ctx, _cache) => {
                                   label: "本地找不到海报时从 TMDB 取海报",
                                   "hide-details": ""
                                 }, null, 8, ["modelValue"]),
-                                _cache[35] || (_cache[35] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 复用 MoviePilot 已配置的 TMDB：媒体目录里没有 poster.jpg / folder.jpg / cover.jpg 等本地海报时， 按片名与年份查询 TMDB，把海报下载到插件缓存目录后显示在海报墙上 ", -1))
+                                _cache[34] || (_cache[34] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 复用 MoviePilot 已配置的 TMDB：媒体目录里没有 poster.jpg / folder.jpg / cover.jpg 等本地海报时， 按片名与年份查询 TMDB，把海报下载到插件缓存目录后显示在海报墙上 ", -1))
                               ]),
                               _: 1
                             })
@@ -819,13 +818,13 @@ return (_ctx, _cache) => {
                 }, {
                   default: _withCtx(() => [
                     _createVNode(_component_VCardTitle, { class: "text-subtitle-1" }, {
-                      default: _withCtx(() => [...(_cache[36] || (_cache[36] = [
+                      default: _withCtx(() => [...(_cache[35] || (_cache[35] = [
                         _createTextVNode("转封装参数", -1)
                       ]))]),
                       _: 1
                     }),
                     _createVNode(_component_VCardSubtitle, { class: "text-caption" }, {
-                      default: _withCtx(() => [...(_cache[37] || (_cache[37] = [
+                      default: _withCtx(() => [...(_cache[36] || (_cache[36] = [
                         _createTextVNode(" 以下参数在自动整理时生效；预览里手动选定的音轨、字幕优先于这里的设置。 ", -1)
                       ]))]),
                       _: 1
@@ -846,7 +845,7 @@ return (_ctx, _cache) => {
                                   density: "compact",
                                   "hide-details": ""
                                 }, null, 8, ["modelValue"]),
-                                _cache[38] || (_cache[38] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 调用 ffmpeg 的程序名或完整路径。容器自带 ffmpeg，保持默认 ffmpeg 即可； 换成自定义镜像后找不到命令时，可填写绝对路径。 ", -1))
+                                _cache[37] || (_cache[37] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 调用 ffmpeg 的程序名或完整路径。容器自带 ffmpeg，保持默认 ffmpeg 即可； 换成自定义镜像后找不到命令时，可填写绝对路径。 ", -1))
                               ]),
                               _: 1
                             }),
@@ -866,7 +865,7 @@ return (_ctx, _cache) => {
                                   density: "compact",
                                   "hide-details": ""
                                 }, null, 8, ["modelValue"]),
-                                _cache[39] || (_cache[39] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 单部电影的超时上限，范围 1 到 48 小时。超时即终止该部并记为失败，不会留下半成品文件。 转封装是流复制、不重新编码，一般几十分钟内完成；超大原盘或慢速网络存储才需要调大。 ", -1))
+                                _cache[38] || (_cache[38] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 单部电影的超时上限，范围 1 到 48 小时。超时即终止该部并记为失败，不会留下半成品文件。 转封装是流复制、不重新编码，一般几十分钟内完成；超大原盘或慢速网络存储才需要调大。 ", -1))
                               ]),
                               _: 1
                             })
@@ -888,7 +887,7 @@ return (_ctx, _cache) => {
                                   density: "compact",
                                   "hide-details": ""
                                 }, null, 8, ["modelValue"]),
-                                _cache[40] || (_cache[40] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 自动整理时保留哪些音轨。全部音轨最稳妥；只留第一条体积最小； 保留主音轨会优先选无损格式（TrueHD、DTS-HD MA、LPCM）中声道最多的一条。 也可以在预览中逐条点选需要的音轨，预览的选择优先于这里。 ", -1))
+                                _cache[39] || (_cache[39] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 自动整理时保留哪些音轨。全部音轨最稳妥；只留第一条体积最小； 保留主音轨会优先选无损格式（TrueHD、DTS-HD MA、LPCM）中声道最多的一条。 也可以在预览中逐条点选需要的音轨，预览的选择优先于这里。 ", -1))
                               ]),
                               _: 1
                             }),
@@ -903,7 +902,7 @@ return (_ctx, _cache) => {
                                   label: "保留原盘字幕",
                                   "hide-details": ""
                                 }, null, 8, ["modelValue"]),
-                                _cache[41] || (_cache[41] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 关闭后输出的 MKV 不含原盘字幕，适合统一使用外挂字幕。 原盘字幕多为图形字幕（PGS），无法转成文本字幕，只能原样搬进 MKV。 ", -1))
+                                _cache[40] || (_cache[40] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 关闭后输出的 MKV 不含原盘字幕，适合统一使用外挂字幕。 原盘字幕多为图形字幕（PGS），无法转成文本字幕，只能原样搬进 MKV。 ", -1))
                               ]),
                               _: 1
                             })
@@ -927,7 +926,7 @@ return (_ctx, _cache) => {
                                   density: "compact",
                                   "hide-details": ""
                                 }, null, 8, ["modelValue", "disabled"]),
-                                _cache[42] || (_cache[42] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 自动整理时保留哪条字幕轨。不确定哪条是中文时选全部字幕，播放器里再切换； 也可以在预览中逐条点选需要的字幕，预览的选择优先于这里。 ", -1))
+                                _cache[41] || (_cache[41] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 自动整理时保留哪条字幕轨。不确定哪条是中文时选全部字幕，播放器里再切换； 也可以在预览中逐条点选需要的字幕，预览的选择优先于这里。 ", -1))
                               ]),
                               _: 1
                             })
@@ -946,7 +945,7 @@ return (_ctx, _cache) => {
                 }, {
                   default: _withCtx(() => [
                     _createVNode(_component_VCardTitle, { class: "text-subtitle-1" }, {
-                      default: _withCtx(() => [...(_cache[43] || (_cache[43] = [
+                      default: _withCtx(() => [...(_cache[42] || (_cache[42] = [
                         _createTextVNode("转封装完成后的订阅优先级处理", -1)
                       ]))]),
                       _: 1
@@ -968,7 +967,7 @@ return (_ctx, _cache) => {
                                   density: "compact",
                                   "hide-details": ""
                                 }, null, 8, ["modelValue"]),
-                                _cache[44] || (_cache[44] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 只作用于已存在且开启洗版的电影订阅；没有订阅或未开启洗版的不会处理。 ", -1))
+                                _cache[43] || (_cache[43] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 只作用于已存在且开启洗版的电影订阅；没有订阅或未开启洗版的不会处理。 ", -1))
                               ]),
                               _: 1
                             }),
@@ -976,7 +975,7 @@ return (_ctx, _cache) => {
                               cols: "12",
                               md: "6"
                             }, {
-                              default: _withCtx(() => [...(_cache[45] || (_cache[45] = [
+                              default: _withCtx(() => [...(_cache[44] || (_cache[44] = [
                                 _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, [
                                   _createElementVNode("div", null, [
                                     _createElementVNode("strong", null, "赋分 +1 档"),
@@ -1010,7 +1009,7 @@ return (_ctx, _cache) => {
                       style: {"gap":"4px 8px"}
                     }, {
                       default: _withCtx(() => [
-                        _cache[47] || (_cache[47] = _createElementVNode("span", { class: "me-auto" }, "MKVToolNix", -1)),
+                        _cache[46] || (_cache[46] = _createElementVNode("span", { class: "me-auto" }, "MKVToolNix", -1)),
                         (form.value.enable_mkvtoolnix)
                           ? (_openBlock(), _createBlock(_component_VChip, {
                               key: 0,
@@ -1028,7 +1027,7 @@ return (_ctx, _cache) => {
                               size: "small",
                               variant: "tonal"
                             }, {
-                              default: _withCtx(() => [...(_cache[46] || (_cache[46] = [
+                              default: _withCtx(() => [...(_cache[45] || (_cache[45] = [
                                 _createTextVNode("使用 ffmpeg", -1)
                               ]))]),
                               _: 1
@@ -1055,7 +1054,7 @@ return (_ctx, _cache) => {
                           key: 0,
                           class: "text-caption text-medium-emphasis"
                         }, {
-                          default: _withCtx(() => [...(_cache[48] || (_cache[48] = [
+                          default: _withCtx(() => [...(_cache[47] || (_cache[47] = [
                             _createTextVNode(" 未启用时全程只用 ffmpeg 转封装：普通蓝光与 HDR10 不受影响； ", -1),
                             _createElementVNode("strong", null, "双层杜比视界会退化为 HDR10", -1),
                             _createTextVNode("，DVD 分卷的字幕也可能丢失。 需要这两项能力时再打开此开关。 ", -1)
@@ -1065,13 +1064,13 @@ return (_ctx, _cache) => {
                       : (_openBlock(), _createBlock(_component_VCardText, { key: 1 }, {
                           default: _withCtx(() => [
                             _createElementVNode("div", _hoisted_6, [
-                              _cache[49] || (_cache[49] = _createElementVNode("div", { class: "font-weight-medium mb-1" }, "作用（不装也能用，但两项能力会受影响）", -1)),
-                              _cache[50] || (_cache[50] = _createElementVNode("div", null, [
+                              _cache[48] || (_cache[48] = _createElementVNode("div", { class: "font-weight-medium mb-1" }, "作用（不装也能用，但两项能力会受影响）", -1)),
+                              _cache[49] || (_cache[49] = _createElementVNode("div", null, [
                                 _createTextVNode("· "),
                                 _createElementVNode("strong", null, "双层杜比视界（Profile 7）"),
                                 _createTextVNode("：ffmpeg 流复制会丢弃增强层，只有 mkvmerge 能合并 RPU。缺失时成品会退化成 HDR10。")
                               ], -1)),
-                              _cache[51] || (_cache[51] = _createElementVNode("div", null, [
+                              _cache[50] || (_cache[50] = _createElementVNode("div", null, [
                                 _createTextVNode("· "),
                                 _createElementVNode("strong", null, "DVD 分卷拼接的字幕保留"),
                                 _createTextVNode("：需要 mkvextract 导出占位字幕轨。缺失时 DVD 字幕可能丢失。")
@@ -1091,7 +1090,7 @@ return (_ctx, _cache) => {
                               placeholder: "/config/tools/mkvtoolnix",
                               onBlur: refreshMkvToolnix
                             }, null, 8, ["modelValue"]),
-                            _cache[59] || (_cache[59] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mb-2" }, [
+                            _cache[58] || (_cache[58] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mb-2" }, [
                               _createTextVNode(" 默认 "),
                               _createElementVNode("code", null, "/config/tools/mkvtoolnix"),
                               _createTextVNode("（持久化目录，容器重建不丢）。改到其它位置后请点「刷新状态」确认识别。 在线安装与离线解包都会装到这里。 ")
@@ -1121,7 +1120,7 @@ return (_ctx, _cache) => {
                                     loading: mkvtoolnixLoading.value,
                                     onClick: _cache[17] || (_cache[17] = $event => (doInstallMkvToolnix('online')))
                                   }, {
-                                    default: _withCtx(() => [...(_cache[52] || (_cache[52] = [
+                                    default: _withCtx(() => [...(_cache[51] || (_cache[51] = [
                                       _createTextVNode(" 在线安装 ", -1)
                                     ]))]),
                                     _: 1
@@ -1134,7 +1133,7 @@ return (_ctx, _cache) => {
                                 loading: mkvtoolnixLoading.value,
                                 onClick: _cache[18] || (_cache[18] = $event => (doInstallMkvToolnix('offline')))
                               }, {
-                                default: _withCtx(() => [...(_cache[53] || (_cache[53] = [
+                                default: _withCtx(() => [...(_cache[52] || (_cache[52] = [
                                   _createTextVNode(" 从安装目录解包安装 ", -1)
                                 ]))]),
                                 _: 1
@@ -1145,7 +1144,7 @@ return (_ctx, _cache) => {
                                 "prepend-icon": "mdi-refresh",
                                 onClick: refreshMkvToolnix
                               }, {
-                                default: _withCtx(() => [...(_cache[54] || (_cache[54] = [
+                                default: _withCtx(() => [...(_cache[53] || (_cache[53] = [
                                   _createTextVNode(" 刷新状态 ", -1)
                                 ]))]),
                                 _: 1
@@ -1161,13 +1160,13 @@ return (_ctx, _cache) => {
                                   ? (_openBlock(), _createBlock(_component_VExpansionPanel, { key: 0 }, {
                                       default: _withCtx(() => [
                                         _createVNode(_component_VExpansionPanelTitle, { class: "text-caption" }, {
-                                          default: _withCtx(() => [...(_cache[55] || (_cache[55] = [
+                                          default: _withCtx(() => [...(_cache[54] || (_cache[54] = [
                                             _createTextVNode("在线安装（仅 x86_64）", -1)
                                           ]))]),
                                           _: 1
                                         }),
                                         _createVNode(_component_VExpansionPanelText, { class: "text-caption" }, {
-                                          default: _withCtx(() => [...(_cache[56] || (_cache[56] = [
+                                          default: _withCtx(() => [...(_cache[55] || (_cache[55] = [
                                             _createElementVNode("div", null, "1. 点上面的「在线安装」，插件会通过 MoviePilot 设置里的代理下载官方 AppImage。", -1),
                                             _createElementVNode("div", null, [
                                               _createTextVNode("2. 下载地址："),
@@ -1190,13 +1189,13 @@ return (_ctx, _cache) => {
                                 _createVNode(_component_VExpansionPanel, null, {
                                   default: _withCtx(() => [
                                     _createVNode(_component_VExpansionPanelTitle, { class: "text-caption" }, {
-                                      default: _withCtx(() => [...(_cache[57] || (_cache[57] = [
+                                      default: _withCtx(() => [...(_cache[56] || (_cache[56] = [
                                         _createTextVNode("离线安装（x86_64 / ARM 通用）", -1)
                                       ]))]),
                                       _: 1
                                     }),
                                     _createVNode(_component_VExpansionPanelText, { class: "text-caption" }, {
-                                      default: _withCtx(() => [...(_cache[58] || (_cache[58] = [
+                                      default: _withCtx(() => [...(_cache[57] || (_cache[57] = [
                                         _createElementVNode("div", { class: "font-weight-medium mb-1" }, "x86_64", -1),
                                         _createElementVNode("div", null, [
                                           _createTextVNode("在能上网的电脑打开 "),
@@ -1304,7 +1303,7 @@ return (_ctx, _cache) => {
                 }, {
                   default: _withCtx(() => [
                     _createVNode(_component_VCardTitle, { class: "text-subtitle-1" }, {
-                      default: _withCtx(() => [...(_cache[60] || (_cache[60] = [
+                      default: _withCtx(() => [...(_cache[59] || (_cache[59] = [
                         _createTextVNode("扫描范围", -1)
                       ]))]),
                       _: 1
@@ -1354,7 +1353,7 @@ return (_ctx, _cache) => {
                           ]),
                           _: 1
                         }),
-                        _cache[61] || (_cache[61] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-2" }, " 目录选项来自“设定-目录”中的本地目录；只处理含 BDMV/PLAYLIST 的蓝光原盘目录。 ", -1))
+                        _cache[60] || (_cache[60] = _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-2" }, " 目录选项来自“设定-目录”中的本地目录；只处理含 BDMV/PLAYLIST 的蓝光原盘目录。 ", -1))
                       ]),
                       _: 1
                     })
@@ -1372,7 +1371,7 @@ return (_ctx, _cache) => {
                 }, {
                   default: _withCtx(() => [
                     _createVNode(_component_VCardTitle, { class: "text-subtitle-1" }, {
-                      default: _withCtx(() => [...(_cache[62] || (_cache[62] = [
+                      default: _withCtx(() => [...(_cache[61] || (_cache[61] = [
                         _createTextVNode("扫描与清理", -1)
                       ]))]),
                       _: 1
@@ -1393,7 +1392,7 @@ return (_ctx, _cache) => {
                                   "hide-details": "",
                                   class: "mt-1"
                                 }, null, 8, ["modelValue"]),
-                                _cache[63] || (_cache[63] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, "转封装成功后删除媒体库原盘目录中的 BDMV/CERTIFICATE 等原盘文件", -1))
+                                _cache[62] || (_cache[62] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, "转封装成功后删除媒体库原盘目录中的 BDMV/CERTIFICATE 等原盘文件", -1))
                               ]),
                               _: 1
                             }),
@@ -1409,7 +1408,7 @@ return (_ctx, _cache) => {
                                   "hide-details": "",
                                   class: "mt-1"
                                 }, null, 8, ["modelValue"]),
-                                _cache[64] || (_cache[64] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, "同时处理下载目录中的原盘；关闭时下载目录中的原盘保持不动", -1))
+                                _cache[63] || (_cache[63] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, "同时处理下载目录中的原盘；关闭时下载目录中的原盘保持不动", -1))
                               ]),
                               _: 1
                             })
@@ -1430,7 +1429,7 @@ return (_ctx, _cache) => {
                                   "hide-details": "",
                                   class: "mt-1"
                                 }, null, 8, ["modelValue"]),
-                                _cache[65] || (_cache[65] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, " 扫描媒体库与下载目录中的 .iso 镜像，挂载后按 BDMV 原盘转封装；需要容器可挂载 loop 镜像（CAP_SYS_ADMIN 与可见的 /dev/loop*） ", -1))
+                                _cache[64] || (_cache[64] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, " 扫描媒体库与下载目录中的 .iso 镜像，挂载后按 BDMV 原盘转封装；需要容器可挂载 loop 镜像（CAP_SYS_ADMIN 与可见的 /dev/loop*） ", -1))
                               ]),
                               _: 1
                             }),
@@ -1438,7 +1437,7 @@ return (_ctx, _cache) => {
                               cols: "12",
                               md: "6"
                             }, {
-                              default: _withCtx(() => [...(_cache[66] || (_cache[66] = [
+                              default: _withCtx(() => [...(_cache[65] || (_cache[65] = [
                                 _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 镜像清理与 BDMV 目录清理相互独立，按设置分别执行；关闭时只卸载挂载点，镜像文件保留 ", -1)
                               ]))]),
                               _: 1
@@ -1456,9 +1455,9 @@ return (_ctx, _cache) => {
                             }, {
                               default: _withCtx(() => [
                                 _createElementVNode("div", _hoisted_11, "当前容器无法挂载 ISO：" + _toDisplayString(mountCapability.value.problems.join('、')), 1),
-                                _cache[68] || (_cache[68] = _createElementVNode("div", { class: "text-caption" }, " 插件无法自行提升权限（这是容器的安全边界），需要修改容器配置后重建容器。docker-compose 在服务下加入： ", -1)),
+                                _cache[67] || (_cache[67] = _createElementVNode("div", { class: "text-caption" }, " 插件无法自行提升权限（这是容器的安全边界），需要修改容器配置后重建容器。docker-compose 在服务下加入： ", -1)),
                                 _createElementVNode("pre", _hoisted_12, _toDisplayString(mountCapability.value.compose_snippet), 1),
-                                _cache[69] || (_cache[69] = _createElementVNode("div", { class: "text-caption" }, [
+                                _cache[68] || (_cache[68] = _createElementVNode("div", { class: "text-caption" }, [
                                   _createTextVNode(" 或改用 "),
                                   _createElementVNode("code", null, "privileged: true"),
                                   _createTextVNode("。改完执行 "),
@@ -1472,7 +1471,7 @@ return (_ctx, _cache) => {
                                   loading: capabilityLoading.value,
                                   onClick: refreshCapability
                                 }, {
-                                  default: _withCtx(() => [...(_cache[67] || (_cache[67] = [
+                                  default: _withCtx(() => [...(_cache[66] || (_cache[66] = [
                                     _createTextVNode(" 重新检测 ", -1)
                                   ]))]),
                                   _: 1
@@ -1501,7 +1500,7 @@ return (_ctx, _cache) => {
                                   density: "compact",
                                   class: "mt-2"
                                 }, {
-                                  default: _withCtx(() => [...(_cache[70] || (_cache[70] = [
+                                  default: _withCtx(() => [...(_cache[69] || (_cache[69] = [
                                     _createTextVNode(" 正在检测容器挂载能力… ", -1)
                                   ]))]),
                                   _: 1
@@ -1522,7 +1521,7 @@ return (_ctx, _cache) => {
                                   class: "mt-1",
                                   disabled: !form.value.scan_iso
                                 }, null, 8, ["modelValue", "disabled"]),
-                                _cache[71] || (_cache[71] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, "转封装成功后卸载并删除媒体库中的 .iso 镜像；与“清理媒体库BDMV文件”互不影响", -1))
+                                _cache[70] || (_cache[70] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, "转封装成功后卸载并删除媒体库中的 .iso 镜像；与“清理媒体库BDMV文件”互不影响", -1))
                               ]),
                               _: 1
                             }),
@@ -1539,7 +1538,7 @@ return (_ctx, _cache) => {
                                   class: "mt-1",
                                   disabled: !form.value.scan_iso
                                 }, null, 8, ["modelValue", "disabled"]),
-                                _cache[72] || (_cache[72] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, "转封装成功后卸载并删除下载目录中的 .iso 镜像；与“清理下载目录BDMV文件”互不影响", -1))
+                                _cache[71] || (_cache[71] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, "转封装成功后卸载并删除下载目录中的 .iso 镜像；与“清理下载目录BDMV文件”互不影响", -1))
                               ]),
                               _: 1
                             })
@@ -1558,7 +1557,7 @@ return (_ctx, _cache) => {
                 }, {
                   default: _withCtx(() => [
                     _createVNode(_component_VCardTitle, { class: "text-subtitle-1" }, {
-                      default: _withCtx(() => [...(_cache[73] || (_cache[73] = [
+                      default: _withCtx(() => [...(_cache[72] || (_cache[72] = [
                         _createTextVNode("发现与自动整理", -1)
                       ]))]),
                       _: 1
@@ -1579,7 +1578,7 @@ return (_ctx, _cache) => {
                                   "hide-details": "",
                                   class: "mt-1"
                                 }, null, 8, ["modelValue"]),
-                                _cache[74] || (_cache[74] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, " 按下面的间隔扫描「扫描范围」勾选的目录，只要出现新的蓝光原盘（BDMV 目录）或 ISO 镜像， 就立即加入待整理。覆盖手动拷贝、其它工具写入等所有途径，不需要经过 MoviePilot 整理 ", -1))
+                                _cache[73] || (_cache[73] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, " 按下面的间隔扫描「扫描范围」勾选的目录，只要出现新的蓝光原盘（BDMV 目录）或 ISO 镜像， 就立即加入待整理。覆盖手动拷贝、其它工具写入等所有途径，不需要经过 MoviePilot 整理 ", -1))
                               ]),
                               _: 1
                             }),
@@ -1601,7 +1600,7 @@ return (_ctx, _cache) => {
                                   class: "mt-1",
                                   disabled: !form.value.watch_library
                                 }, null, 8, ["modelValue", "disabled"]),
-                                _cache[75] || (_cache[75] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, "1 至 120 分钟，默认 5 分钟；启用时首次运行只建立基线，不会把已有原盘重复入队", -1))
+                                _cache[74] || (_cache[74] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, "1 至 120 分钟，默认 5 分钟；启用时首次运行只建立基线，不会把已有原盘重复入队", -1))
                               ]),
                               _: 1
                             })
@@ -1622,7 +1621,7 @@ return (_ctx, _cache) => {
                                   "hide-details": "",
                                   class: "mt-1"
                                 }, null, 8, ["modelValue"]),
-                                _cache[76] || (_cache[76] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, " 开启后，MoviePilot 每次整理入库完成都会检查落点：若是蓝光原盘（BDMV 目录）或 ISO 镜像， 立即加入待整理；自动模式下会紧接着开始转封装。普通单文件入库直接忽略 ", -1))
+                                _cache[75] || (_cache[75] = _createElementVNode("div", { class: "text-caption text-medium-emphasis" }, " 开启后，MoviePilot 每次整理入库完成都会检查落点：若是蓝光原盘（BDMV 目录）或 ISO 镜像， 立即加入待整理；自动模式下会紧接着开始转封装。普通单文件入库直接忽略 ", -1))
                               ]),
                               _: 1
                             }),
@@ -1630,7 +1629,7 @@ return (_ctx, _cache) => {
                               cols: "12",
                               md: "6"
                             }, {
-                              default: _withCtx(() => [...(_cache[77] || (_cache[77] = [
+                              default: _withCtx(() => [...(_cache[76] || (_cache[76] = [
                                 _createElementVNode("div", { class: "text-caption text-medium-emphasis mt-1" }, " 只处理上面「扫描范围」里勾选的目录内的入库；未勾选任何目录时，按扫描默认规则只覆盖本地电影/电视剧媒体库。 其它库（如音乐视频库）的原盘不会被接管。清理仍按上面的原盘清理开关执行。 ", -1)
                               ]))]),
                               _: 1
@@ -1655,6 +1654,6 @@ return (_ctx, _cache) => {
 }
 
 };
-const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-518f3753"]]);
+const SettingsPane = /*#__PURE__*/_export_sfc(_sfc_main, [['__scopeId',"data-v-e89aed44"]]);
 
 export { SettingsPane as S, _export_sfc as _, resetFailed as a, recheckOutput as b, restoreDone as c, lockCheck as d, lockApply as e, loadPageData as f, stopAllTasks as g, stopCurrentTask as h, scan as i, loadPreview as l, processItems as p, recheckVideo as r, setApi as s };

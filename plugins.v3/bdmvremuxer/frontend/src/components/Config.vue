@@ -16,8 +16,13 @@ defineProps({
 })
 const emit = defineEmits(['save', 'close', 'switch'])
 
+const paneRef = ref(null)
 const notifyText = ref('')
 const notifyError = ref('')
+
+function onSave() {
+  if (paneRef.value && typeof paneRef.value.save === 'function') paneRef.value.save()
+}
 
 function onNotify(text) {
   notifyText.value = text || ''
@@ -38,6 +43,8 @@ function onNotifyError(text) {
         <p>蓝光原盘无损转封装为 MKV</p>
       </div>
       <div class="bdmv-config__actions">
+        <VBtn color="success" variant="flat" prepend-icon="mdi-content-save"
+              :loading="paneRef?.saving" @click="onSave">保存设置</VBtn>
         <VBtn variant="outlined" prepend-icon="mdi-close" @click="emit('close')">关闭</VBtn>
       </div>
     </header>
@@ -49,7 +56,8 @@ function onNotifyError(text) {
       <VAlert v-if="notifyText" type="success" variant="tonal" density="compact" class="mb-2">
         {{ notifyText }}
       </VAlert>
-      <SettingsPane :api="api" :plugin-id="pluginId" @notify="onNotify" @notify-error="onNotifyError" />
+      <SettingsPane ref="paneRef" hide-actions :api="api" :plugin-id="pluginId"
+                    @notify="onNotify" @notify-error="onNotifyError" />
     </div>
   </div>
 </template>
