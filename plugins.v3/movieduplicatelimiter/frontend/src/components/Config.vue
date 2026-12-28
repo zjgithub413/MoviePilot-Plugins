@@ -17,9 +17,18 @@ const emit = defineEmits(['save', 'close', 'switch'])
 
 <template>
   <div class="mdl-config">
-    <SettingsPane :initial-config="initialConfig" :api="api" />
-    <div class="mdl-config__footer">
-      <VBtn variant="text" @click="emit('close')">关闭</VBtn>
+    <header class="mdl-config__header">
+      <div class="mdl-config__identity">
+        <h1>重复清理</h1>
+        <p>按优先级规则组比对同目录的原盘与单文件，清理低优先级版本</p>
+      </div>
+      <div class="mdl-config__actions">
+        <VBtn variant="outlined" prepend-icon="mdi-close" @click="emit('close')">关闭</VBtn>
+      </div>
+    </header>
+
+    <div class="mdl-config__body">
+      <SettingsPane :initial-config="initialConfig" :api="api" />
     </div>
   </div>
 </template>
@@ -28,13 +37,36 @@ const emit = defineEmits(['save', 'close', 'switch'])
 .mdl-config {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  padding: 4px;
+  min-inline-size: 0;
 }
-.mdl-config__footer {
+.mdl-config__header {
   display: flex;
-  justify-content: flex-end;
-  padding-block-start: 4px;
-  border-block-start: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-block-size: 72px;
+  padding: 10px 16px;
+  border-block-end: 1px solid rgba(var(--v-border-color), var(--v-border-opacity));
+}
+.mdl-config__identity h1 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.mdl-config__identity p {
+  margin: 2px 0 0;
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+.mdl-config__actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.mdl-config__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
 }
 </style>
