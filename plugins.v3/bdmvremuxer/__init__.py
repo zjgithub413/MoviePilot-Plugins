@@ -278,7 +278,7 @@ class BDmvRemuxer(_PluginBase):
     # 插件图标
     plugin_icon = "ffmpeg.png"
     # 插件版本
-    plugin_version = "2.8.28"
+    plugin_version = "2.8.29"
     # 插件作者
     plugin_author = "Pianoboy"
     # 作者主页
@@ -2777,6 +2777,7 @@ class BDmvRemuxer(_PluginBase):
                 progress_cb=lambda percent: self.__on_item_progress(
                     item, tracker, int(percent * 0.85), "杜比视界封装"
                 ),
+                playlist=getattr(playlist, "path", None),
             )
         finally:
             self._dv_remuxer = None

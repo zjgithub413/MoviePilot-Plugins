@@ -305,6 +305,7 @@ class MkvmergeRemuxer:
         subtitle_tracks: Optional[List[int]] = None,
         include_subtitles: bool = True,
         progress_cb=None,
+        playlist: Optional[Path] = None,
     ) -> Tuple[bool, str]:
         """
         封装为 MKV。
@@ -315,6 +316,7 @@ class MkvmergeRemuxer:
         :param subtitle_tracks: 保留的第几条字幕（1 起）；None 表示全部
         :param include_subtitles: 是否包含字幕
         :param progress_cb: 进度回调，接收 0-100 的进度值
+        :param playlist: 播放列表（mpls）路径；多片段时以它作为输入让 mkvmerge 串接整条播放列表
         :return: (是否成功, 错误说明)
         """
         binary = mkvmerge_path()
@@ -322,7 +324,13 @@ class MkvmergeRemuxer:
             return False, "未找到 mkvmerge，无法处理双层杜比视界"
         if not sources:
             return False, "没有可封装的片段"
-        source = str(sources[0].path)
+        # 多片段播放列表（分段正片）：mkvmerge 的多个输入是并行轨道而非串接，
+        # 只取 sources[0] 会只写出第一个片段（实测《地球特派员》55 段只写出 56.9 秒）。
+        # mkvmerge 原生支持以 mpls 作为输入按播放顺序串接整条播放列表，此时改用它。
+        if len(sources) > 1 and playlist is not None and Path(playlist).is_file():
+            source = str(playlist)
+        else:
+            source = str(sources[0].path)
         args: List[str] = [binary, "-o", str(target), "--no-date", "--disable-track-statistics-tags"]
         if audio_tracks is not None:
             track_ids = self._select_track_ids(source, "audio", audio_tracks)
