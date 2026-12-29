@@ -333,6 +333,7 @@ def build_preview(
     ffmpeg: str = "ffmpeg",
     max_playlists: int = 30,
     disc_root: Optional[Path] = None,
+    budget_seconds: float = 30.0,
 ) -> Dict[str, Any]:
     """
     生成原盘预览数据。
@@ -346,6 +347,8 @@ def build_preview(
     :param ffmpeg: ffmpeg 可执行文件
     :param max_playlists: 最多列出的候选播放列表数
     :param disc_root: 镜像挂载点内的 BDMV 所在目录；为空时使用 disc_dir
+    :param budget_seconds: 识别候选播放列表的时间预算（秒）；超出就带着已识别的结果返回，
+        避免像 289 条 mpls 的多段原盘那样把同步预览接口拖到网关超时（504）
     :return: 预览数据
     """
     # DVD 视频（VIDEO_TS）：列出标题与分卷，不解析 mpls
@@ -361,7 +364,16 @@ def build_preview(
     ordered = ordered_playlists(files)
     parsed: List[PlaylistInfo] = []
     errors: List[str] = []
+    # 识别候选播放列表有时间预算：大原盘（289 条 mpls）逐条 mkvmerge 识别要几分钟，
+    # 同步预览接口会被网关掐断（504）。超出预算就带着已识别的结果返回。
+    import time as _time
+
+    deadline = _time.time() + budget_seconds if budget_seconds and budget_seconds > 0 else 0
+    skipped = 0
     for text in ordered:
+        if deadline and _time.time() > deadline:
+            skipped = max(0, len(ordered) - len(parsed) - len(errors))
+            break
         # 与自动整理一致：优先用 mkvmerge 识别（结构错位的 mpls 只能读到第一项），
         # 再用片段真实时长回填，避免预览把 91 秒的短片显示成“正片”
         info = identify_playlist(Path(text)) or parse_playlist(Path(text), stream_dir)
@@ -400,6 +412,11 @@ def build_preview(
         "warning": "",
         "dolby_vision": {"dual_layer": False, "label": "", "detail": "", "engine": ""},
     }
+    if skipped:
+        payload["warning"] = (
+            f"播放列表太多，识别超出 {int(budget_seconds)} 秒预算，还有 {skipped} 条没识别；"
+            "列表可能不全，可切换播放列表后再看（已识别的结果已按正片程度排序）"
+        )
     if not parsed:
         # 导航数据不可用（镜像内 mpls 记录与片段不匹配时很常见）：
         # 回退为 STREAM 中体积最大的片段，预览与整理使用同一逻辑

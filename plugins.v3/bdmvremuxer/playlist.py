@@ -185,13 +185,27 @@ def clip_seconds(path: Optional[Path]) -> float:
     return size * 8 / _MAX_VIDEO_BITRATE
 
 
+# 片段时长缓存：键 = 路径字符串，值 = (mtime, size, 时长秒)。
+# 一个多片段的原盘（实测《地球特派员》289 个 mpls / 55 段正片）里，
+# 同一批 m2ts 会被几十条播放列表反复引用，逐条重跑 ffprobe 会让预览超时。
+_PROBE_DURATION_CACHE: Dict[str, Tuple[float, int, float]] = {}
+
+
 def _probe_duration(path: Path) -> float:
     """
-    用 ffprobe 读取片段时长。
+    用 ffprobe 读取片段时长（同文件只探测一次，结果按 mtime+size 校验失效）。
 
     :param path: 片段路径
     :return: 秒数；失败返回 0
     """
+    try:
+        st = path.stat()
+        cache_key = str(path)
+        cached = _PROBE_DURATION_CACHE.get(cache_key)
+        if cached and cached[0] == st.st_mtime and cached[1] == st.st_size:
+            return cached[2]
+    except OSError:
+        cache_key = None
     try:
         result = subprocess.run(
             [_ffprobe_binary(), "-v", "error", "-show_entries", "format=duration",
@@ -200,9 +214,12 @@ def _probe_duration(path: Path) -> float:
         )
         if result.returncode != 0:
             return 0.0
-        return float((result.stdout or "").strip() or 0)
+        value = float((result.stdout or "").strip() or 0)
     except (OSError, subprocess.SubprocessError, ValueError):
         return 0.0
+    if cache_key is not None:
+        _PROBE_DURATION_CACHE[cache_key] = (st.st_mtime, st.st_size, value)
+    return value
 
 
 def _ffprobe_binary() -> str:
@@ -826,15 +843,23 @@ def fallback_playlist_from_stream(stream_dir: Path) -> Optional[PlaylistInfo]:
 
 def ordered_playlists(playlists: List[str]) -> List[str]:
     """
-    按候选优先级排列播放列表，movie.mpls 优先。
-*** End Patch
+    按候选优先级排列播放列表，movie.mpls 优先，其次按文件大小降序。
+
+    大 = 段数多的播放列表，更可能是正片（实测《地球特派员》289 条 mpls：
+    26462 字节的是 55 段 / 98 分钟的正片，622 字节的只是 1 段片头）。
+    预览识别有时间预算，把最像正片的排在前面，超时也先拿到正片。
 
     :param playlists: mpls 路径列表
     :return: 排序后的列表
     """
-    def key(text: str) -> Tuple[int, str]:
-        """排序键：主播放列表优先，其余按文件名。"""
-        name = Path(text).name.casefold()
-        return (0 if name == "movie.mpls" else 1, name)
+    def key(text: str) -> Tuple[int, int, str]:
+        """排序键：主播放列表 > 文件大小（大在前）> 文件名。"""
+        path = Path(text)
+        name = path.name.casefold()
+        try:
+            size = path.stat().st_size
+        except OSError:
+            size = 0
+        return (0 if name == "movie.mpls" else 1, -size, name)
 
     return sorted([text for text in playlists if MPLS_NAME_PATTERN.match(Path(text).name)], key=key)
