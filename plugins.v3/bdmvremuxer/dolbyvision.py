@@ -356,7 +356,12 @@ class MkvmergeRemuxer:
                 )
                 process = self._process
             assert process.stdout is not None
+            errors: List[str] = []
             for line in process.stdout:
+                # 保留 mkvmerge 的 Error: 行：失败时它就是唯一线索
+                # （原来只回「返回码 2」，看不出到底是哪条轨道/哪个片段出问题）
+                if line.startswith("Error:"):
+                    errors.append(line.strip())
                 if progress_cb is None:
                     continue
                 percent = _parse_mkvmerge_progress(line)
@@ -373,7 +378,12 @@ class MkvmergeRemuxer:
                 self._process = None
         if code != 0:
             # 主动终止不是错误，交由上层判定为手动停止
-            return False, "canceled" if self._terminated else f"mkvmerge 返回码 {code}"
+            if self._terminated:
+                return False, "canceled"
+            detail = _explain_mkvmerge_error(errors)
+            if detail:
+                return False, detail
+            return False, f"mkvmerge 返回码 {code}"
         return True, ""
 
     def _inspect_tracks(self, source: str) -> List[Dict[str, Any]]:
@@ -491,6 +501,55 @@ class MkvmergeRemuxer:
                     process.kill()
                 except (subprocess.SubprocessError, OSError):
                     pass
+
+
+def _explain_mkvmerge_error(errors: List[str]) -> str:
+    """
+    把 mkvmerge 的 Error 行翻成用户能照着做的提示。
+
+    目前只处理「多片段播放列表拼接时轨道对不上」这一类（实测《地球特派员》
+    00000.mpls 的 55 段里 00056.m2ts 的 E-AC-3 是 4 声道，其余片段是 8 声道，
+    mkvmerge 拒绝把这两条音轨接在一起，返回码 2）。
+
+    :param errors: mkvmerge 的 Error 行
+    :return: 可读的提示；不认识的错误返回空字符串（调用方回退到「返回码 N」）
+    """
+    if not errors:
+        return ""
+    text = " ".join(errors)
+    if "cannot be appended to the track" not in text:
+        return ""
+    # 例：The track number 4 from the file '.../00056.m2ts' cannot be appended to
+    #     the track number 4 from the file '.../00053.m2ts'. The number of channels
+    #     of the two audio tracks is different: 4 and 8
+    import re as _re
+
+    match = _re.search(
+        r"track number (\d+) from the file '([^']+)' cannot be appended to the track number (\d+)"
+        r" from the file '([^']+)'",
+        text,
+    )
+    if match:
+        track_a, file_a, _track_b, file_b = match.groups()
+        name_a = Path(file_a).name
+        name_b = Path(file_b).name
+        reason = ""
+        ch = _re.search(r"The number of channels of the two audio tracks is different:\s*(\S+) and (\S+)", text)
+        if ch:
+            reason = f"（声道数不同：{ch.group(1)} vs {ch.group(2)}）"
+        else:
+            other = _re.search(r"of the two [^:]*is different:\s*(.+)$", text)
+            if other:
+                reason = f"（{other.group(1).strip()}）"
+        return (
+            f"该原盘各片段的轨道不一致：{name_a} 的第 {track_a} 条轨道与 {name_b} 的对应轨道对不上{reason}，"
+            "mkvmerge 拼接时会拒绝。请在「原盘预览」里只勾选各片段一致的轨道"
+            "（通常保留第 1 条音轨即可），再重新开始整理"
+        )
+    return (
+        "该原盘各片段的轨道不一致，mkvmerge 拼接时拒绝；"
+        "请在「原盘预览」里只勾选各片段一致的轨道后再重新整理"
+    )
 
 
 def _parse_mkvmerge_progress(line: str) -> Optional[float]:
